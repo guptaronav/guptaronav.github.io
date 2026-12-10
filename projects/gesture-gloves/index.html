@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Gesture gloves | Ronav Gupta</title>
-<meta name="description" content="A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to…">
+<meta name="description" content="A pair of MiMU-style music gloves built for Hack Club Outpost. Motion sensing on the hand and on the fingers, plus capacitive touch, mapped to an air…">
 <meta name="author" content="Ronav Gupta">
 <link rel="canonical" href="https://guptaronav.github.io/projects/gesture-gloves/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ronav Gupta">
 <meta property="og:title" content="Gesture gloves | Ronav Gupta">
-<meta property="og:description" content="A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.">
+<meta property="og:description" content="A pair of MiMU-style music gloves built for Hack Club Outpost. Motion sensing on the hand and on the fingers, plus capacitive touch, mapped to an air guitar and air drums.">
 <meta property="og:url" content="https://guptaronav.github.io/projects/gesture-gloves/">
 <meta property="og:image" content="https://guptaronav.github.io/assets/img/gloves.webp">
 <meta property="og:image:alt" content="A pair of white fingerless gloves, each with a sensor module taped across the back of the hand and ribbon wire running to a header">
@@ -30,7 +30,7 @@
   "@id": "https://guptaronav.github.io/projects/gesture-gloves/",
   "url": "https://guptaronav.github.io/projects/gesture-gloves/",
   "name": "Gesture gloves | Ronav Gupta",
-  "description": "A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.",
+  "description": "A pair of MiMU-style music gloves built for Hack Club Outpost. Motion sensing on the hand and on the fingers, plus capacitive touch, mapped to an air guitar and air drums.",
   "author": {
     "@id": "https://guptaronav.github.io/#person",
     "@type": "Person",
@@ -40,7 +40,7 @@
   "about": {
     "@type": "CreativeWork",
     "name": "Gesture gloves",
-    "description": "A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.",
+    "description": "A pair of MiMU-style music gloves built for Hack Club Outpost. Motion sensing on the hand and on the fingers, plus capacitive touch, mapped to an air guitar and air drums.",
     "image": "https://guptaronav.github.io/assets/img/gloves.webp",
     "sameAs": [
       "https://outpost.hackclub.com/",
@@ -81,27 +81,27 @@
     <img src="/assets/img/gloves.webp" srcset="/assets/img/gloves-800.webp 800w, /assets/img/gloves.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="A pair of white fingerless gloves, each with a sensor module taped across the back of the hand and ribbon wire running to a header" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
-    <p class="lede">A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.</p>
+    <p class="lede">A pair of MiMU-style music gloves built for Hack Club Outpost. Motion sensing on the hand and on the fingers, plus capacitive touch, mapped to an air guitar and air drums.</p>
 <h2>Overview</h2>
-<p>Imogen Heap’s MiMU gloves turn hand movement into music: the performer shapes sound by moving, rather than by touching an instrument. They are also several thousand pounds a pair and not sold to the general public, which makes them an obvious thing to rebuild from parts.</p>
-<p>This is my version, built for Hack Club Outpost — a hardware hackathon where the hardware you build is itself how you earn a place.</p>
+<p>Imogen Heap’s MiMU gloves turn hand movement into music: you shape the sound by moving rather than by touching an instrument. They also cost several thousand pounds a pair and are not sold to the public, which makes them an obvious thing to rebuild from parts.</p>
+<p>This is my version, built for Hack Club Outpost, a hardware hackathon where the hardware you build is how you earn a place.</p>
 <h2>Why gesture alone is not enough</h2>
-<p>The hard problem in a motion-controlled instrument is not sensing motion. It is knowing when the performer means something. A hand that is always being tracked is always playing, so any gesture-only instrument has to invent a way to say “now” — and anything inferred from motion alone, like a threshold on acceleration, fires on gestures the performer did not intend.</p>
-<p>Adding capacitive touch solves it directly. Touch is unambiguous, instant, and happens with the same hand that is already gesturing: contact between fingers or against the palm says “now”, while motion says “what”. The two sensing modes carry different halves of the signal instead of competing to interpret the same movement.</p>
+<p>Sensing motion is the easy half. The hard part is knowing when the performer means something. A hand that is always tracked is always playing, so a gesture-only instrument has to invent a way to say “now”, and anything inferred from motion alone, like an acceleration threshold, fires on gestures you did not intend.</p>
+<p>Capacitive touch fixes that. Touch is unambiguous and instant, and it happens with the hand that is already gesturing. Contact between fingers or against the palm says “now”, motion says “what”. The two carry different halves of the signal instead of competing to read the same movement.</p>
 <h2>Build</h2>
 <ul>
-<li>Both hands are instrumented. Two-handed is not twice the work for its own sake — a one-handed glove can express pitch or expression but not both at once, and an air guitar needs one hand fretting while the other strums.</li>
-<li>Each glove carries a module across the back of the hand, where it stays put as the fingers move and does not sit in the palm.</li>
-<li>There is motion sensing on the individual fingers as well, not just the hand. This is the part that makes strumming and drumming possible: a single sensor on the back of the hand knows the hand is moving, but cannot tell which finger struck, so every per-finger action collapses into one event.</li>
-<li>Fingerless gloves, deliberately: bare fingertips keep capacitive contact direct and let the performer still touch anything else.</li>
-<li>Ribbon wire runs from each glove to a header, so a glove can be unplugged and reworked without desoldering the rest of the rig.</li>
-<li>A battery pack with its own charge indicator, so the gloves are untethered and the performer can see the state of charge before going on.</li>
+<li>Both hands, because a one-handed glove can do pitch or expression but not both at once, and an air guitar needs one hand fretting while the other strums.</li>
+<li>Each glove carries a module across the back of the hand, where it stays put as the fingers move instead of sitting in the palm.</li>
+<li>Motion sensing on the fingers too, not just the hand. This is what makes strumming and drumming work: one sensor on the back of the hand knows the hand moved but not which finger struck, so every per-finger action collapses into one event.</li>
+<li>Fingerless, on purpose. Bare fingertips keep capacitive contact direct and let you still touch everything else.</li>
+<li>Ribbon wire from each glove to a header, so I can unplug a glove and rework it without desoldering the rest of the rig.</li>
+<li>A battery pack with its own charge indicator, so the gloves are untethered and you can see the charge before going on.</li>
 </ul>
 <figure><img src="/assets/img/gloves-rig.webp" alt="The full rig: both gloves with their taped sensor modules and colored jumper wires, beside a three-cell battery pack with a four-bar charge indicator" width="632" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>The whole rig. Both gloves break out to headers; the pack carries its own charge indicator.</figcaption></figure>
 <h2>Air guitar and air drums</h2>
-<p>In air-guitar mode the fretting hand’s position sets pitch and the strumming hand’s touch triggers the note: motion for what, touch for when. One instrument split across two hands, the way a guitar is.</p>
-<p>Drumming is the harder case and the reason the fingers are instrumented. A drum hit is defined by which finger struck and how hard, both of which are lost if the only motion data comes from the back of the hand. Per-finger sensing keeps the strikes distinct, so the two hands can hold independent parts rather than triggering one shared sound.</p>
-<p>Built at the hackathon and finished there; the photographs are the gloves as they were built, and the part numbers were never recorded.</p>
+<p>In air-guitar mode the fretting hand’s position sets pitch and the strumming hand’s touch fires the note. Motion for what, touch for when, one instrument split across two hands the way a guitar is.</p>
+<p>Drumming is the harder case, and the reason the fingers are instrumented. A hit is defined by which finger struck and how hard, and both are lost if the only motion data comes from the back of the hand. Per-finger sensing keeps the strikes apart, so the two hands can hold independent parts instead of triggering one shared sound.</p>
+<p>Built at the hackathon and finished there. The photographs are the gloves as they were built, and I never recorded the part numbers.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://outpost.hackclub.com/" target="_blank" rel="noopener noreferrer">Hack Club Outpost</a></li>

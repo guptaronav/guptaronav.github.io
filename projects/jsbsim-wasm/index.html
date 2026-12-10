@@ -84,18 +84,18 @@
   <div class="prose">
     <p class="lede">A browser mission-control console over JSBSim compiled to WebAssembly: live telemetry tiles, charts, an event stream and a trajectory view.</p>
 <h2>Overview</h2>
-<p>JSBSim is an open-source flight dynamics model. This project builds on a fork of 0x62/jsbsim-wasm, which compiles JSBSim to WebAssembly and wraps it in a TypeScript SDK, and adds a mission-control interface so a simulated flight can be driven and watched entirely in the browser.</p>
+<p>JSBSim is an open-source flight dynamics model. This builds on a fork of 0x62/jsbsim-wasm, which compiles JSBSim to WebAssembly and wraps it in a TypeScript SDK, and adds a mission-control interface so a simulated flight can be flown and watched in the browser.</p>
 <h2>Why in the browser</h2>
-<p>Running the flight dynamics model in the browser removes the install step that normally keeps simulation tools away from anyone who has not already committed to them. The trade is that WebAssembly gives no filesystem and no threads by default, so the SDK boundary has to carry the aircraft definition and the telemetry stream explicitly rather than relying on the host.</p>
+<p>Running the flight dynamics model in the browser gets rid of the install step that keeps simulation tools away from anyone not already committed to them. What it costs: WebAssembly gives no filesystem and no threads by default, so the SDK boundary has to carry the aircraft definition and the telemetry stream itself rather than leaning on the host.</p>
 <h2>The console</h2>
 <ul>
 <li>Configurable telemetry tiles for velocity, acceleration, altitude, mission time and link RSSI.</li>
 <li>A multi-series telemetry chart with series added or removed live.</li>
-<li>A searchable, pausable event stream of sensor channels — IMU accelerometer and gyroscope, GPS fix, barometer, kinematics — with sequence numbers.</li>
+<li>A searchable, pausable event stream of sensor channels (IMU accelerometer and gyroscope, GPS fix, barometer, kinematics) with sequence numbers.</li>
 <li>A GPS trajectory view and a rocket view showing altitude, speed, heading, pitch and roll.</li>
 <li>Simulation control over tick interval, duration and initial altitude, plus a separate model designer.</li>
 </ul>
-<p>The upstream tooling and SDK are by 0x62; the mission-control and model-designer interface is my work on the fork.</p>
+<p>The upstream tooling and SDK are by 0x62. The mission-control and model-designer interface is my work on the fork.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://guptaronav.github.io/jsbsim-wasm/" target="_blank" rel="noopener noreferrer">Live console</a></li>

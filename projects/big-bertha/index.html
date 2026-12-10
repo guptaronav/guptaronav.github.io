@@ -84,24 +84,24 @@
   <div class="prose">
     <p class="lede">An Estes Big Bertha flown with interchangeable printed nosecones, with altimeter apogee compared against OpenRocket, OpenFOAM and my own JSBSim build.</p>
 <h2>Overview</h2>
-<p>Nosecone shape is the textbook example of subsonic drag being counter-intuitive: the sharpest cone is not the lowest-drag one, and the ranking changes with Mach number. Model rocketry sits deep in the subsonic regime, where the differences are real but small — which makes it a good test of whether the tools I use actually resolve what they claim to.</p>
-<p>The airframe is an Estes Big Bertha, chosen because it is large, stable, well documented, and flies the same way every time. Holding the airframe, motor and fins constant and swapping only the nosecone isolates the one variable.</p>
+<p>Nosecone shape is the textbook case of subsonic drag being counter-intuitive. The sharpest cone is not the lowest-drag one, and the ranking changes with Mach number. Model rocketry sits deep in the subsonic regime, where the differences are real but small, which makes it a good test of whether my tools resolve what they claim to.</p>
+<p>The airframe is an Estes Big Bertha: large, stable, well documented, and it flies the same way every time. Holding the airframe, motor and fins constant and swapping only the nosecone isolates the one variable.</p>
 <h2>Method</h2>
 <ul>
-<li>Printed nosecones in different profiles — including a Von Karman — to a common shoulder diameter, so any cone fits the same body tube without other changes.</li>
-<li>Flown on the same motor type from the same field, logging each flight with an onboard altimeter.</li>
-<li>Apogee from the altimeter is the measured quantity: it is the single number that integrates the whole drag history of the ascent.</li>
+<li>Printed nosecones in different profiles, including a Von Karman, to a common shoulder diameter, so any cone fits the same body tube.</li>
+<li>Flown on the same motor type from the same field, each flight logged with an onboard altimeter.</li>
+<li>Apogee is the measured quantity. It is the one number that integrates the whole drag history of the ascent.</li>
 </ul>
 <h2>Three predictions, one measurement</h2>
-<p>The point of the study is the disagreement between the tools, not any one number:</p>
+<p>What I am after is the disagreement between the tools, not any single number.</p>
 <ul>
-<li>OpenRocket applies the standard semi-empirical drag build-up used across model rocketry. Fast, and the baseline every hobbyist would use.</li>
-<li>OpenFOAM resolves the flow around each cone directly, so it should capture differences the correlations only approximate — at the cost of meshing each geometry and justifying the turbulence model.</li>
-<li>JSBSim, through the WebAssembly build I wrote, flies each configuration as a six-degree-of-freedom trajectory rather than a drag estimate, so it folds in the parts a static coefficient misses.</li>
+<li>OpenRocket uses the standard semi-empirical drag build-up. Fast, and the baseline any hobbyist would use.</li>
+<li>OpenFOAM resolves the flow around each cone directly, so it should catch differences the correlations only approximate. The cost is meshing every geometry and justifying the turbulence model.</li>
+<li>JSBSim, through the WebAssembly build I wrote, flies each configuration as a six-degree-of-freedom trajectory instead of estimating drag, so it picks up what a static coefficient misses.</li>
 </ul>
-<p>Each tool predicts apogee for each nosecone; the altimeter says which prediction was closest. Where a model misses, the interesting question is whether it misses by a constant offset — a calibration problem — or ranks the cones in the wrong order, which would mean it is not resolving the physics at all.</p>
+<p>Each tool predicts apogee for each nosecone, and the altimeter says which was closest. Where a model misses, the question I care about is whether it misses by a constant offset, which is a calibration problem, or ranks the cones in the wrong order, which would mean it is not resolving the physics at all.</p>
 <figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"><figcaption>A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away.</figcaption></figure>
-<p>Flights and analysis are still going; no results are published here yet, since the comparison only means something once every configuration has flown enough times to separate the differences from the scatter.</p>
+<p>Flights and analysis are still going and I have not published results yet. The comparison only means something once every configuration has flown enough times to separate the differences from the scatter.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://github.com/guptaronav/jsbsim-wasm" target="_blank" rel="noopener noreferrer">JSBSim Mission Control</a></li>

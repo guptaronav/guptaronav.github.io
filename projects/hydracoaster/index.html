@@ -82,29 +82,29 @@
   <div class="prose">
     <p class="lede">ESP32-C6 smart drink coaster. Detects sips from a load cell, runs hydration reminders on its own, and syncs to a SwiftUI app over Bluetooth LE.</p>
 <h2>Overview</h2>
-<p>HydraCoaster measures how much you drink by weighing the glass. It works standalone; the companion iOS app adds history, goals and Apple Health logging.</p>
+<p>HydraCoaster works out how much you drink by weighing the glass. It runs on its own, and the companion iOS app adds history, goals and Apple Health logging.</p>
 <h2>Why it works this way</h2>
-<p>The coaster weighs the glass rather than instrumenting it, so any glass works. The cost is that a load cell registers everything put on it, so the firmware has to separate a sip from the glass being set down, picked up or nudged: sip detection waits for the weight to settle, and auto-zero absorbs drift.</p>
-<p>Drift correction and sip thresholds live in a plain C++ library, separate from the hardware, so they can be tested on a desktop rather than on the device.</p>
+<p>Weighing the glass instead of instrumenting it means any glass works. The cost is that a load cell registers everything put on it, so the firmware has to tell a sip from the glass being set down, picked up or nudged. Sip detection waits for the weight to settle, and auto-zero absorbs drift.</p>
+<p>Drift correction and sip thresholds live in a plain C++ library, away from the hardware, so I can test them on a desktop instead of on the device.</p>
 <h2>Hardware</h2>
 <ul>
 <li>ESP32-C6 Feather with an NAU7802 24-bit ADC reading a load cell.</li>
 <li>Passive piezo buzzer with three reminder tones: 700 Hz for listeners with high-frequency hearing loss, 3400 Hz at the piezo’s resonance for loudness, and 4200 Hz to carry past noise-cancelling headphones.</li>
-<li>An on-board NeoPixel flashes in sync with the reminder.</li>
+<li>An on-board NeoPixel flashes in time with the reminder.</li>
 </ul>
 <h2>Firmware</h2>
 <ul>
-<li>Detects sips from settled weight drops and corrects sensor drift automatically.</li>
+<li>Detects sips from settled weight drops and corrects sensor drift on its own.</li>
 <li>Logs drinks to flash and runs reminders with no phone present.</li>
-<li>The decision logic — sip detection, auto-zero, reminders — is plain C++ in its own library, unit-tested natively with no hardware attached.</li>
-<li>A development build adds Wi-Fi over-the-air flashing; the product build is Bluetooth LE only.</li>
+<li>Sip detection, auto-zero and reminders are plain C++ in their own library, unit-tested natively with no hardware attached.</li>
+<li>A development build adds Wi-Fi over-the-air flashing. The product build is Bluetooth LE only.</li>
 </ul>
 <figure><img src="/assets/img/hydracoaster-hw.webp" alt="HydraCoaster hardware during first-flash bring-up" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Hardware bring-up.</figcaption></figure>
 <h2>iOS app</h2>
 <ul>
 <li>Backfills the sip log over Bluetooth LE and writes each sip to Apple Health.</li>
-<li>A daily goal, fixed or derived from body metrics, scaled up on hot or dry days from weather data; the app pushes the adjusted reminder interval back to the coaster.</li>
-<li>History charts, a 12-week heatmap, CSV export, quiet hours taken from the Health sleep schedule, and a home-screen widget.</li>
+<li>A daily goal, fixed or derived from body metrics, scaled up on hot or dry days from weather data. The app pushes the adjusted reminder interval back to the coaster.</li>
+<li>History charts, a 12-week heatmap, CSV export, quiet hours from the Health sleep schedule, and a home-screen widget.</li>
 <li>Around 200 Swift Testing cases. The firmware-to-app Bluetooth contract lives in one document that both sides follow.</li>
 </ul>
 <h2>Links</h2>

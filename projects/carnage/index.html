@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Carnage | Ronav Gupta</title>
-<meta name="description" content="Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped for the Level 3…">
+<meta name="description" content="Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped never made it onto…">
 <meta name="author" content="Ronav Gupta">
 <link rel="canonical" href="https://guptaronav.github.io/projects/carnage/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ronav Gupta">
 <meta property="og:title" content="Carnage | Ronav Gupta">
-<meta property="og:description" content="Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped for the Level 3 Ascent never made it onto it.">
+<meta property="og:description" content="Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped never made it onto the robot.">
 <meta property="og:url" content="https://guptaronav.github.io/projects/carnage/">
 <meta property="og:image" content="https://guptaronav.github.io/assets/img/carnage.webp">
 <meta property="og:image:alt" content="Carnage, TEAM X’s second INTO THE DEEP robot: tall linear slides on a chassis with pocketed side plates">
@@ -30,7 +30,7 @@
   "@id": "https://guptaronav.github.io/projects/carnage/",
   "url": "https://guptaronav.github.io/projects/carnage/",
   "name": "Carnage | Ronav Gupta",
-  "description": "Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped for the Level 3 Ascent never made it onto it.",
+  "description": "Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped never made it onto the robot.",
   "author": {
     "@id": "https://guptaronav.github.io/#person",
     "@type": "Person",
@@ -40,7 +40,7 @@
   "about": {
     "@type": "CreativeWork",
     "name": "Carnage",
-    "description": "Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped for the Level 3 Ascent never made it onto it.",
+    "description": "Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped never made it onto the robot.",
     "image": "https://guptaronav.github.io/assets/img/carnage.webp",
     "sameAs": [
       "https://ftc-events.firstinspires.org/team/23512",
@@ -83,26 +83,25 @@
     <img src="/assets/img/carnage.webp" srcset="/assets/img/carnage-800.webp 800w, /assets/img/carnage.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="Carnage, TEAM X’s second INTO THE DEEP robot: tall linear slides on a chassis with pocketed side plates" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
-    <p class="lede">Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped for the Level 3 Ascent never made it onto it.</p>
+    <p class="lede">Rebuilt from scratch in five weeks for the Saratoga Qualifier, where it took the Design Award. The tape-measure climber we prototyped never made it onto the robot.</p>
 <h2>Overview</h2>
-<p>Five weeks between The Play Space #2 on December 7, 2024 and the Saratoga Qualifier on January 12, 2025. The previous robot could not be retrofitted with a climber without compromising what already worked, so we rebuilt rather than patched.</p>
-<h2>The ascent problem, and what we did about it</h2>
-<p>For the Level 3 Ascent the robot climbs from the first rung of the submersible to the second. The path between the rungs is not vertical. A rigid linear actuator bolted to the chassis therefore collides with the first rung partway up unless its mount can pivot — and a powered pivot means another motor, another joint, and another thing to fail under the robot’s full weight at the end of a match.</p>
+<p>Five weeks between The Play Space #2 on December 7, 2024 and the Saratoga Qualifier on January 12, 2025. We could not add a climber to the previous robot without breaking what already worked, so we rebuilt instead of patching.</p>
+<h2>The ascent problem</h2>
+<p>For the Level 3 Ascent the robot climbs from the first rung of the submersible to the second, and the path between them is not vertical. Bolt a rigid linear actuator to the chassis and it hits the first rung partway up unless the mount can pivot. A powered pivot means another motor, another joint and another thing to fail under the robot’s full weight at the end of a match.</p>
 <h2>The tape-measure prototype</h2>
-<p>In October 2024 I proposed driving a steel tape measure instead. A tape measure is a compliant mechanism that most teams already own: coiled, it is compact; extended and vertical, its curved cross-section makes it stiff in the direction that carries load; and it bends freely where it needs to. That last property is the one that matters here — the attachment point follows the robot’s changing angle through the climb without any pivot joint at all.</p>
+<p>In October 2024 I proposed driving a steel tape measure instead. Coiled it is compact, and extended and vertical its curved cross-section is stiff in the direction that carries load. It also bends freely where it needs to, which is the property that matters: the attachment point follows the robot’s changing angle through the climb with no pivot joint at all. Most teams already own one.</p>
 <ul>
-<li>We broke down standard tape measures to find the right length and stiffness.</li>
+<li>We took standard tape measures apart to find the right length and stiffness.</li>
 <li>A metal hook on the free end latches the rung.</li>
-<li>The spool end was screwed into goBILDA Sonic Hubs, so a motor extends and retracts the tape.</li>
-<li>A guide constrains the tape as it extends, stopping it bowing or twisting out of its load-bearing orientation — without the guide, the curved section flattens and the tape buckles.</li>
-<li>We loaded the assembly progressively to 25 lb, the robot’s estimated weight, and it held.</li>
+<li>The spool end screws into goBILDA Sonic Hubs, so a motor extends and retracts the tape.</li>
+<li>A guide constrains the tape as it extends. Without it the curved section flattens and the tape buckles, so the guide carries load rather than just aligning it.</li>
+<li>We loaded the assembly up to 25 lb, our estimated robot weight, and it held.</li>
 </ul>
-<p>A tape measure is only stiff while its cross-section stays curved, so the guide carries load rather than just aligning the tape.</p>
 <figure><img src="/assets/img/team-x-deep.webp" alt="Carnage: vertical linear slides carrying an arm and claw, on a chassis with pocketed side plates" width="614" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>Carnage. The linear slides reach the high chamber for specimens; the X side panels are cut to save weight.</figcaption></figure>
 <h2>What actually went to competition</h2>
-<p>It stopped at the prototype. The tape-measure climber was bench-tested and written up for other teams, but it was never fitted to Carnage, and Carnage competed without a working ascent. The five weeks went on rebuilding a robot that could score reliably; the climber was the problem we had understood but not yet shipped.</p>
+<p>It stopped at the prototype. We bench-tested the climber and wrote it up for other teams, but it was never fitted to Carnage, and Carnage competed without a working ascent. The five weeks went on a robot that could score reliably.</p>
 <h2>Results</h2>
-<p>Carnage took the Design Award at the NorCal-FTC Saratoga Qualifying Tournament on January 12, 2025 — the award judged on the design process rather than on match results, which is the one a five-week rebuild and a documented prototype are actually evidence for. I wrote the climber up for other FTC teams on the IGNITE Pathways blog in October 2024.</p>
+<p>Carnage took the Design Award at the NorCal-FTC Saratoga Qualifying Tournament on January 12, 2025. It is judged on design process rather than match results, which is what a five-week rebuild and a documented prototype are evidence for. I wrote the climber up for other FTC teams on the IGNITE Pathways blog in October 2024.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://ftc-events.firstinspires.org/team/23512" target="_blank" rel="noopener noreferrer">TEAM X on FTC Events (FIRST)</a></li>

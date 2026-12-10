@@ -83,7 +83,7 @@
   <div class="prose">
     <p class="lede">Draw a flipbook in the browser and download a real animated GIF. LZW compression and the GIF89a container written from scratch, with no GIF library at runtime.</p>
 <h2>Overview</h2>
-<p>flipsmith is a browser flipbook editor whose output is a GIF encoded entirely by code in the repository. Every byte of the file comes out of this project.</p>
+<p>A browser flipbook editor whose output is a GIF encoded entirely by code in the repository. Every byte of the file comes out of this project.</p>
 <h2>The encoder</h2>
 <ul>
 <li>Variable-width LZW codes with dictionary resets at 4096 entries.</li>
@@ -91,7 +91,7 @@
 <li>The NETSCAPE2.0 loop extension, and a per-frame graphic control block carrying the delay.</li>
 </ul>
 <h2>Why it stays sharp</h2>
-<p>The app draws in indexed-color space from the start: each page is an array of indices into a fixed 16-color palette, so there is no quantization step and no antialiasing artifacts. The GIF encodes exactly the pixels you drew, and the live preview is the encoded file itself, handed to the browser’s own decoder.</p>
+<p>The app draws in indexed-color space from the start. Each page is an array of indices into a fixed 16-color palette, so there is no quantization step and no antialiasing artifacts. The GIF encodes exactly the pixels you drew, and the live preview is the encoded file itself, handed to the browser’s own decoder.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://guptaronav.github.io/flipsmith/" target="_blank" rel="noopener noreferrer">Live app</a></li>

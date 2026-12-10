@@ -82,16 +82,16 @@
   <div class="prose">
     <p class="lede">Interactive N-body gravity sandbox in C++17 and OpenGL 4.1: planets, stars, neutron stars and black holes with orbit trails and a curved spacetime grid.</p>
 <h2>Overview</h2>
-<p>A real-time gravity sandbox. Bodies attract each other under Newtonian gravity, leave orbit trails and warp a grid that stands in for spacetime curvature. Preset scenes include a solar system, binary stars and a planet near a black hole.</p>
+<p>A real-time gravity sandbox. Bodies pull on each other under Newtonian gravity, leave orbit trails, and warp a grid standing in for spacetime curvature. Presets include a solar system, binary stars and a planet near a black hole.</p>
 <h2>Why these numerics</h2>
-<p>Both numerical choices exist to fix the same failure. Pairwise Newtonian gravity goes singular as separation approaches zero, so a close pass sends the force — and the simulation — to infinity. Softening bounds the force without altering behavior at ordinary separations, and Velocity Verlet is symplectic, so orbits hold their shape over long runs instead of spiralling from accumulated integration error. Naive Euler stepping fails visibly within a few orbits.</p>
+<p>Both numerical choices fix the same failure. Pairwise Newtonian gravity blows up as separation goes to zero, so a close pass sends the force, and the simulation, to infinity. Softening bounds the force without changing behavior at ordinary separations, and Velocity Verlet is symplectic, so orbits keep their shape over long runs instead of spiralling off from accumulated error. Naive Euler stepping falls apart visibly within a few orbits.</p>
 <h2>The physics</h2>
 <ul>
-<li>Pairwise Newtonian gravity in vector form, so each body knows which way to be pushed.</li>
-<li>Gravitational softening replaces r² with r² + ε², keeping the integrator stable when two bodies pass very close without changing the physics at normal distances. ε is adjustable at runtime.</li>
-<li>Velocity Verlet integration, which holds energy far better than naive Euler stepping over long orbits.</li>
+<li>Pairwise Newtonian gravity in vector form, so each body knows which way it is being pushed.</li>
+<li>Gravitational softening replaces r² with r² + ε², keeping the integrator stable when two bodies pass very close. ε is adjustable at runtime.</li>
+<li>Velocity Verlet integration, which holds energy far better than naive Euler over long orbits.</li>
 </ul>
-<p>The repository derives every equation in the simulation from first principles. The project was inspired by kavan010’s videos on gravity.</p>
+<p>The repository derives every equation in the simulation from first principles. The project came out of kavan010&#39;s videos on gravity.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://github.com/guptaronav/Cosmic-Playground" target="_blank" rel="noopener noreferrer">Source on GitHub</a></li>

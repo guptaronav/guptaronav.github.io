@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ToothTrek | Ronav Gupta</title>
-<meta name="description" content="A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built…">
+<meta name="description" content="A two-role dental charting prototype. The dentist annotates an interactive tooth map and the patient sees their own record. React and TypeScript, built…">
 <meta name="author" content="Ronav Gupta">
 <link rel="canonical" href="https://guptaronav.github.io/projects/toothtrek/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ronav Gupta">
 <meta property="og:title" content="ToothTrek | Ronav Gupta">
-<meta property="og:description" content="A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.">
+<meta property="og:description" content="A two-role dental charting prototype. The dentist annotates an interactive tooth map and the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.">
 <meta property="og:url" content="https://guptaronav.github.io/projects/toothtrek/">
 <meta property="og:image" content="https://guptaronav.github.io/assets/img/toothtrek.webp">
 <meta property="og:image:alt" content="ToothTrek’s tooth map: upper and lower arches as numbered teeth, each with a status dot">
@@ -30,7 +30,7 @@
   "@id": "https://guptaronav.github.io/projects/toothtrek/",
   "url": "https://guptaronav.github.io/projects/toothtrek/",
   "name": "ToothTrek | Ronav Gupta",
-  "description": "A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.",
+  "description": "A two-role dental charting prototype. The dentist annotates an interactive tooth map and the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.",
   "author": {
     "@id": "https://guptaronav.github.io/#person",
     "@type": "Person",
@@ -40,7 +40,7 @@
   "about": {
     "@type": "CreativeWork",
     "name": "ToothTrek",
-    "description": "A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.",
+    "description": "A two-role dental charting prototype. The dentist annotates an interactive tooth map and the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.",
     "image": "https://guptaronav.github.io/assets/img/toothtrek.webp",
     "sameAs": [],
     "creator": {
@@ -78,21 +78,21 @@
     <img src="/assets/img/toothtrek.webp" srcset="/assets/img/toothtrek-800.webp 800w, /assets/img/toothtrek.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="ToothTrek’s tooth map: upper and lower arches as numbered teeth, each with a status dot" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
-    <p class="lede">A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.</p>
+    <p class="lede">A two-role dental charting prototype. The dentist annotates an interactive tooth map and the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.</p>
 <h2>Overview</h2>
-<p>A dental record is per-tooth data, but most software presents it as a list. ToothTrek is built the other way around: the chart is the interface, and each tooth is an individually selectable region of an SVG mouth diagram that opens the record for that tooth.</p>
-<p>A freelance project, built for Sahar Jahanikia.</p>
+<p>A dental record is per-tooth data, but most software shows it as a list. I built ToothTrek the other way round: the chart is the interface, and each tooth is its own selectable region of an SVG mouth diagram that opens that tooth’s record.</p>
+<p>Freelance work for Sahar Jahanikia.</p>
 <h2>The charting problem</h2>
-<p>Making a mouth diagram clickable means every tooth needs its own path, and each path has to carry the clinical tooth number so a click maps to a record rather than to a shape. The geometry is therefore kept as data, not markup: separate mapping files hold the per-tooth paths, the lower-arch mapping and a set of path replacements for teeth whose traced outline needed correcting.</p>
+<p>Making a mouth diagram clickable means every tooth needs its own path, and each path has to carry the clinical tooth number so a click maps to a record instead of to a shape. So the geometry is data, not markup. Separate mapping files hold the per-tooth paths, the lower-arch mapping, and replacements for teeth whose traced outline needed fixing.</p>
 <h2>Build</h2>
 <ul>
-<li>React 18 with TypeScript on Vite, Tailwind CSS for styling, lucide-react for icons.</li>
-<li>Three views behind react-router-dom — login, dentist and patient — with a ProtectedRoute wrapper so a route renders only for the role that owns it.</li>
-<li>The dentist gets a dashboard and an edit panel; the patient gets a read-only dashboard over the same tooth map, so one charting component serves both roles.</li>
-<li>Per-tooth SVG geometry lives in its own mapping files, separate from the components that render it.</li>
+<li>React 18 and TypeScript on Vite, Tailwind for styling, lucide-react for icons.</li>
+<li>Three views behind react-router-dom, login, dentist and patient, with a ProtectedRoute wrapper so a route only renders for the role that owns it.</li>
+<li>The dentist gets a dashboard and an edit panel, the patient a read-only dashboard over the same map, so one charting component serves both.</li>
+<li>Per-tooth SVG geometry sits in its own mapping files, away from the components that render it.</li>
 </ul>
 <figure><img src="/assets/img/toothtrek-detail.webp" alt="A tooth’s record open over the map: type, status, latest treatment with procedure, surface, material and dentist, then recommendations" width="452" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>Tapping tooth #9 opens its record over the map. The data is mock; the charting is real.</figcaption></figure>
-<p>It runs against mock data rather than a backend, so the charting and the role separation are real but nothing is persisted.</p>
+<p>It runs on mock data rather than a backend, so the charting and the role separation are real but nothing is saved.</p>
 
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/#projects">All projects</a></p>
   </div>

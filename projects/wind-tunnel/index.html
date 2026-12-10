@@ -83,17 +83,17 @@
   <div class="prose">
     <p class="lede">Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.</p>
 <h2>Overview</h2>
-<p>A desktop wind tunnel for watching airflow over small models. A fan at the exit pulls air through the stack, and an ultrasonic mist maker injects fog at the inlet so the flow is visible through the clear test section.</p>
+<p>A desktop wind tunnel for watching airflow over small models. A fan at the exit pulls air through the stack, and an ultrasonic mist maker injects fog at the inlet so the flow shows up through the clear test section.</p>
 <h2>Airflow path</h2>
 <p>Honeycomb and screen inlet → contraction cone → test chamber → diffuser → fan.</p>
 <ul>
-<li>The honeycomb forces air through parallel cells, killing swirl and sideways motion; the fine screen behind it breaks up the smaller eddies and evens out velocity, since faster air meets more resistance passing through the mesh.</li>
-<li>The contraction cone narrows the duct, accelerating and smoothing the flow before the test chamber. Its wall follows a 5th-degree polynomial profile.</li>
+<li>The honeycomb pushes air through parallel cells, killing swirl and sideways motion. The fine screen behind it breaks up smaller eddies and evens out velocity, since faster air meets more resistance through the mesh.</li>
+<li>The contraction cone narrows the duct, speeding up and smoothing the flow before the test chamber. Its wall follows a 5th-degree polynomial profile.</li>
 <li>The diffuser widens the duct again to recover pressure before the fan.</li>
-<li>A top door opens the test chamber without disassembling the tunnel.</li>
+<li>A top door opens the test chamber without taking the tunnel apart.</li>
 </ul>
 <h2>Controller</h2>
-<p>An ESP32-C3 running ESPHome reads a rotary knob and drives fan speed over PWM. A round display shows the simulated speed of the test object from 0 to 250 mph, updating as the knob turns.</p>
+<p>An ESP32-C3 running ESPHome reads a rotary knob and drives fan speed over PWM. A round display shows the simulated speed of the test object from 0 to 250 mph as the knob turns.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://github.com/guptaronav/wind-tunnel-controller" target="_blank" rel="noopener noreferrer">Source, STL files and wiring</a></li>

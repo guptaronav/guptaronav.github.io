@@ -85,29 +85,29 @@
   <div class="prose">
     <p class="lede">Scouting and analytics platform for FIRST Tech Challenge: live OPR/DPR/CCWM, alliance compatibility and an offline-first mobile app. Over 1,500 users across more than 600 teams.</p>
 <h2>The problem</h2>
-<p>Most FTC scouting is notes on paper and spreadsheets. By the time the numbers are usable, alliance selection has passed. FTC Bonfire puts match data in front of teams while it still changes decisions.</p>
+<p>Most FTC scouting is notes on paper and spreadsheets, and by the time the numbers are usable alliance selection has already happened. Bonfire puts match data in front of teams while it can still change a decision.</p>
 <h2>What it does</h2>
 <ul>
-<li>Live analytics: Offensive Power Rating, Defensive Power Rating, Calculated Contribution to Winning Margin and per-phase metrics update as matches finish.</li>
-<li>A compatibility index for evaluating alliance partners, plus observations shared between teams.</li>
+<li>Live analytics. Offensive Power Rating, Defensive Power Rating, Calculated Contribution to Winning Margin and per-phase metrics update as matches finish.</li>
+<li>A compatibility index for sizing up alliance partners, plus observations shared between teams.</li>
 <li>Scoreboard parsing from a photograph, robot profiles and a parts exchange.</li>
-<li>Event, match and ranking data synchronized from the official FIRST FTC Events API.</li>
+<li>Event, match and ranking data synced from the official FIRST FTC Events API.</li>
 </ul>
 <h2>Architecture</h2>
 <ul>
-<li>Backend: Spring Boot with JWT authentication, TOTP two-factor authentication, BCrypt hashing and role-based access control across system and team roles.</li>
+<li>Backend: Spring Boot with JWT auth, TOTP two-factor, BCrypt hashing and role-based access control across system and team roles.</li>
 <li>An FTC Events API client with retry and exponential backoff, configurable rate limiting and health checks.</li>
-<li>Web console: React 18 and TypeScript on Vite, Tailwind CSS, React Hook Form with Zod validation, Recharts.</li>
-<li>Mobile: Flutter and Dart with Riverpod, storing everything in SQLite so scouting works offline and syncs later; tokens held in encrypted secure storage.</li>
+<li>Web console: React 18 and TypeScript on Vite, Tailwind, React Hook Form with Zod validation, Recharts.</li>
+<li>Mobile: Flutter and Dart with Riverpod, everything in SQLite so scouting works offline and syncs later, tokens in encrypted secure storage.</li>
 </ul>
 <h2>Reach</h2>
 <ul>
 <li>Over 1,500 users across more than 600 FTC teams.</li>
 <li>Installed on more than 500 devices through Google Play and the App Store.</li>
-<li>Teams credited on the platform span California, Alaska, Michigan, Florida and Pennsylvania; two of them, Tundra Tech #26581 and Atomic Toads #6294, as beta-testing partners.</li>
-<li>Still current: the BIOBUZZ update covers scores, rankings and pit scouting for the 2026–27 season.</li>
+<li>Teams credited on the platform span California, Alaska, Michigan, Florida and Pennsylvania. Two of them, Tundra Tech #26581 and Atomic Toads #6294, were beta-testing partners.</li>
+<li>Still current. The BIOBUZZ update covers scores, rankings and pit scouting for the 2026–27 season.</li>
 </ul>
-<p>I was the platform’s lead developer, working across the Spring Boot server, the React console and the Flutter app, and wrote the launch announcement, the scouting guide and the technology-stack write-up.</p>
+<p>I was the platform’s lead developer, working across the Spring Boot server, the React console and the Flutter app, and I wrote the launch announcement, the scouting guide and the technology-stack write-up.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://ftc.ignitepathways.org/" target="_blank" rel="noopener noreferrer">FTC Bonfire</a></li>

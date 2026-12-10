@@ -83,21 +83,20 @@
   <div class="prose">
     <p class="lede">A tactile braille and Morse code trainer for blind, deaf and deafblind learners on one ESP32 device. Built at Milpitas Hacks 3.</p>
 <h2>The problem</h2>
-<p>Assistive technology for blind users usually leans on sound, and technology for deaf users leans on sight. For people who are both deaf and blind, neither workaround is available. Bumble teaches braille and Morse code through touch, so one device serves all three groups.</p>
+<p>Assistive technology for blind users leans on sound, and technology for deaf users leans on sight. If you are both, neither workaround is open to you. Bumble teaches braille and Morse through touch, so one device serves all three groups.</p>
 <h2>One device, four tracks</h2>
-<p>Braille and Morse are both binary codes over time and space, so one 3×3 grid of tactile buttons and a vibration motor can carry either. That is why a single device covers blind, deaf and deafblind learners instead of three. The sighted-and-hearing track is gamified so the same unit is useful to a whole classroom.</p>
-<h2>How it adapts</h2>
+<p>Braille and Morse are both binary codes over time and space, so a single 3×3 grid of tactile buttons and one vibration motor can carry either. That is what lets one device cover blind, deaf and deafblind learners instead of three. The sighted and hearing track is gamified so the same unit is worth having in a classroom.</p>
 <ul>
-<li>Blind learners use the tactile 3×3 dot grid with audio on a phone or computer reinforcing the braille lesson.</li>
-<li>Deaf learners use the visual and tactile elements of the same grid, with no sound required.</li>
-<li>Deafblind learners follow a Morse curriculum delivered entirely through the dot buttons and vibration feedback.</li>
-<li>Sighted, hearing learners get a gamified track with points and a leaderboard, which makes the same hardware worth putting in a classroom.</li>
+<li>Blind learners use the tactile 3×3 dot grid, with audio on a phone or computer backing up the braille lesson.</li>
+<li>Deaf learners use the visual and tactile parts of the same grid, with no sound needed.</li>
+<li>Deafblind learners follow a Morse curriculum delivered entirely through the dot buttons and vibration.</li>
+<li>Sighted, hearing learners get a gamified track with points and a leaderboard.</li>
 </ul>
 <h2>Build</h2>
 <ul>
-<li>An ESP32 DEVKIT V1 reads a grid of tactile dot buttons and drives a coin vibration motor, housed in a plastic and plexiglass enclosure.</li>
-<li>Firmware maps the 3×3 grid to both braille and Morse, and times the vibration motor so dots and dashes are distinguishable by touch alone.</li>
-<li>A companion app holds the curriculum logic for all four tracks, plus audio for blind users and visual feedback for deaf users.</li>
+<li>An ESP32 DEVKIT V1 reads a grid of tactile dot buttons and drives a coin vibration motor, in a plastic and plexiglass enclosure.</li>
+<li>Firmware maps the 3×3 grid to both braille and Morse, and times the motor so dots and dashes are tellable apart by touch alone.</li>
+<li>A companion app holds the curriculum for all four tracks, plus audio for blind users and visual feedback for deaf users.</li>
 </ul>
 <figure><img src="/assets/img/bumble-device.webp" alt="The Bumble prototype on a breadboard with the ESP32 and tactile buttons wired up" width="423" height="573" class="figure-img" loading="lazy" decoding="async"><figcaption>The prototype during the hackathon.</figcaption></figure>
 <p>Built with Avaneesh Shetti, Damodar Kriplani and Raghav G, and submitted to Milpitas Hacks 3.</p>

@@ -80,7 +80,7 @@ section + section { margin-top: 96px; }
 .card-img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; background: var(--line); }
 .card-body { display: flex; flex-direction: column; flex-grow: 1; padding: 16px; }
 .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-.card h3 { flex: 1; min-width: 0; font-size: 20px; line-height: 1.25; font-weight: 800; height: 2.5em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.card h3, .card h2 { flex: 1; min-width: 0; font-size: 20px; line-height: 1.25; font-weight: 800; height: 2.5em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card p { margin-top: 8px; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--muted); }
 @media (min-width: 768px) { .card p { height: 80px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; } }
 .tag { flex-shrink: 0; display: inline-flex; align-items: center; padding: 2px 8px; border: 2px solid currentColor; border-radius: 6px; font-size: 14px; line-height: 1; font-weight: 700; white-space: nowrap; padding-block: 4px; }
@@ -166,3 +166,25 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
   font-size: 14px; font-weight: 600; line-height: 1.2; text-decoration: none; color: var(--muted);
   transition: color 120ms ease, border-color 120ms ease; }
 .pills a:hover { border-color: currentColor; color: var(--accent); }
+
+/* Section heading with a quiet "see all" link on the right (matheus.wiki). */
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.see-all { flex-shrink: 0; display: inline-block; padding-block: 4px; font-size: 15px;
+  font-weight: 600; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.see-all:hover { color: var(--accent); }
+.section-head .section-h { margin-bottom: 0; }
+.section-head + .grid, .section-head + .rows { margin-top: 24px; }
+
+/* Theme toggle: sun and moon are both drawn; only one is shown, and they
+   rotate past each other on the way in and out. */
+.theme-toggle svg { overflow: visible; }
+.theme-toggle .sun, .theme-toggle .moon {
+  transform-origin: 12px 12px;
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+.theme-toggle .moon { opacity: 0; transform: rotate(-70deg) scale(0.4); }
+.dark .theme-toggle .sun { opacity: 0; transform: rotate(70deg) scale(0.4); }
+.dark .theme-toggle .moon { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle .sun, .theme-toggle .moon { transition: none; }
+}

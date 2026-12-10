@@ -72,7 +72,7 @@
   <header class="project-head">
     <h1>ToothTrek</h1>
     <p class="tags"><span class="tag">Software</span></p>
-    <img src="/assets/img/toothtrek.webp" alt="ToothTrek&#39;s tooth map: upper and lower arches as numbered teeth, each with a status dot" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
+    <img src="/assets/img/toothtrek.webp" srcset="/assets/img/toothtrek-800.webp 800w, /assets/img/toothtrek.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="ToothTrek’s tooth map: upper and lower arches as numbered teeth, each with a status dot" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
     <p class="lede">A two-role dental charting prototype: a dentist annotates an interactive tooth map, the patient sees their own record. React and TypeScript, built freelance for Sahar Jahanikia.</p>
@@ -88,7 +88,7 @@
 <li>The dentist gets a dashboard and an edit panel; the patient gets a read-only dashboard over the same tooth map, so one charting component serves both roles.</li>
 <li>Per-tooth SVG geometry lives in its own mapping files, separate from the components that render it.</li>
 </ul>
-<figure><img src="/assets/img/toothtrek-detail.webp" alt="A tooth&#39;s record open over the map: type, status, latest treatment with procedure, surface, material and dentist, then recommendations" width="452" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>Tapping tooth #9 opens its record over the map. The data is mock; the charting is real.</figcaption></figure>
+<figure><img src="/assets/img/toothtrek-detail.webp" alt="A tooth’s record open over the map: type, status, latest treatment with procedure, surface, material and dentist, then recommendations" width="452" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>Tapping tooth #9 opens its record over the map. The data is mock; the charting is real.</figcaption></figure>
 <h2>Status</h2>
 <p>A prototype. It runs against mock data rather than a backend, so the charting and the role separation are real but nothing is persisted.</p>
 

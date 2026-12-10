@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>V-JEPA 2 for movement disorders | Ronav Gupta</title>
-<meta name="description" content="Applying V-JEPA 2 video representations to Parkinson’s disease and multiple sclerosis, in Dr. Phil Mui’s machine learning group at ASDRP. In progress.">
+<title>S-JEPA gait representations | Ronav Gupta</title>
+<meta name="description" content="Self-supervised gait representations for multiple sclerosis and Parkinson’s disease, learned from ordinary phone video. Dr. Phil Mui’s group at ASDRP.">
 <meta name="author" content="Ronav Gupta">
-<link rel="canonical" href="https://guptaronav.github.io/projects/vjepa-movement-disorders/">
+<link rel="canonical" href="https://guptaronav.github.io/projects/sjepa-gait/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ronav Gupta">
-<meta property="og:title" content="V-JEPA 2 for movement disorders | Ronav Gupta">
-<meta property="og:description" content="Applying V-JEPA 2 video representations to Parkinson’s disease and multiple sclerosis, in Dr. Phil Mui’s machine learning group at ASDRP. In progress.">
-<meta property="og:url" content="https://guptaronav.github.io/projects/vjepa-movement-disorders/">
+<meta property="og:title" content="S-JEPA gait representations | Ronav Gupta">
+<meta property="og:description" content="Self-supervised gait representations for multiple sclerosis and Parkinson’s disease, learned from ordinary phone video. Dr. Phil Mui’s group at ASDRP.">
+<meta property="og:url" content="https://guptaronav.github.io/projects/sjepa-gait/">
 <meta property="og:image" content="https://guptaronav.github.io/assets/img/headshot.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -24,10 +24,10 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://guptaronav.github.io/projects/vjepa-movement-disorders/",
-  "url": "https://guptaronav.github.io/projects/vjepa-movement-disorders/",
-  "name": "V-JEPA 2 for movement disorders | Ronav Gupta",
-  "description": "Applying V-JEPA 2 video representations to Parkinson’s disease and multiple sclerosis, in Dr. Phil Mui’s machine learning group at ASDRP. In progress.",
+  "@id": "https://guptaronav.github.io/projects/sjepa-gait/",
+  "url": "https://guptaronav.github.io/projects/sjepa-gait/",
+  "name": "S-JEPA gait representations | Ronav Gupta",
+  "description": "Self-supervised gait representations for multiple sclerosis and Parkinson’s disease, learned from ordinary phone video. Dr. Phil Mui’s group at ASDRP.",
   "author": {
     "@id": "https://guptaronav.github.io/#person",
     "@type": "Person",
@@ -36,8 +36,8 @@
   },
   "about": {
     "@type": "CreativeWork",
-    "name": "V-JEPA 2 for movement disorders",
-    "description": "Applying V-JEPA 2 video representations to Parkinson’s disease and multiple sclerosis, in Dr. Phil Mui’s machine learning group at ASDRP. In progress.",
+    "name": "S-JEPA gait representations",
+    "description": "Self-supervised gait representations for multiple sclerosis and Parkinson’s disease, learned from ordinary phone video. Dr. Phil Mui’s group at ASDRP.",
     "sameAs": [
       "https://sites.google.com/asdrp.org/mui/who"
     ],
@@ -71,16 +71,27 @@
 
 <article class="project">
   <header class="project-head">
-    <h1>V-JEPA 2 for movement disorders</h1>
+    <h1>S-JEPA gait representations</h1>
     <p class="tags"><span class="tag">Research</span></p>
-    <div class="project-cover text-cover" aria-hidden="true"><span>V-JEPA 2</span></div>
+    <div class="project-cover text-cover" aria-hidden="true"><span>S-JEPA</span></div>
   </header>
   <div class="prose">
-    <p class="lede">Applying V-JEPA 2 video representations to Parkinson’s disease and multiple sclerosis, in Dr. Phil Mui’s machine learning group at ASDRP. In progress.</p>
+    <p class="lede">Self-supervised gait representations for multiple sclerosis and Parkinson’s disease, learned from ordinary phone video. Dr. Phil Mui’s group at ASDRP.</p>
 <h2>Overview</h2>
-<p>Parkinson’s disease and multiple sclerosis both show up in how a person moves, and that movement is already recorded as video in clinical settings. The question is whether a general-purpose video model carries enough of that signal to be useful without a large labeled clinical dataset behind it.</p>
-<p>V-JEPA 2 is Meta’s joint-embedding predictive architecture for video: it is trained self-supervised, predicting in representation space rather than reconstructing pixels, which gives embeddings of motion without per-frame labels. That is the property this work is built on.</p>
-<p>Work in Dr. Phil Mui’s group at the Aspiring Scholars Directed Research Program, where he has mentored student machine learning research since 2019.</p>
+<p>Parkinson’s disease is graded in clinic on a five-point ordinal item in Part III of the MDS-UPDRS, and staged on the Hoehn and Yahr scale. Both are built for agreement between raters rather than sensitivity to small changes, and trained assessors can still differ by a full point on the gait item. A single score from one walk down a clinic corridor is a coarse measurement of something that varies continuously.</p>
+<p>The group’s approach is to recover skeletal motion from ordinary phone video through pose estimation, rather than from a gait lab, and to learn representations of that motion without labels.</p>
+<h2>The method</h2>
+<ul>
+<li>Pose estimation turns phone video into joint trajectories, then into motion features — no instrumented walkway or marker suit.</li>
+<li>A clinically motivated mask: the model predicts 12 fixed target joints — shoulders, hips, knees, ankles, heels and foot indices, left and right — chosen because reduced motion at those joints is informative in both conditions.</li>
+<li>S-JEPA learns by prediction in representation space: a context encoder and predictor see only the visible joint tokens and predict latent features of the masked ones, against targets from an exponential moving average teacher encoder.</li>
+<li>Predicting latents rather than reconstructing pixels or coordinates is the point — the model is pushed to encode how the body moves, not to redraw the frame.</li>
+</ul>
+<h2>What it found</h2>
+<p>The honest result is a negative one: in the group’s exploratory study the learned S-JEPA representations did not outperform hand-engineered gait features, and a linear probe on them lost to a Random Forest baseline across every averaged metric. A negative silhouette score indicated the learned space did not cleanly separate normal, MS and PD gait. The dataset was small — tens of usable clips from a few dozen source videos — which is the first thing the group identified to fix.</p>
+<p>A self-supervised representation needs far more data than a hand-engineered feature set before it starts to pay, and a result that says so plainly is more useful than one that buries it.</p>
+<h2>My part, and whose work this is</h2>
+<p>I worked in Dr. Phil Mui’s machine learning group at the Aspiring Scholars Directed Research Program on this problem earlier in its life, and moved on to other work before the group wrote up the results above. The poster reporting them is by Alexander Mui, Theodore Mui, Jason Liu, Sophia Fan and Kanu Gupta, under Dr. Mui’s supervision. The findings are theirs, not mine, and this page is here because the problem and the approach are worth describing, not to claim their result.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://sites.google.com/asdrp.org/mui/who" target="_blank" rel="noopener noreferrer">Phil Mui Research Group, ASDRP</a></li>

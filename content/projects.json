@@ -193,7 +193,7 @@
       "height": 900,
       "alt": "FTC Bonfire home page: scout in real-time, scale to the top"
     },
-    "summary": "Scouting and analytics platform for FIRST Tech Challenge: live OPR/DPR/CCWM, alliance compatibility and an offline-first mobile app. Spring Boot, React and Flutter.",
+    "summary": "Scouting and analytics platform for FIRST Tech Challenge: live OPR/DPR/CCWM, alliance compatibility and an offline-first mobile app. Credited by 14 teams across five states.",
     "body": [
       {
         "h": "The problem"
@@ -224,7 +224,21 @@
         ]
       },
       {
-        "p": "I wrote the platform’s launch announcement, scouting guide and technology-stack write-up, and am the main contributor to the server, web console and mobile repositories."
+        "h": "Reach"
+      },
+      {
+        "ul": [
+          "14 FTC teams are credited on the platform, from California, Alaska, Michigan, Florida and Pennsylvania.",
+          "Two of them, Tundra Tech #26581 and Atomic Toads #6294, are credited as beta-testing partners — the platform was refined against teams that were not its authors.",
+          "Shipped on iOS and Android as well as the web console.",
+          "Still current: the BIOBUZZ update covers scores, rankings and pit scouting for the 2026–27 season."
+        ]
+      },
+      {
+        "p": "These are the figures the platform itself publishes. Account and match-volume numbers sit behind a login, so they are deliberately not quoted here."
+      },
+      {
+        "p": "I founded the platform with TEAM X and was its lead developer, writing the launch announcement, the scouting guide and the technology-stack write-up, and contributing across the server, web console and mobile repositories. The site now credits TEAM X as platform founder and former lead developer; it is maintained by IGNITE Pathways, which I also founded."
       }
     ],
     "links": [

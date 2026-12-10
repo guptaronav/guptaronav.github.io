@@ -46,7 +46,7 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
 .mark { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-left: 8px; }
-.mark .avatar { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+.mark .avatar { width: 34px; height: 34px; border-radius: 9px; object-fit: cover; }
 .site-header nav { display: flex; align-items: center; gap: 24px; }
 .nav-links, .nav-icons { display: flex; align-items: center; list-style: none; padding: 0; }
 .nav-links { gap: 20px; font-size: 15px; font-weight: 500; }

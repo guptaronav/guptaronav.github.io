@@ -373,6 +373,81 @@
     ]
   },
   {
+    "slug": "gesture-gloves",
+    "title": "Gesture gloves",
+    "tag": "Hardware",
+    "cover": {
+      "src": "img/gloves.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A pair of white fingerless gloves, each with a sensor module taped across the back of the hand and ribbon wire running to a header"
+    },
+    "summary": "A pair of MiMU-style music gloves built for Hack Club Outpost: motion and capacitive touch on both hands, mapped to instruments including an air guitar.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "Imogen Heap's MiMU gloves turn hand movement into music: the performer shapes sound by moving, rather than by touching an instrument. They are also several thousand pounds a pair and not sold to the general public, which makes them an obvious thing to rebuild from parts."
+      },
+      {
+        "p": "This is my version, built for Hack Club Outpost — a hardware hackathon where the hardware you build is itself how you earn a place."
+      },
+      {
+        "h": "Why gesture alone is not enough"
+      },
+      {
+        "p": "The hard problem in a motion-controlled instrument is not sensing motion. It is knowing when the performer means something. A hand that is always being tracked is always playing, so any gesture-only instrument has to invent a way to say “now” — and anything inferred from motion alone, like a threshold on acceleration, fires on gestures the performer did not intend."
+      },
+      {
+        "p": "Adding capacitive touch solves it directly. Touch is unambiguous, instant, and happens with the same hand that is already gesturing: contact between fingers or against the palm says “now”, while motion says “what”. The two sensing modes carry different halves of the signal instead of competing to interpret the same movement."
+      },
+      {
+        "h": "Build"
+      },
+      {
+        "ul": [
+          "Both hands are instrumented. Two-handed is not twice the work for its own sake — a one-handed glove can express pitch or expression but not both at once, and an air guitar needs one hand fretting while the other strums.",
+          "Each glove carries a sensor module across the back of the hand, where it stays put as the fingers move and does not sit in the palm.",
+          "Fingerless gloves, deliberately: bare fingertips keep capacitive contact direct and let the performer still touch anything else.",
+          "Ribbon wire runs from each glove to a header, so a glove can be unplugged and reworked without desoldering the rest of the rig.",
+          "A battery pack with its own charge indicator, so the gloves are untethered and the performer can see the state of charge before going on."
+        ]
+      },
+      {
+        "img": {
+          "src": "img/gloves-rig.webp",
+          "width": 632,
+          "height": 820,
+          "alt": "The full rig: both gloves with their taped sensor modules and coloured jumper wires, beside a three-cell battery pack with a four-bar charge indicator"
+        },
+        "caption": "The whole rig. Both gloves break out to headers; the pack carries its own charge indicator."
+      },
+      {
+        "h": "Air guitar"
+      },
+      {
+        "p": "The air guitar is the mapping that makes the argument above concrete. The fretting hand's position sets pitch while the strumming hand's touch triggers the note — motion for “what”, touch for “now”, one instrument split across two hands exactly the way a real guitar is. It is also the mode that makes the instrument legible to an audience, who can see what the performer is doing without being told."
+      },
+      {
+        "h": "Status"
+      },
+      {
+        "p": "In progress. The photographs here are the current hardware; the gesture-to-instrument mapping is still being built out."
+      }
+    ],
+    "links": [
+      {
+        "label": "Hack Club Outpost",
+        "url": "https://outpost.hackclub.com/"
+      },
+      {
+        "label": "MiMU gloves",
+        "url": "https://mimugloves.com/"
+      }
+    ]
+  },
+  {
     "slug": "bumble",
     "title": "Bumble",
     "tag": "Hackathon",

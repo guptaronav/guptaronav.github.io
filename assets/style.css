@@ -45,8 +45,8 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
-.mark { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-left: 8px; }
-.mark .avatar { width: 34px; height: 34px; border-radius: 9px; object-fit: cover; }
+.mark { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-left: 8px; }
+.mark .avatar { width: 38px; height: 38px; border-radius: 10px; object-fit: cover; }
 .site-header nav { display: flex; align-items: center; gap: 24px; }
 .nav-links, .nav-icons { display: flex; align-items: center; list-style: none; padding: 0; }
 .nav-links { gap: 20px; font-size: 15px; font-weight: 500; }
@@ -59,8 +59,8 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 @media (max-width: 639px) { .nav-links { display: none; } }
 
 /* Hero */
-.hero { margin: 32px 0 48px; display: grid; gap: 24px; align-items: center; }
-@media (min-width: 640px) { .hero { grid-template-columns: auto 1fr; gap: 32px; } }
+.hero { margin: 40px 0 64px; display: grid; gap: 24px; align-items: center; }
+@media (min-width: 640px) { .hero { grid-template-columns: auto 1fr; gap: 40px; } }
 @media (min-width: 1024px) { .hero { margin: 48px 0 64px; } }
 .hero h1 { font-size: clamp(3rem, 2.4rem + 2vw, 3.75rem); line-height: 1; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 12px; }
 .tagline { font-size: 18px; line-height: 28px; color: var(--muted); }
@@ -198,5 +198,9 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 .dark::view-transition-new(root) { z-index: 0; }
 
 /* The logo mark: one keyed PNG, tinted per theme. */
-.mark .logo { width: 30px; height: auto; display: block; filter: invert(1); }
+.mark .logo { width: 32px; height: auto; display: block; filter: invert(1); }
 .dark .mark .logo { filter: none; }
+
+/* Nothing closes the page now that the footer is gone, so the last section
+   needs its own breathing room before the viewport edge. */
+main { display: block; padding-bottom: clamp(72px, 4rem + 4vw, 128px); }

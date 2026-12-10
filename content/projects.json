@@ -132,7 +132,7 @@
       "height": 900,
       "alt": "Daily Orbit landing page showing the crew view and mission day"
     },
-    "summary": "A one-minute daily health check for astronauts on long missions. Diligence Award at NASA Space Apps Rohnert Park 2026.",
+    "summary": "A one-minute daily health check for astronauts on long missions. Local Award Winner at the NASA Space Apps Challenge, Rohnert Park 2026.",
     "body": [
       {
         "h": "Overview"
@@ -141,7 +141,7 @@
         "p": "Daily Orbit answers the 2026 NASA Space Apps Challenge brief “Create Health Monitoring Software for Astronauts on Space Missions”. It runs in the browser, works offline after the first visit and keeps all data on the device. It is a prototype, not a medical device."
       },
       {
-        "p": "Built with team Our Apollo-gies (Ronav Gupta, Evode Manirahari, Arnav Jain, Jingbo Xia), which received the Diligence Award at the Rohnert Park local event."
+        "p": "Built with team Our Apollo-gies (Ronav Gupta, Evode Manirahari, Arnav Jain, Jingbo Xia), named a Local Award Winner at the Rohnert Park event and given the Diligence Award."
       },
       {
         "h": "How it works"

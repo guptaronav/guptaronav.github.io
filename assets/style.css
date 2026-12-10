@@ -151,3 +151,21 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
   *, *::before, *::after { transition: none !important; }
   .card:hover, .card:focus-visible { transform: none; }
 }
+
+/* Section lead-in under a section heading. */
+.section-note { color: var(--muted); font-size: 15px; margin: -12px 0 24px; max-width: 60ch; }
+
+/* Project page header: breadcrumb, tag + date, and link pills. */
+.crumbs { font-size: 14px; color: var(--muted); padding-top: 24px; }
+.crumbs a { display: inline-block; padding-block: 4px; text-decoration: underline; text-underline-offset: 2px; }
+.crumbs span { margin: 0 6px; }
+.crumbs [aria-current] { color: var(--text); margin: 0; }
+
+.project-head .meta-line { display: flex; justify-content: center; align-items: center;
+  gap: 12px; margin: 12px 0; font-size: 14px; color: var(--muted); }
+
+.pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 24px; }
+.pills a { display: inline-block; padding: 7px 14px; border: 1.5px solid var(--line); border-radius: 999px;
+  font-size: 14px; font-weight: 600; line-height: 1.2; text-decoration: none; color: var(--muted);
+  transition: color 120ms ease, border-color 120ms ease; }
+.pills a:hover { border-color: currentColor; color: var(--accent); }

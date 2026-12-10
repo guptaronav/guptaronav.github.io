@@ -76,9 +76,11 @@
 <main id="main">
 
 <article class="project">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#projects">Projects</a> <span aria-hidden="true">/</span> <span aria-current="page">Big Bertha nosecone study</span></nav>
   <header class="project-head">
     <h1>Big Bertha nosecone study</h1>
-    <p class="tags"><span class="tag">Hardware</span></p>
+    <p class="meta-line"><span class="tag">Hardware</span><time datetime="2026-12-01">December 2026</time></p>
+    <p class="pills"><a href="https://github.com/guptaronav/jsbsim-wasm" target="_blank" rel="noopener noreferrer">JSBSim Mission Control</a><a href="https://openrocket.info/" target="_blank" rel="noopener noreferrer">OpenRocket</a><a href="https://www.openfoam.com/" target="_blank" rel="noopener noreferrer">OpenFOAM</a></p>
     <img src="/assets/img/big-bertha.webp" srcset="/assets/img/big-bertha-800.webp 800w, /assets/img/big-bertha.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="A modified Estes Big Bertha model rocket standing on a wooden floor, fitted with a printed Von Karman nosecone" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
@@ -102,12 +104,6 @@
 <p>Each tool predicts apogee for each nosecone, and the altimeter says which was closest. Where a model misses, the question I care about is whether it misses by a constant offset, which is a calibration problem, or ranks the cones in the wrong order, which would mean it’s not resolving the physics at all.</p>
 <figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"><figcaption>A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away.</figcaption></figure>
 <p>Flights and analysis are still going and I haven’t published results yet. The comparison only means something once every configuration has flown enough times to separate the differences from the scatter.</p>
-<h2>Links</h2>
-<ul class="links">
-<li><a href="https://github.com/guptaronav/jsbsim-wasm" target="_blank" rel="noopener noreferrer">JSBSim Mission Control</a></li>
-<li><a href="https://openrocket.info/" target="_blank" rel="noopener noreferrer">OpenRocket</a></li>
-<li><a href="https://www.openfoam.com/" target="_blank" rel="noopener noreferrer">OpenFOAM</a></li>
-</ul>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/#projects">All projects</a></p>
   </div>
 </article>

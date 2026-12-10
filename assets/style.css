@@ -56,7 +56,8 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 @media (max-width: 639px) { .nav-links { display: none; } }
 
 /* Hero */
-.hero { margin: 32px 0 48px; }
+.hero { margin: 32px 0 48px; display: grid; gap: 24px; align-items: center; }
+@media (min-width: 640px) { .hero { grid-template-columns: auto 1fr; gap: 32px; } }
 @media (min-width: 1024px) { .hero { margin: 48px 0 64px; } }
 .hero h1 { font-size: clamp(3rem, 2.4rem + 2vw, 3.75rem); line-height: 1; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 12px; }
 .tagline { font-size: 18px; line-height: 28px; color: var(--muted); }
@@ -91,9 +92,8 @@ section + section { margin-top: 96px; }
 /* Home: About / Recognition / Writing as a compact two-column split */
 .split { display: grid; gap: 0 48px; }
 @media (min-width: 1024px) { .split { grid-template-columns: 260px 1fr; } .split .section-h { font-size: 36px; } }
-.about { display: grid; gap: 24px; align-items: start; }
-@media (min-width: 640px) { .about { grid-template-columns: 160px 1fr; } }
-.headshot { width: 160px; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-img); }
+.headshot { width: 112px; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-img); }
+@media (min-width: 640px) { .headshot { width: 136px; } }
 .note { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
 .sub-h { font-size: 18px; font-weight: 700; margin: 32px 0 8px; }
 .sub-h.first { margin-top: 0; }

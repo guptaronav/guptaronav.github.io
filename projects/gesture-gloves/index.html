@@ -79,8 +79,8 @@
   </header>
   <div class="prose">
     <p class="lede">A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.</p>
-<h2>Brief</h2>
-<p>Imogen Heap&#39;s MiMU gloves turn hand movement into music: the performer shapes sound by moving, rather than by touching an instrument. They are also several thousand pounds a pair and not sold to the general public, which makes them an obvious thing to rebuild from parts.</p>
+<h2>Overview</h2>
+<p>Imogen Heap’s MiMU gloves turn hand movement into music: the performer shapes sound by moving, rather than by touching an instrument. They are also several thousand pounds a pair and not sold to the general public, which makes them an obvious thing to rebuild from parts.</p>
 <p>This is my version, built for Hack Club Outpost — a hardware hackathon where the hardware you build is itself how you earn a place.</p>
 <h2>Why gesture alone is not enough</h2>
 <p>The hard problem in a motion-controlled instrument is not sensing motion. It is knowing when the performer means something. A hand that is always being tracked is always playing, so any gesture-only instrument has to invent a way to say “now” — and anything inferred from motion alone, like a threshold on acceleration, fires on gestures the performer did not intend.</p>
@@ -94,7 +94,7 @@
 <li>Ribbon wire runs from each glove to a header, so a glove can be unplugged and reworked without desoldering the rest of the rig.</li>
 <li>A battery pack with its own charge indicator, so the gloves are untethered and the performer can see the state of charge before going on.</li>
 </ul>
-<figure><img src="/assets/img/gloves-rig.webp" alt="The full rig: both gloves with their taped sensor modules and coloured jumper wires, beside a three-cell battery pack with a four-bar charge indicator" width="632" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>The whole rig. Both gloves break out to headers; the pack carries its own charge indicator.</figcaption></figure>
+<figure><img src="/assets/img/gloves-rig.webp" alt="The full rig: both gloves with their taped sensor modules and colored jumper wires, beside a three-cell battery pack with a four-bar charge indicator" width="632" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>The whole rig. Both gloves break out to headers; the pack carries its own charge indicator.</figcaption></figure>
 <h2>Air guitar and air drums</h2>
 <p>In air-guitar mode the fretting hand’s position sets pitch and the strumming hand’s touch triggers the note: motion for what, touch for when. One instrument split across two hands, the way a guitar is.</p>
 <p>Drumming is the harder case and the reason the fingers are instrumented. A drum hit is defined by which finger struck and how hard, both of which are lost if the only motion data comes from the back of the hand. Per-finger sensing keeps the strikes distinct, so the two hands can hold independent parts rather than triggering one shared sound.</p>

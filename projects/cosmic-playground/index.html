@@ -81,7 +81,7 @@
 <h2>Overview</h2>
 <p>A real-time gravity sandbox. Bodies attract each other under Newtonian gravity, leave orbit trails and warp a grid that stands in for spacetime curvature. Preset scenes include a solar system, binary stars and a planet near a black hole.</p>
 <h2>Why these numerics</h2>
-<p>Both numerical choices exist to fix the same failure. Pairwise Newtonian gravity goes singular as separation approaches zero, so a close pass sends the force — and the simulation — to infinity. Softening bounds the force without altering behaviour at ordinary separations, and Velocity Verlet is symplectic, so orbits hold their shape over long runs instead of spiralling from accumulated integration error. Naive Euler stepping fails visibly within a few orbits.</p>
+<p>Both numerical choices exist to fix the same failure. Pairwise Newtonian gravity goes singular as separation approaches zero, so a close pass sends the force — and the simulation — to infinity. Softening bounds the force without altering behavior at ordinary separations, and Velocity Verlet is symplectic, so orbits hold their shape over long runs instead of spiralling from accumulated integration error. Naive Euler stepping fails visibly within a few orbits.</p>
 <h2>The physics</h2>
 <ul>
 <li>Pairwise Newtonian gravity in vector form, so each body knows which way to be pushed.</li>

@@ -113,7 +113,8 @@ section + section { margin-top: 96px; }
 
 /* Standalone link rows: WCAG 2.5.8 wants a 24px target, and these are lists of
    links rather than links inside a sentence, so the inline exception does not apply. */
-.plain a, .rows .where a, .site-footer a, .nav-links a { display: inline-block; padding-block: 4px; }
+.plain a, .rows .where a, .site-footer a, .nav-links a,
+.links a, .byline a { display: inline-block; padding-block: 4px; }
 
 /* Prose (project pages and About) */
 .prose { font-size: 16px; line-height: 1.75; }

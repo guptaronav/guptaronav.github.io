@@ -152,9 +152,6 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
   .card:hover, .card:focus-visible { transform: none; }
 }
 
-/* Section lead-in under a section heading. */
-.section-note { color: var(--muted); font-size: 15px; margin: -12px 0 24px; max-width: 60ch; }
-
 /* Project page header: breadcrumb, tag + date, and link pills. */
 .crumbs { font-size: 14px; color: var(--muted); padding-top: 24px; }
 .crumbs a { display: inline-block; padding-block: 4px; text-decoration: underline; text-underline-offset: 2px; }

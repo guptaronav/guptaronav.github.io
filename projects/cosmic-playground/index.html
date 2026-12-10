@@ -87,7 +87,7 @@
 <p>Both numerical choices fix the same failure. Pairwise Newtonian gravity blows up as separation goes to zero, so a close pass sends the force, and the simulation, to infinity. Softening bounds the force without changing behavior at ordinary separations, and Velocity Verlet is symplectic, so orbits keep their shape over long runs instead of spiralling off from accumulated error. Naive Euler stepping falls apart visibly within a few orbits.</p>
 <h2>The physics</h2>
 <ul>
-<li>Pairwise Newtonian gravity in vector form, so each body knows which way it is being pushed.</li>
+<li>Pairwise Newtonian gravity in vector form, so each body knows which way it’s being pushed.</li>
 <li>Gravitational softening replaces r² with r² + ε², keeping the integrator stable when two bodies pass very close. ε is adjustable at runtime.</li>
 <li>Velocity Verlet integration, which holds energy far better than naive Euler over long orbits.</li>
 </ul>

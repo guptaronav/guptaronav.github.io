@@ -83,10 +83,10 @@
   <div class="prose">
     <p class="lede">A proposal for letting a camera-guided drone pick its own speed from how reliable its vision is at that moment. National semifinalist, MIT THINK Scholars Program 2026.</p>
 <h2>Overview</h2>
-<p>A research proposal I wrote for the MIT THINK Scholars Program, which funds and mentors projects that have not been built yet. You submit the plan, not the result. It was named a national semifinalist in 2026, one of 29 from 1,042 applications. Nothing here was built. This page describes a proposal.</p>
+<p>A research proposal I wrote for the MIT THINK Scholars Program, which funds and mentors projects that haven’t been built yet. You submit the plan, not the result. It was named a national semifinalist in 2026, one of 29 from 1,042 applications. Nothing here was built. This page describes a proposal.</p>
 <p>The idea: a drone flying on camera should pick its speed from how well it can currently see, not from a fixed cap chosen in advance.</p>
 <h2>The problem</h2>
-<p>A vision-guided drone works out where it is from its own camera. Speed makes that harder. Motion blur smears the frame, a rolling shutter skews it, consecutive frames share fewer features, and processing lag grows. The failure is not gradual. The tracker holds together, and then loses its features all at once.</p>
+<p>A vision-guided drone works out where it is from its own camera. Speed makes that harder. Motion blur smears the frame, a rolling shutter skews it, consecutive frames share fewer features, and processing lag grows. The failure isn’t gradual. The tracker holds together, and then loses its features all at once.</p>
 <p>Speed caps usually come from a rule of thumb or from tuning during testing, neither of which knows what the camera can see at that instant. The same cap is reckless over a blank white wall and far too slow over rich, well-lit ground.</p>
 <h2>What already exists</h2>
 <p>Visual-inertial odometry like VINS-Mono fuses camera and IMU and handles failures once they happen, but it never reports a speed it could sustain. Blur-aware odometry tries to recover a usable image. Safety-envelope work limits motion from assumed uncertainty models instead of from the camera. Each one covers half the problem. None of them lets the camera’s own reliability set the speed.</p>
@@ -96,7 +96,7 @@
 <h2>How it would be judged</h2>
 <p>Build the pipeline in simulation with a controllable UAV model, sweep speed against lighting, texture and vibration, then fly routes closed-loop against fixed-speed baselines. Success means fewer tracking dropouts and re-initializations at a comparable completion time. Flying slower would pass a weaker test, so completion time has to be part of it.</p>
 <h2>Where it could fail</h2>
-<p>The cues might not generalize to environments they were not trained on, so the plan prefers cues tied to estimator health over scene-specific ones and holds out whole environments. The learned bound could oscillate, so it gets smoothing and hysteresis. Simulation might not transfer, so real flights only check the trend. And failures are rare at safe speeds, so the data collection has to go looking for the boundary on purpose.</p>
+<p>The cues might not generalize to environments they weren’t trained on, so the plan prefers cues tied to estimator health over scene-specific ones and holds out whole environments. The learned bound could oscillate, so it gets smoothing and hysteresis. Simulation might not transfer, so real flights only check the trend. And failures are rare at safe speeds, so the data collection has to go looking for the boundary on purpose.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="https://drive.google.com/file/d/1TpkZfx-p8BhHPmAUonTbgLDNFgNjzY3B/view" target="_blank" rel="noopener noreferrer">Full proposal, Google Drive</a></li>

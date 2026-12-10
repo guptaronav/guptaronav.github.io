@@ -86,17 +86,25 @@
   <div class="prose">
     <p class="lede">Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.</p>
 <h2>Overview</h2>
-<p>A desktop wind tunnel for watching airflow over small models. A fan at the exit pulls air through the stack, and an ultrasonic mist maker injects fog at the inlet so the flow shows up through the clear test section.</p>
+<p>A desktop open-circuit wind tunnel for watching airflow over small models. The fan sits at the exit and pulls air through the whole stack, so nothing upstream of the test chamber is disturbed by a propeller. An ultrasonic mist maker injects fog at the inlet, and the clear test section makes the flow visible.</p>
+<p>Every part needed to build one is published: the STLs, the wiring tables and the firmware.</p>
 <h2>Airflow path</h2>
-<p>Honeycomb and screen inlet → contraction cone → test chamber → diffuser → fan.</p>
+<p>Mist is injected at the inlet, then: honeycomb and screen → contraction cone → test chamber → diffuser → fan.</p>
 <ul>
-<li>The honeycomb pushes air through parallel cells, killing swirl and sideways motion. The fine screen behind it breaks up smaller eddies and evens out velocity, since faster air meets more resistance through the mesh.</li>
-<li>The contraction cone narrows the duct, speeding up and smoothing the flow before the test chamber. Its wall follows a 5th-degree polynomial profile.</li>
+<li>The honeycomb forces air through a bundle of parallel cells, killing swirl and sideways motion. Honeycomb and screen sections are printed for both ends of the tunnel.</li>
+<li>The fine screen behind it breaks up the smaller eddies that survive and evens out velocity across the cross-section, because faster-moving air meets more resistance through the mesh than slower air does.</li>
+<li>The contraction cone narrows the duct. Air is effectively incompressible at these speeds, so the same volume has to cross every section each second: shrink the area and the air speeds up. That is the Venturi effect, and it smooths the profile as well as accelerating it.</li>
 <li>The diffuser widens the duct again to recover pressure before the fan.</li>
-<li>A top door opens the test chamber without taking the tunnel apart.</li>
+<li>A top door opens the test chamber without taking the tunnel apart. The side panels are acrylic, for a transparent and airtight test section.</li>
 </ul>
+<h2>Why the contraction cone is a quintic</h2>
+<p>The cone&#39;s wall follows a 5th-degree polynomial rather than a straight taper or a cubic. Fifth degree is the lowest that can satisfy six conditions at once: matching radius, slope and curvature at both the inlet and the outlet.</p>
+<p>Matching slope keeps the wall tangent to the straight duct at each end, so there is no kink. Matching curvature avoids a step change in the pressure gradient. Either discontinuity would trip the boundary layer into separating and add turbulence in the last place you want it, immediately before the model.</p>
 <h2>Controller</h2>
-<p>An ESP32-C3 running ESPHome reads a rotary knob and drives fan speed over PWM. A round display shows the simulated speed of the test object from 0 to 250 mph as the knob turns.</p>
+<p>A VIEWE UEDX24240013-MD50E board carries an ESP32-C3 with a round display and a rotary encoder built in, running ESPHome. The knob sets fan speed over a 25 kHz PWM signal on GPIO 21, and the display reads out 0 to 250 mph as it turns.</p>
+<p>The fan is a Noctua NF-R8 redux-1800 PWM, 80 mm and four-pin, running from a 12 V supply at well under 0.1 A. The one wiring trap is grounding: the 12 V supply negative and the ESP32 ground have to be common, or the fan ignores the PWM line entirely.</p>
+<h2>What it does not do</h2>
+<p>The number on the display is a mapping from knob position, not a measurement. The fan&#39;s tachometer wire is left unconnected, so the controller commands a speed without reading one back, and the tunnel has no pitot tube or anemometer. It is built for seeing flow behaviour, not for recording airspeed, and any drag or lift figure would need instrumentation it does not have.</p>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

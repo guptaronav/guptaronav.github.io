@@ -45,8 +45,8 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
-.mark { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-left: 8px; }
-.mark .avatar { width: 38px; height: 38px; border-radius: 10px; object-fit: cover; }
+.mark { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-left: 0; }
+.mark .avatar { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; }
 .site-header nav { display: flex; align-items: center; gap: 24px; }
 .nav-links, .nav-icons { display: flex; align-items: center; list-style: none; padding: 0; }
 .nav-links { gap: 20px; font-size: 15px; font-weight: 500; }
@@ -198,7 +198,7 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 .dark::view-transition-new(root) { z-index: 0; }
 
 /* The logo mark: one keyed PNG, tinted per theme. */
-.mark .logo { width: 32px; height: auto; display: block; filter: invert(1); }
+.mark .logo { width: 36px; height: auto; display: block; filter: invert(1); }
 .dark .mark .logo { filter: none; }
 
 /* Nothing closes the page now that the footer is gone, so the last section

@@ -382,7 +382,7 @@
       "height": 900,
       "alt": "A pair of white fingerless gloves, each with a sensor module taped across the back of the hand and ribbon wire running to a header"
     },
-    "summary": "A pair of MiMU-style music gloves built for Hack Club Outpost: motion and capacitive touch on both hands, mapped to instruments including an air guitar.",
+    "summary": "A pair of MiMU-style music gloves built for Hack Club Outpost: motion sensing on the hand and on the individual fingers, plus capacitive touch, mapped to an air guitar and air drums.",
     "body": [
       {
         "h": "Brief"
@@ -408,7 +408,8 @@
       {
         "ul": [
           "Both hands are instrumented. Two-handed is not twice the work for its own sake — a one-handed glove can express pitch or expression but not both at once, and an air guitar needs one hand fretting while the other strums.",
-          "Each glove carries a sensor module across the back of the hand, where it stays put as the fingers move and does not sit in the palm.",
+          "Each glove carries a module across the back of the hand, where it stays put as the fingers move and does not sit in the palm.",
+          "There is motion sensing on the individual fingers as well, not just the hand. This is the part that makes strumming and drumming possible: a single sensor on the back of the hand knows the hand is moving, but cannot tell which finger struck, so every per-finger action collapses into one event.",
           "Fingerless gloves, deliberately: bare fingertips keep capacitive contact direct and let the performer still touch anything else.",
           "Ribbon wire runs from each glove to a header, so a glove can be unplugged and reworked without desoldering the rest of the rig.",
           "A battery pack with its own charge indicator, so the gloves are untethered and the performer can see the state of charge before going on."
@@ -424,16 +425,19 @@
         "caption": "The whole rig. Both gloves break out to headers; the pack carries its own charge indicator."
       },
       {
-        "h": "Air guitar"
+        "h": "Air guitar and air drums"
       },
       {
         "p": "The air guitar is the mapping that makes the argument above concrete. The fretting hand's position sets pitch while the strumming hand's touch triggers the note — motion for “what”, touch for “now”, one instrument split across two hands exactly the way a real guitar is. It is also the mode that makes the instrument legible to an audience, who can see what the performer is doing without being told."
       },
       {
+        "p": "Drumming is the harder case and the reason the fingers are instrumented. A drum hit is defined by which finger struck and how hard, both of which are lost if the only motion data comes from the back of the hand. Per-finger sensing keeps the strikes distinct, so the two hands can hold independent parts rather than triggering one shared sound."
+      },
+      {
         "h": "Status"
       },
       {
-        "p": "In progress. The photographs here are the current hardware; the gesture-to-instrument mapping is still being built out."
+        "p": "In progress. The photographs here are the current hardware and the gesture-to-instrument mapping is still being built out. The exact part numbers for the boards and sensors are not recorded."
       }
     ],
     "links": [

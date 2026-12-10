@@ -43,7 +43,7 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
-.mark { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 10px; background: var(--text); color: var(--bg); font: 800 18px/1 var(--mono); letter-spacing: -1px; text-decoration: none; margin-left: 8px; }
+.mark { display: grid; place-items: center; width: 48px; height: 48px; text-decoration: none; margin-left: 8px; }
 .site-header nav { display: flex; align-items: center; gap: 24px; }
 .nav-links, .nav-icons { display: flex; align-items: center; list-style: none; padding: 0; }
 .nav-links { gap: 20px; font-size: 15px; font-weight: 500; }
@@ -188,3 +188,15 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle .sun, .theme-toggle .moon { transition: none; }
 }
+
+/* Theme change: the incoming theme is revealed by a circle from the toggle
+   (see theme.js). The old view stays put underneath instead of cross-fading. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 0; }
+::view-transition-new(root) { z-index: 1; }
+.dark::view-transition-old(root) { z-index: 1; }
+.dark::view-transition-new(root) { z-index: 0; }
+
+/* The logo mark: one keyed PNG, tinted per theme. */
+.mark img { width: 30px; height: auto; display: block; filter: invert(1); }
+.dark .mark img { filter: none; }

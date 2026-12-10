@@ -25,5 +25,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # deploy-pages has failed looking up an artifact that had just finished
+      # uploading; the listing is eventually consistent. Give it a moment.
+      - run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@v4

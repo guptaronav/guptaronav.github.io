@@ -85,33 +85,35 @@
   <div class="prose">
     <p class="lede">ESP32-C6 smart drink coaster. Detects sips from a load cell, runs hydration reminders on its own, and syncs to a SwiftUI app over Bluetooth LE.</p>
 <h2>Overview</h2>
-<p>HydraCoaster works out how much you drink by weighing the glass. It runs standalone on an ESP32-C6 Feather, and a SwiftUI app adds history, goals and Apple Health logging over Bluetooth LE.</p>
-<h2>Why weigh the glass</h2>
-<p>Instrumenting the glass would mean a special glass. Weighing whatever is put on the coaster means any glass works, and the cost lands in software instead: a load cell registers everything, so the firmware has to tell a sip from the glass being set down, picked up or nudged.</p>
-<p>Sip detection waits for the weight to settle before it believes a drop, and auto-zero absorbs the slow drift a load cell shows over hours. Both of those, and the reminder scheduling, live in a plain C++ library with no hardware calls in it, so they run as native unit tests on a desktop instead of needing a flash cycle to test a threshold.</p>
+<p>HydraCoaster measures how much you drink. It weighs the glass. The coaster runs on an ESP32-C6 Feather and works without a phone. A SwiftUI app adds history, goals and Apple Health records over Bluetooth LE.</p>
+<h2>Why it weighs the glass</h2>
+<p>A sensor in the glass needs a special glass. A sensor under the glass accepts any glass. The cost moves into the software: the load cell feels everything, thus the firmware must tell a sip from other events. The other events are a glass that you put down, lift or push.</p>
+<p>The firmware waits for the weight to become stable before it accepts a drop. An auto-zero function removes the slow drift of the load cell.</p>
+<p>The sip logic, the auto-zero function and the reminder schedule are in a plain C++ library. The library has no hardware calls. Thus the tests run on a desktop, and a threshold change does not need a flash cycle.</p>
 <h2>Hardware</h2>
 <ul>
-<li>ESP32-C6 Feather with an NAU7802 24-bit ADC reading a load cell.</li>
-<li>Passive piezo buzzer on GPIO 7, with three reminder tones chosen for different failure modes: 700 Hz for listeners with high-frequency hearing loss, 3400 Hz at the piezo&#39;s own resonance for loudness, and 4200 Hz to carry past noise-cancelling headphones.</li>
-<li>An on-board NeoPixel flashes in time with the reminder, so it is visible with sound off.</li>
+<li>An ESP32-C6 Feather with an NAU7802 24-bit converter reads the load cell.</li>
+<li>A passive piezo buzzer on GPIO 7 makes three reminder tones. Each tone solves a different problem. 700 Hz suits users who cannot hear high frequencies. 3400 Hz is the resonance of the piezo, thus it is the loudest. 4200 Hz passes through headphones that cancel noise.</li>
+<li>An on-board NeoPixel flashes with the reminder. Thus the reminder is visible when the sound is off.</li>
 </ul>
 <h2>Firmware</h2>
 <ul>
-<li>Detects sips from settled weight drops, corrects drift on its own, logs to flash and runs reminders with no phone present.</li>
-<li>Decision logic sits in its own library and is unit-tested natively; the quiet-hours minute arithmetic is a second header-only library tested the same way.</li>
-<li>Two build targets: the product build is Bluetooth LE only, and a development build adds Wi-Fi over-the-air flashing so bench iteration does not need a cable.</li>
-<li>The firmware-to-app Bluetooth contract lives in one document that both sides are written against, rather than being implied by the code on either end.</li>
+<li>The coaster finds sips from stable weight drops, corrects drift, writes the log to flash and gives reminders with no phone present.</li>
+<li>The decision logic is a separate library with native unit tests. The quiet-hours arithmetic is a second library and has its own tests.</li>
+<li>There are two build targets. The product build uses Bluetooth LE only. The development build adds Wi-Fi and over-the-air flashing, thus bench work does not need a cable.</li>
+<li>One document holds the Bluetooth contract. The firmware and the app both follow that document.</li>
 </ul>
 <h2>iOS app</h2>
 <ul>
-<li>Backfills the sip log over BLE and writes each sip to Apple Health.</li>
-<li>A daily goal, fixed or derived from body metrics, scaled up on hot or dry days from weather data. The app pushes the adjusted reminder interval back to the coaster, so the device stays correct while the phone is away.</li>
-<li>Drinks can be logged by hand or reclassified across a 61-drink catalogue, each with its own hydration factor.</li>
-<li>Week and month charts, a 12-week heatmap, CSV export, streak and badge tracking, quiet hours taken from the Health sleep schedule, and a home-screen widget.</li>
+<li>The app reads the stored sip log over Bluetooth LE and writes each sip to Apple Health.</li>
+<li>You set a fixed daily goal, or the app calculates one from body metrics. Weather data increases the goal on hot or dry days. The app sends the new reminder interval to the coaster, thus the coaster stays correct when the phone is away.</li>
+<li>You can add a drink by hand, or select it from a catalogue of 61 drinks. Each drink has its own hydration factor.</li>
+<li>The app shows week and month charts, a 12-week heatmap, streaks and badges. It exports CSV files, takes quiet hours from the Health sleep schedule and has a home-screen widget.</li>
 </ul>
-<h2>Testing and what it misses</h2>
-<p>Around 200 Swift Testing cases cover the app, and the firmware&#39;s decision logic is tested natively. Two gaps are known and deliberate: those app tests run simulator-only, because Bluetooth LE needs real hardware, and the persistence layer is exercised in the running app rather than inside the test process. So the parts most likely to break in the field, the radio link and the on-device store, are the parts automated tests do not cover.</p>
-<p>Bring-up is checked by hand instead, against a fixed sequence: flash, watch raw and gram values on serial, pair through onboarding, take a real sip and confirm it reaches both the app and Apple Health, then leave the phone locked past the reminder interval to confirm the coaster buzzes on its own.</p>
+<h2>Tests and what they miss</h2>
+<p>About 200 Swift Testing cases cover the app. Native tests cover the decision logic of the firmware. Two gaps are known and deliberate.</p>
+<p>The app tests run on the simulator only, because Bluetooth LE needs real hardware. The app exercises the data store at run time, not inside the test process. Thus the radio link and the on-device store are the parts with the highest risk and the least automatic cover.</p>
+<p>A manual sequence covers them instead. Flash the firmware and read the raw and gram values on the serial monitor. Pair the coaster in the app. Take a real sip and confirm that it reaches the app and Apple Health. Then lock the phone past the reminder interval and confirm that the coaster buzzes alone.</p>
 <figure><img src="/assets/img/hydracoaster-hw.webp" alt="HydraCoaster hardware during first-flash bring-up" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Hardware bring-up.</figcaption></figure>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>

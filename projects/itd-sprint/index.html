@@ -87,18 +87,25 @@
   <div class="prose">
     <p class="lede">The 2024–25 season opener. A metal chassis with linear slides and a roller intake, which took the Motivate Award at The Play Space #2 and was then replaced outright in five weeks.</p>
 <h2>Overview</h2>
-<p>INTO THE DEEP scores by moving samples and specimens into baskets and onto chambers at two heights, then ends with an ascent of the submersible. That’s three separate hard problems, acquisition, scoring height and climbing, with not much time to solve all three.</p>
-<p>This was the first robot of that season and the team’s third overall. It’s also the first one we built around metal instead of printed structure, after Batboy and Batman showed us where printed parts give out.</p>
+<p>INTO THE DEEP scores samples and specimens into baskets and onto chambers at two heights. A match ends with an ascent of the submersible. That is three separate problems in one robot.</p>
+<p>This was the first robot of the 2024-25 season and the team&#39;s third robot. It was also the first one we built around metal instead of printed structure.</p>
+<h2>What we changed from last season</h2>
+<p>In CENTERSTAGE we used a GoBILDA Strafer chassis. It drove well, but the robot tipped often. The motors sat away from the centre, thus the centre of gravity was high and the balance was poor.</p>
+<p>So we designed a belted drivetrain. The belts let us put the motors in the middle of the robot. The design requirements were a low centre of gravity, 435 rpm motors for speed, a footprint smaller than the old chassis, and a structure in eighth-inch 6061 aluminium. We pocketed the plates to remove weight.</p>
+<p>We cut the aluminium and the polycarbonate on our own CNC machine. That work taught us CAM.</p>
 <h2>Architecture</h2>
 <ul>
-<li>Drive: a metal chassis, low and flat, with the battery and the REV Control and Expansion Hubs mounted inboard where they’re protected.</li>
-<li>Lift: linear slides carrying the intake, so scoring height comes from extension rather than from an arm’s reach.</li>
-<li>Intake: a roller intake on the end of the slides, taking samples off the floor.</li>
+<li>Drive: the belted chassis, low and flat. The battery and the REV Control Hub and Expansion Hub sit inboard, where a collision cannot reach them.</li>
+<li>Lift: linear slides carry the intake, thus the scoring height comes from extension and not from the reach of an arm.</li>
+<li>Intake: a roller intake on the end of the slides lifts samples off the floor.</li>
+<li>Localisation: GoBILDA Pinpoint odometry with two parallel wheels and an external IMU.</li>
+<li>Pathing: RoadRunner 1.0 for spline following, with MeepMeep to visualise and test the autonomous paths offline.</li>
 </ul>
-<figure><img src="/assets/img/team-x-deep1.webp" alt="The first INTO THE DEEP robot in the pits: metal chassis, linear slides and a REV Expansion Hub, behind the blue 23512 bumper" width="860" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>The first INTO THE DEEP robot at The Play Space #2, December 7, 2024, where it took the Motivate Award.</figcaption></figure>
 <h2>Why we replaced it</h2>
-<p>It took the Motivate Award at The Play Space #2 on December 7, 2024, which is judged on outreach and team culture rather than on the robot. The robot hadn’t solved the ascent, and there was no room in the architecture to add a climber without breaking what worked.</p>
-<p>That left five weeks before the Saratoga Qualifier. We rebuilt rather than retrofitted, and the replacement, Carnage, is a separate project here because it’s a separate robot.</p>
+<p>The robot took the Motivate Award at The Play Space #2 on 7 December 2024. That award is judged on outreach and team culture, not on the robot.</p>
+<p>The robot had not solved the ascent, and the cycle times were slow. RoadRunner was part of that. Its motion profiling keeps the robot accurate, but it slows the robot during some moves, because it puts consistency before speed.</p>
+<p>Five weeks remained before the Saratoga Qualifier. We rebuilt instead of retrofitted. The replacement is Carnage, and it has its own page here, because it is a different robot.</p>
+<figure><img src="/assets/img/team-x-deep1.webp" alt="The first INTO THE DEEP robot in the pits: metal chassis, linear slides and a REV Expansion Hub, behind the blue 23512 bumper" width="860" height="820" class="figure-img" loading="lazy" decoding="async"><figcaption>The first INTO THE DEEP robot at The Play Space #2, December 7, 2024, where it took the Motivate Award.</figcaption></figure>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

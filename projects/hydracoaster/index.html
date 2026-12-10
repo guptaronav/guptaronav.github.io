@@ -96,6 +96,7 @@
 <li>A passive piezo buzzer on GPIO 7 makes three reminder tones. Each tone solves a different problem. 700 Hz suits users who cannot hear high frequencies. 3400 Hz is the resonance of the piezo, thus it is the loudest. 4200 Hz passes through headphones that cancel noise.</li>
 <li>An on-board NeoPixel flashes with the reminder. Thus the reminder is visible when the sound is off.</li>
 </ul>
+<figure><img src="/assets/img/hydracoaster-internals.webp" alt="The open coaster showing the ESP32-C6 Feather, the NAU7802 board, the load cell and the battery" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Inside the coaster. The load cell is the metal bar across the middle, with the NAU7802 converter at the top right and the ESP32-C6 Feather at the bottom left.</figcaption></figure>
 <h2>Firmware</h2>
 <ul>
 <li>The coaster finds sips from stable weight drops, corrects drift, writes the log to flash and gives reminders with no phone present.</li>
@@ -110,6 +111,7 @@
 <li>You can add a drink by hand, or select it from a catalogue of 61 drinks. Each drink has its own hydration factor.</li>
 <li>The app shows week and month charts, a 12-week heatmap, streaks and badges. It exports CSV files, takes quiet hours from the Health sleep schedule and has a home-screen widget.</li>
 </ul>
+<figure><img src="/assets/img/hydracoaster-app.webp" alt="The iOS app showing the daily intake ring and the list of recorded sips" width="411" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>The companion app. The ring shows intake against the daily goal.</figcaption></figure>
 <h2>Tests and what they miss</h2>
 <p>About 200 Swift Testing cases cover the app. Native tests cover the decision logic of the firmware. Two gaps are known and deliberate.</p>
 <p>The app tests run on the simulator only, because Bluetooth LE needs real hardware. The app exercises the data store at run time, not inside the test process. Thus the radio link and the on-device store are the parts with the highest risk and the least automatic cover.</p>

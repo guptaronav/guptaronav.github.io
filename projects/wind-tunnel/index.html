@@ -44,7 +44,8 @@
     "image": "https://guptaronav.github.io/assets/img/wind-tunnel.webp",
     "sameAs": [
       "https://github.com/guptaronav/wind-tunnel-controller",
-      "https://drive.google.com/file/d/127fWZjQ2nb-Qn_b_NwKwKz4MTpZqQBtf/view?usp=sharing"
+      "https://drive.google.com/file/d/127fWZjQ2nb-Qn_b_NwKwKz4MTpZqQBtf/view?usp=sharing",
+      "https://www.grc.nasa.gov/WWW/k-12/airplane/tunnozd.html"
     ],
     "creator": {
       "@id": "https://guptaronav.github.io/#person"
@@ -80,7 +81,7 @@
   <header class="project-head">
     <h1>Desktop Wind Tunnel</h1>
     <p class="meta-line"><span class="tag">Hardware</span><time datetime="2026-05-15">May 2026</time></p>
-    <p class="pills"><a href="https://github.com/guptaronav/wind-tunnel-controller" target="_blank" rel="noopener noreferrer">Source, STL files and wiring</a><a href="https://drive.google.com/file/d/127fWZjQ2nb-Qn_b_NwKwKz4MTpZqQBtf/view?usp=sharing" target="_blank" rel="noopener noreferrer">Demonstration video</a></p>
+    <p class="pills"><a href="https://github.com/guptaronav/wind-tunnel-controller" target="_blank" rel="noopener noreferrer">Source, STL files and wiring</a><a href="https://drive.google.com/file/d/127fWZjQ2nb-Qn_b_NwKwKz4MTpZqQBtf/view?usp=sharing" target="_blank" rel="noopener noreferrer">Demonstration video</a><a href="https://www.grc.nasa.gov/WWW/k-12/airplane/tunnozd.html" target="_blank" rel="noopener noreferrer">NASA Glenn: Wind Tunnel Design</a></p>
     <img src="/assets/img/wind-tunnel.webp" srcset="/assets/img/wind-tunnel-800.webp 800w, /assets/img/wind-tunnel.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="The assembled desktop wind tunnel with its clear test section" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
@@ -88,6 +89,7 @@
 <h2>Overview</h2>
 <p>This desktop wind tunnel shows the airflow over small models. The fan is at the exit end. It pulls air through the stack, thus no propeller disturbs the air before the test chamber.</p>
 <p>An ultrasonic mist maker adds fog at the inlet. The clear test section makes the flow visible. All the parts to build one are public: the STL files, the wiring tables and the firmware.</p>
+<figure><img src="/assets/img/wind-tunnel-assembled.webp" srcset="/assets/img/wind-tunnel-assembled-800.webp 800w, /assets/img/wind-tunnel-assembled.webp 1600w" alt="The assembled wind tunnel on a table, inlet at the left and fan at the right" width="1600" height="590" class="figure-img" loading="lazy" decoding="async"><figcaption>The assembled tunnel. The long curve on the left is the contraction cone, and the clear test chamber sits at the middle.</figcaption></figure>
 <h2>Airflow path</h2>
 <p>The mist enters at the inlet. The air then moves through the honeycomb and screen, the contraction cone, the test chamber, the diffuser and the fan.</p>
 <ul>
@@ -101,6 +103,7 @@
 <p>The cone wall follows a fifth-degree polynomial. A straight taper is not sufficient, and a cubic curve is not sufficient. Fifth degree is the lowest degree that obeys six conditions at the same time.</p>
 <p>The six conditions are the radius, the slope and the curvature at the inlet and at the outlet. A matched slope keeps the wall tangent to the straight duct at each end, thus there is no kink. A matched curvature prevents a sudden change in the pressure gradient.</p>
 <p>Each discontinuity can cause the boundary layer to separate. This adds turbulence immediately before the model.</p>
+<figure><img src="/assets/img/wind-tunnel-cone.webp" srcset="/assets/img/wind-tunnel-cone-800.webp 800w, /assets/img/wind-tunnel-cone.webp 1600w" alt="A plot of the contraction cone wall profile, flat at both ends with a smooth fall between them" width="1912" height="382" class="figure-img" loading="lazy" decoding="async"><figcaption>The cone wall profile. The curve is flat where it meets the duct at each end, thus the wall has no kink and no step in curvature.</figcaption></figure>
 <h2>Controller</h2>
 <p>A VIEWE UEDX24240013-MD50E board holds an ESP32-C3, a round display and a rotary encoder. The board runs ESPHome. The knob sets the fan speed with a 25 kHz PWM signal on GPIO 21. The display shows 0 to 250 mph.</p>
 <p>The fan is a Noctua NF-R8 redux-1800 PWM. It is 80 mm and four-pin, and it uses a 12 V supply at less than 0.1 A. The 12 V supply negative and the ESP32 ground must be common. If they are not common, the fan ignores the PWM signal.</p>

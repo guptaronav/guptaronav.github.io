@@ -204,3 +204,12 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 /* Nothing closes the page now that the footer is gone, so the last section
    needs its own breathing room before the viewport edge. */
 main { display: block; padding-bottom: clamp(72px, 4rem + 4vw, 128px); }
+
+/* Writing: the paper as a citation block rather than a one-line row. */
+.citation { border: 1px solid var(--line); border-radius: var(--radius-card); padding: 24px; }
+.citation h3 { font-size: 19px; line-height: 1.35; font-weight: 700; }
+.citation h3 a { text-decoration: underline; text-underline-offset: 3px; }
+.citation .where { display: block; margin-top: 8px; color: var(--muted); font-size: 15px; }
+.citation .pills { justify-content: flex-start; margin: 16px 0 0; }
+.year-h { margin: 28px 0 4px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted); }

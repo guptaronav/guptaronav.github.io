@@ -5,7 +5,9 @@
   --text: oklch(0.145 0 0);
   --muted: oklch(0.446 0.03 256.8);
   --line: oklch(0.922 0 0);
-  --accent: oklch(0.66 0.17 45);
+  /* Black and white only: the accent is just the text colour, so hover and
+     focus states read as emphasis rather than as a second hue. */
+  --accent: var(--text);
   --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   --radius-card: 16px;
   --radius-img: 14px;
@@ -43,7 +45,8 @@ h1, h2, h3, p, ul, figure { margin: 0; }
 
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
-.mark { display: grid; place-items: center; width: 48px; height: 48px; text-decoration: none; margin-left: 8px; }
+.mark { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-left: 8px; }
+.mark .avatar { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
 .site-header nav { display: flex; align-items: center; gap: 24px; }
 .nav-links, .nav-icons { display: flex; align-items: center; list-style: none; padding: 0; }
 .nav-links { gap: 20px; font-size: 15px; font-weight: 500; }
@@ -92,8 +95,8 @@ section + section { margin-top: 96px; }
 /* Home: About / Recognition / Writing as a compact two-column split */
 .split { display: grid; gap: 0 48px; }
 @media (min-width: 1024px) { .split { grid-template-columns: 260px 1fr; } .split .section-h { font-size: 36px; } }
-.headshot { width: 112px; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-img); }
-@media (min-width: 640px) { .headshot { width: 136px; } }
+.headshot { width: 120px; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-img); }
+@media (min-width: 640px) { .headshot { width: 164px; } }
 .note { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
 .sub-h { font-size: 18px; font-weight: 700; margin: 32px 0 8px; }
 .sub-h.first { margin-top: 0; }
@@ -113,7 +116,7 @@ section + section { margin-top: 96px; }
 
 /* Standalone link rows: WCAG 2.5.8 wants a 24px target, and these are lists of
    links rather than links inside a sentence, so the inline exception does not apply. */
-.plain a, .rows .where a, .site-footer a, .nav-links a,
+.plain a, .rows .where a, .nav-links a,
 .links a, .byline a { display: inline-block; padding-block: 4px; }
 
 /* Prose (project pages and About) */
@@ -142,9 +145,6 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 .project-cover.text-cover { aspect-ratio: 21 / 9; }
 
 /* Footer */
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 96px; padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-.site-footer a { text-decoration: none; }
-.site-footer a:hover { color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -198,5 +198,5 @@ figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-to
 .dark::view-transition-new(root) { z-index: 0; }
 
 /* The logo mark: one keyed PNG, tinted per theme. */
-.mark img { width: 30px; height: auto; display: block; filter: invert(1); }
-.dark .mark img { filter: none; }
+.mark .logo { width: 30px; height: auto; display: block; filter: invert(1); }
+.dark .mark .logo { filter: none; }

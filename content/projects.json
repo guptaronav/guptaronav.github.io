@@ -1,0 +1,1124 @@
+[
+  {
+    "slug": "alzheimers-gene-circuit",
+    "title": "Inflammation-Gated Gene Circuit",
+    "tag": "Research",
+    "cover": {
+      "src": "img/alzheimers.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Figure from the paper showing SynNotch circuit logic at the astrocyte-microglia interface"
+    },
+    "summary": "Peer-reviewed paper in Frontiers in Aging Neuroscience proposing a SynNotch-PiggyBac circuit that releases IL-10 only where Alzheimer’s inflammation is active.",
+    "body": [
+      {
+        "h": "The problem"
+      },
+      {
+        "p": "Interleukin-10 (IL-10) is anti-inflammatory, but the published evidence pulls in two directions. Constitutive IL-10 overexpression in amyloid precursor protein transgenic mice increased plaque burden by suppressing microglial clearance, while deleting IL-10 restricted amyloidosis in one setting and worsened tau hyperphosphorylation in another."
+      },
+      {
+        "p": "We read that pattern as IL-10 carrying opposite signs on the two principal pathologies of Alzheimer’s disease. Any therapy that holds it at a fixed concentration is therefore committed in advance to being wrong about one of them."
+      },
+      {
+        "h": "The hypothesis"
+      },
+      {
+        "p": "We propose a falsifiable alternative: inflammation-gated IL-10 expression, silent at baseline and switching on only where inflammatory signalling is active, may suppress damaging signalling while limiting the impairment of microglial phagocytosis that continuous exposure causes."
+      },
+      {
+        "h": "The design"
+      },
+      {
+        "ul": [
+          "An adeno-associated viral vector delivers the circuit to the central nervous system.",
+          "A synthetic Notch (SynNotch) receptor on an engineered astrocyte senses membrane-bound TNF-α displayed by activated microglia, so the trigger is physical contact with inflammation rather than a diffuse signal.",
+          "Receptor cleavage releases a Gal4-VP64 transcription factor that drives IL-10 from a UAS promoter.",
+          "A PiggyBac transposase vector makes the therapeutic cassette durable once triggered, so benefit does not depend on repeat infusions. The transposase cassette is self-inactivating.",
+          "The loop is self-limiting by construction: IL-10 lowers inflammation, surface TNF-α declines, and transcription falls."
+        ]
+      },
+      {
+        "img": {
+          "src": "img/alzheimers.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Circuit logic and the two vector maps from the paper"
+        },
+        "caption": "Figure 1 from the paper (CC BY 4.0): circuit logic, the 4,610 bp donor vector and the 3,036 bp transposase vector."
+      },
+      {
+        "h": "Status"
+      },
+      {
+        "p": "This is a hypothesis and design framework, not a validated therapy. The paper sets out the bench, organoid and animal tests that would falsify it, with explicit go/no-go gates. Submitted April 2026, accepted August, published 9 October 2026 after peer review."
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper (DOI, open access)",
+        "url": "https://doi.org/10.3389/fnagi.2026.1866161"
+      },
+      {
+        "label": "PubMed record",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42920686/"
+      },
+      {
+        "label": "Full text on PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13690785/"
+      },
+      {
+        "label": "Project page, Neuro Health Alliance",
+        "url": "https://neurohealthalliance.org/research.html"
+      }
+    ]
+  },
+  {
+    "slug": "easyread",
+    "title": "EasyRead",
+    "tag": "Venture",
+    "cover": {
+      "src": "img/easyread.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Slide from the EasyRead pitch showing the target market in four tiers"
+    },
+    "summary": "A reading tool for students with dyslexia. Top 100 finalist in the 2026 Blue Ocean Student Entrepreneur Competition.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "EasyRead is a reading tool for students with dyslexia, built with Elan Jain and pitched to the Blue Ocean Student Entrepreneur Competition in 2026. It reached the Top 100."
+      },
+      {
+        "p": "Blue Ocean’s own write-up of the cycle describes it as addressing a challenge that affects a large share of learners and often goes unsupported."
+      },
+      {
+        "h": "Market framing"
+      },
+      {
+        "p": "The pitch separates readers into the current market, those already using dyslexia-specific assistive tools, and three tiers beyond it: readers dissatisfied with loud, audio-based tools who want something quieter; readers who avoid existing tools because of stigma or discomfort; and undiagnosed students and adults who have never considered assistive technology."
+      },
+      {
+        "h": "Recognition"
+      },
+      {
+        "p": "The Top 100 placement is recorded as a verifiable credential issued 20 May 2026."
+      }
+    ],
+    "links": [
+      {
+        "label": "Pitch video",
+        "url": "https://www.youtube.com/watch?v=zr1xOEmIJCQ"
+      },
+      {
+        "label": "Verified credential",
+        "url": "https://credsverse.com/credentials/86951f85-a881-4927-8ca9-4b9f2dc9960d"
+      },
+      {
+        "label": "Blue Ocean write-up",
+        "url": "https://blueoceancompetition.org/senior-project-ideas/"
+      }
+    ]
+  },
+  {
+    "slug": "daily-orbit",
+    "title": "Daily Orbit",
+    "tag": "NASA Space Apps",
+    "cover": {
+      "src": "img/daily-orbit.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Daily Orbit landing page showing the crew view and mission day"
+    },
+    "summary": "A one-minute daily health check for astronauts on long missions. Diligence Award at NASA Space Apps Rohnert Park 2026.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "Daily Orbit answers the 2026 NASA Space Apps Challenge brief “Create Health Monitoring Software for Astronauts on Space Missions”. It runs in the browser, works offline after the first visit and keeps all data on the device. It is a prototype, not a medical device."
+      },
+      {
+        "p": "Built with team Our Apollo-gies (Ronav Gupta, Evode Manirahari, Arnav Jain, Jingbo Xia), which received the Diligence Award at the Rohnert Park local event."
+      },
+      {
+        "h": "How it works"
+      },
+      {
+        "ul": [
+          "A mirror check of about a minute: the webcam reads pulse and blinking, two quick vision tests check each eye, and a few taps record sleep, mood and symptoms. Bad lighting or framing triggers a retake rather than a guess.",
+          "Every reading is compared with that person’s own baseline, not a population average, then resolved into one mission call — Go, Go with limits, or No-go — with the checks behind it shown.",
+          "Before an alert escalates, the app asks whose change it is: the individual’s, the whole crew’s (air, food, schedule) or a faulty sensor, so a broken cuff never climbs the ladder.",
+          "Messages to Earth carry the real light-time delay, computed from JPL planet positions, along with the next solar-conjunction blackout."
+        ]
+      },
+      {
+        "h": "Grounded in real data"
+      },
+      {
+        "p": "The app bundles NASA bed-rest case report forms, DONKI solar particle events, LRO CRaTER dose rates and GOES proton flux at build time, and makes no network calls while running. Replaying one bed-rest participant day by day, the current rules hold their real weight loss at Act on 12 of 18 days, against 3 under the earlier rules, with no extra false alarms. That is one person on a ground analog: a sanity check, not clinical validation."
+      },
+      {
+        "p": "Of its 28 indicators, six are the ones the brief names. Simulated crew members are labelled as such on every screen."
+      }
+    ],
+    "links": [
+      {
+        "label": "Live app",
+        "url": "https://guptaronav.github.io/daily-orbit/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/daily-orbit"
+      },
+      {
+        "label": "Local award announcement",
+        "url": "https://edeon.sonoma.edu/nasaspaceapps-26/winners/"
+      },
+      {
+        "label": "Challenge brief",
+        "url": "https://www.spaceappschallenge.org/2026/challenges/health-monitoring-software/"
+      }
+    ]
+  },
+  {
+    "slug": "ftc-bonfire",
+    "title": "FTC Bonfire",
+    "tag": "Platform",
+    "cover": {
+      "src": "img/ftc-bonfire.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "FTC Bonfire home page: scout in real-time, scale to the top"
+    },
+    "summary": "Scouting and analytics platform for FIRST Tech Challenge: live OPR/DPR/CCWM, alliance compatibility and an offline-first mobile app. Spring Boot, React and Flutter.",
+    "body": [
+      {
+        "h": "The problem"
+      },
+      {
+        "p": "Most FTC scouting is notes on paper and spreadsheets. By the time the numbers are usable, alliance selection has passed. FTC Bonfire puts match data in front of teams while it still changes decisions."
+      },
+      {
+        "h": "What it does"
+      },
+      {
+        "ul": [
+          "Live analytics: Offensive Power Rating, Defensive Power Rating, Calculated Contribution to Winning Margin and per-phase metrics update as matches finish.",
+          "A compatibility index for evaluating alliance partners, plus observations shared between teams.",
+          "Scoreboard parsing from a photograph, robot profiles and a parts exchange.",
+          "Event, match and ranking data synchronised from the official FIRST FTC Events API."
+        ]
+      },
+      {
+        "h": "Architecture"
+      },
+      {
+        "ul": [
+          "Backend: Spring Boot with JWT authentication, TOTP two-factor authentication, BCrypt hashing and role-based access control across system and team roles.",
+          "An FTC Events API client with retry and exponential backoff, configurable rate limiting and health checks.",
+          "Web console: React 18 and TypeScript on Vite, Tailwind CSS, React Hook Form with Zod validation, Recharts.",
+          "Mobile: Flutter and Dart with Riverpod, storing everything in SQLite so scouting works offline and syncs later; tokens held in encrypted secure storage."
+        ]
+      },
+      {
+        "p": "I wrote the platform’s launch announcement, scouting guide and technology-stack write-up, and am the main contributor to the server, web console and mobile repositories."
+      }
+    ],
+    "links": [
+      {
+        "label": "FTC Bonfire",
+        "url": "https://ftc.ignitepathways.org/"
+      },
+      {
+        "label": "Announcement",
+        "url": "https://www.ignitepathways.org/post/ftc-bonfire"
+      },
+      {
+        "label": "Technology stack write-up",
+        "url": "https://www.ignitepathways.org/post/ftc-bonfire-tech-stack"
+      },
+      {
+        "label": "Scouting how-to guide",
+        "url": "https://www.ignitepathways.org/post/ftc-bonfire-scouting-how-to-guide"
+      }
+    ]
+  },
+  {
+    "slug": "hydracoaster",
+    "title": "HydraCoaster",
+    "tag": "Embedded",
+    "cover": {
+      "src": "img/hydracoaster.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "The HydraCoaster coaster beside a power bank"
+    },
+    "summary": "ESP32-C6 smart drink coaster. Detects sips from a load cell, runs hydration reminders on its own, and syncs to a SwiftUI app over Bluetooth LE.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "HydraCoaster measures how much you drink by weighing the glass. It works standalone; the companion iOS app adds history, goals and Apple Health logging."
+      },
+      {
+        "h": "Why it works this way"
+      },
+      {
+        "p": "Measuring the container instead of instrumenting it is the decision the rest follows from: any glass the user already owns works, and there is nothing to remember to refill or carry. The cost is that a load cell measures everything on it, so the firmware has to tell a sip from a glass being set down, picked up or nudged — which is why sip detection waits for the weight to settle and why auto-zero exists at all."
+      },
+      {
+        "p": "Keeping that logic in a plain C++ library, separate from the hardware, is what makes it testable: drift correction and sip thresholds are exactly the parts that are painful to debug on a device and easy to verify on a desktop."
+      },
+      {
+        "h": "Hardware"
+      },
+      {
+        "ul": [
+          "ESP32-C6 Feather with an NAU7802 24-bit ADC reading a load cell.",
+          "Passive piezo buzzer with three reminder tones: 700 Hz for listeners with high-frequency hearing loss, 3400 Hz at the piezo’s resonance for loudness, and 4200 Hz to carry past noise-cancelling headphones.",
+          "An on-board NeoPixel flashes in sync with the reminder."
+        ]
+      },
+      {
+        "h": "Firmware"
+      },
+      {
+        "ul": [
+          "Detects sips from settled weight drops and corrects sensor drift automatically.",
+          "Logs drinks to flash and runs reminders with no phone present.",
+          "The decision logic — sip detection, auto-zero, reminders — is plain C++ in its own library, unit-tested natively with no hardware attached.",
+          "A development build adds Wi-Fi over-the-air flashing; the product build is Bluetooth LE only."
+        ]
+      },
+      {
+        "img": {
+          "src": "img/hydracoaster-hw.webp",
+          "width": 776,
+          "height": 900,
+          "alt": "HydraCoaster hardware during first-flash bring-up"
+        },
+        "caption": "Hardware bring-up."
+      },
+      {
+        "h": "iOS app"
+      },
+      {
+        "ul": [
+          "Backfills the sip log over Bluetooth LE and writes each sip to Apple Health.",
+          "A daily goal, fixed or derived from body metrics, scaled up on hot or dry days from weather data; the app pushes the adjusted reminder interval back to the coaster.",
+          "History charts, a 12-week heatmap, CSV export, quiet hours taken from the Health sleep schedule, and a home-screen widget.",
+          "Around 200 Swift Testing cases. The firmware-to-app Bluetooth contract lives in one document that both sides follow."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/HydraCoaster"
+      }
+    ]
+  },
+  {
+    "slug": "wind-tunnel",
+    "title": "Desktop Wind Tunnel",
+    "tag": "Hardware",
+    "cover": {
+      "src": "img/wind-tunnel.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "The assembled desktop wind tunnel with its clear test section"
+    },
+    "summary": "Open-circuit wind tunnel with mist flow visualisation, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "A desktop wind tunnel for watching airflow over small models. A fan at the exit pulls air through the stack, and an ultrasonic mist maker injects fog at the inlet so the flow is visible through the clear test section."
+      },
+      {
+        "h": "Airflow path"
+      },
+      {
+        "p": "Honeycomb and screen inlet → contraction cone → test chamber → diffuser → fan."
+      },
+      {
+        "ul": [
+          "The honeycomb forces air through parallel cells, killing swirl and sideways motion; the fine screen behind it breaks up the smaller eddies and evens out velocity, since faster air meets more resistance passing through the mesh.",
+          "The contraction cone narrows the duct, accelerating and smoothing the flow before the test chamber. Its wall follows a 5th-degree polynomial profile.",
+          "The diffuser widens the duct again to recover pressure before the fan.",
+          "A top door opens the test chamber without disassembling the tunnel."
+        ]
+      },
+      {
+        "h": "Controller"
+      },
+      {
+        "p": "An ESP32-C3 running ESPHome reads a rotary knob and drives fan speed over PWM. A round display shows the simulated speed of the test object from 0 to 250 mph, updating as the knob turns."
+      }
+    ],
+    "links": [
+      {
+        "label": "Source, STL files and wiring",
+        "url": "https://github.com/guptaronav/wind-tunnel-controller"
+      },
+      {
+        "label": "Demonstration video",
+        "url": "https://drive.google.com/file/d/127fWZjQ2nb-Qn_b_NwKwKz4MTpZqQBtf/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "slug": "bumble",
+    "title": "Bumble",
+    "tag": "Hackathon",
+    "cover": {
+      "src": "img/bumble.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "The Bumble companion app showing a braille lesson"
+    },
+    "summary": "A tactile braille and Morse code trainer for blind, deaf and deafblind learners on one ESP32 device. Built at Milpitas Hacks 3.",
+    "body": [
+      {
+        "h": "Why"
+      },
+      {
+        "p": "Assistive technology for blind users usually leans on sound, and technology for deaf users leans on sight. For people who are both deaf and blind, neither workaround is available. Bumble teaches braille and Morse code through touch, so one device serves all three groups."
+      },
+      {
+        "h": "One device, four tracks"
+      },
+      {
+        "p": "The insight the device rests on is that braille and Morse are both binary codes over time and space, so one 3×3 grid of tactile buttons plus a vibration motor can express either. That is what lets a single piece of hardware serve blind, deaf and deafblind learners rather than three separate products — and why the gamified sighted-and-hearing track matters commercially: it is the reason a school would buy one at all."
+      },
+      {
+        "h": "How it adapts"
+      },
+      {
+        "ul": [
+          "Blind learners use the tactile 3×3 dot grid with audio on a phone or computer reinforcing the braille lesson.",
+          "Deaf learners use the visual and tactile elements of the same grid, with no sound required.",
+          "Deafblind learners follow a Morse curriculum delivered entirely through the dot buttons and vibration feedback.",
+          "Sighted, hearing learners get a gamified track with points and a leaderboard, which makes the same hardware worth putting in a classroom."
+        ]
+      },
+      {
+        "h": "Build"
+      },
+      {
+        "ul": [
+          "An ESP32 DEVKIT V1 reads a grid of tactile dot buttons and drives a coin vibration motor, housed in a plastic and plexiglass enclosure.",
+          "Firmware maps the 3×3 grid to both braille and Morse, and times the vibration motor so dots and dashes are distinguishable by touch alone.",
+          "A companion app holds the curriculum logic for all four tracks, plus audio for blind users and visual feedback for deaf users."
+        ]
+      },
+      {
+        "img": {
+          "src": "img/bumble-device.webp",
+          "width": 423,
+          "height": 573,
+          "alt": "The Bumble prototype on a breadboard with the ESP32 and tactile buttons wired up"
+        },
+        "caption": "The prototype during the hackathon."
+      },
+      {
+        "p": "Built with Avaneesh Shetti, Damodar Kriplani and Raghav G, and submitted to Milpitas Hacks 3."
+      }
+    ],
+    "links": [
+      {
+        "label": "Devpost submission",
+        "url": "https://devpost.com/software/bumble-vt948n"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/C1ip3D/Bumble"
+      }
+    ]
+  },
+  {
+    "slug": "sideline",
+    "title": "Sideline",
+    "tag": "iOS",
+    "cover": {
+      "src": "img/sideline.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Sideline on an unfolded foldable iPhone, showing the sign-in screen"
+    },
+    "summary": "Concussion checks from the phone camera, read against each athlete’s own baseline. Flags measured signs; a licensed provider makes every return-to-play call.",
+    "body": [
+      {
+        "h": "The problem"
+      },
+      {
+        "p": "Sideline concussion checks mostly rest on asking the athlete how they feel. Athletes who want to keep playing under-report, and a coach has no instrument to check against. Sideline replaces the question with a measurement an athlete cannot talk past."
+      },
+      {
+        "h": "The tests"
+      },
+      {
+        "ul": [
+          "Light Response: pupillary light reflex amplitude and pupil asymmetry.",
+          "Follow the Dot: saccade peak velocity and smooth-pursuit gain.",
+          "Hold & Look: blink rate and gaze steadiness.",
+          "Close-up Eye Photo: a rear-camera image of each eye, saved for the clinician."
+        ]
+      },
+      {
+        "h": "Design decisions"
+      },
+      {
+        "ul": [
+          "Each athlete records one baseline; every later result is read against their own values, so a naturally fast-eyed athlete who slows down is still caught.",
+          "Every test, biomarker and threshold is a node in a knowledge graph with a stable code and a cited source, so any number on screen can be traced back to how it was measured.",
+          "Three roles, three layouts: coach on iPhone, athlete on iPhone, healthcare provider on iPad in landscape with a case queue.",
+          "Sideline measures and flags. A licensed provider approves every return-to-sport step. Built in SwiftUI with ARKit."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/Sideline"
+      }
+    ]
+  },
+  {
+    "slug": "big-bertha",
+    "title": "Big Bertha nosecone study",
+    "tag": "Aerospace",
+    "cover": {
+      "src": "img/big-bertha.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A modified Estes Big Bertha model rocket standing on a wooden floor, fitted with a printed Von Karman nosecone"
+    },
+    "summary": "An Estes Big Bertha flown with interchangeable printed nosecones, with altimeter apogee compared against OpenRocket, OpenFOAM and my own JSBSim build.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "Nosecone shape is the textbook example of subsonic drag being counter-intuitive: the sharpest cone is not the lowest-drag one, and the ranking changes with Mach number. Model rocketry sits deep in the subsonic regime, where the differences are real but small — which makes it a good test of whether the tools I use actually resolve what they claim to."
+      },
+      {
+        "p": "The airframe is an Estes Big Bertha, chosen because it is large, stable, well documented, and flies the same way every time. Holding the airframe, motor and fins constant and swapping only the nosecone isolates the one variable."
+      },
+      {
+        "h": "Method"
+      },
+      {
+        "ul": [
+          "Printed nosecones in different profiles — including a Von Karman — to a common shoulder diameter, so any cone fits the same body tube without other changes.",
+          "Flown on the same motor type from the same field, logging each flight with an onboard altimeter.",
+          "Apogee from the altimeter is the measured quantity: it is the single number that integrates the whole drag history of the ascent."
+        ]
+      },
+      {
+        "h": "Three predictions, one measurement"
+      },
+      {
+        "p": "The point of the study is the disagreement between the tools, not any one number:"
+      },
+      {
+        "ul": [
+          "OpenRocket applies the standard semi-empirical drag build-up used across model rocketry. Fast, and the baseline every hobbyist would use.",
+          "OpenFOAM resolves the flow around each cone directly, so it should capture differences the correlations only approximate — at the cost of meshing each geometry and justifying the turbulence model.",
+          "JSBSim, through the WebAssembly build I wrote, flies each configuration as a six-degree-of-freedom trajectory rather than a drag estimate, so it folds in the parts a static coefficient misses."
+        ]
+      },
+      {
+        "p": "Each tool predicts apogee for each nosecone; the altimeter says which prediction was closest. Where a model misses, the interesting question is whether it misses by a constant offset — a calibration problem — or ranks the cones in the wrong order, which would mean it is not resolving the physics at all."
+      },
+      {
+        "img": {
+          "src": "img/big-bertha-detail.webp",
+          "width": 337,
+          "height": 639,
+          "alt": "Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe"
+        },
+        "caption": "A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away."
+      },
+      {
+        "h": "Status"
+      },
+      {
+        "p": "Ongoing. Flights and analysis are in progress, and no results are published here yet — the comparison is only worth anything once every configuration has flown enough times to separate the differences from the scatter."
+      }
+    ],
+    "links": [
+      {
+        "label": "JSBSim Mission Control",
+        "url": "https://github.com/guptaronav/jsbsim-wasm"
+      },
+      {
+        "label": "OpenRocket",
+        "url": "https://openrocket.info/"
+      },
+      {
+        "label": "OpenFOAM",
+        "url": "https://www.openfoam.com/"
+      }
+    ]
+  },
+  {
+    "slug": "jsbsim-wasm",
+    "title": "JSBSim Mission Control",
+    "tag": "Simulation",
+    "cover": {
+      "src": "img/jsbsim-wasm.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "JSBSim Mission Control showing telemetry tiles, charts, a live event log and a GPS trajectory"
+    },
+    "summary": "A browser mission-control console over JSBSim compiled to WebAssembly: live telemetry tiles, charts, an event stream and a trajectory view.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "JSBSim is an open-source flight dynamics model. This project builds on a fork of 0x62/jsbsim-wasm, which compiles JSBSim to WebAssembly and wraps it in a TypeScript SDK, and adds a mission-control interface so a simulated flight can be driven and watched entirely in the browser."
+      },
+      {
+        "h": "Why in the browser"
+      },
+      {
+        "p": "Running the flight dynamics model in the browser removes the install step that normally keeps simulation tools away from anyone who has not already committed to them. The trade is that WebAssembly gives no filesystem and no threads by default, so the SDK boundary has to carry the aircraft definition and the telemetry stream explicitly rather than relying on the host."
+      },
+      {
+        "h": "The console"
+      },
+      {
+        "ul": [
+          "Configurable telemetry tiles for velocity, acceleration, altitude, mission time and link RSSI.",
+          "A multi-series telemetry chart with series added or removed live.",
+          "A searchable, pausable event stream of sensor channels — IMU accelerometer and gyroscope, GPS fix, barometer, kinematics — with sequence numbers.",
+          "A GPS trajectory view and a rocket view showing altitude, speed, heading, pitch and roll.",
+          "Simulation control over tick interval, duration and initial altitude, plus a separate model designer."
+        ]
+      },
+      {
+        "p": "The upstream tooling and SDK are by 0x62; the mission-control and model-designer interface is my work on the fork."
+      }
+    ],
+    "links": [
+      {
+        "label": "Live console",
+        "url": "https://guptaronav.github.io/jsbsim-wasm/"
+      },
+      {
+        "label": "Fork on GitHub",
+        "url": "https://github.com/guptaronav/jsbsim-wasm"
+      },
+      {
+        "label": "Upstream project",
+        "url": "https://github.com/0x62/jsbsim-wasm"
+      }
+    ]
+  },
+  {
+    "slug": "cosmic-playground",
+    "title": "Cosmic Playground",
+    "tag": "Simulation",
+    "cover": {
+      "src": "img/cosmic-playground.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Cosmic Playground rendering a solar system with orbit trails"
+    },
+    "summary": "Interactive N-body gravity sandbox in C++17 and OpenGL 4.1: planets, stars, neutron stars and black holes with orbit trails and a curved spacetime grid.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "A real-time gravity sandbox. Bodies attract each other under Newtonian gravity, leave orbit trails and warp a grid that stands in for spacetime curvature. Preset scenes include a solar system, binary stars and a planet near a black hole."
+      },
+      {
+        "h": "Why these numerics"
+      },
+      {
+        "p": "Both numerical choices exist to fix the same failure. Pairwise Newtonian gravity goes singular as separation approaches zero, so a close pass sends the force — and the simulation — to infinity. Softening bounds the force without altering behaviour at ordinary separations, and Velocity Verlet is symplectic, so orbits hold their shape over long runs instead of spiralling from accumulated integration error. Naive Euler stepping fails visibly within a few orbits."
+      },
+      {
+        "h": "The physics"
+      },
+      {
+        "ul": [
+          "Pairwise Newtonian gravity in vector form, so each body knows which way to be pushed.",
+          "Gravitational softening replaces r² with r² + ε², keeping the integrator stable when two bodies pass very close without changing the physics at normal distances. ε is adjustable at runtime.",
+          "Velocity Verlet integration, which holds energy far better than naive Euler stepping over long orbits."
+        ]
+      },
+      {
+        "p": "The repository derives every equation in the simulation from first principles. The project was inspired by kavan010’s videos on gravity."
+      }
+    ],
+    "links": [
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/Cosmic-Playground"
+      }
+    ]
+  },
+  {
+    "slug": "flipsmith",
+    "title": "flipsmith",
+    "tag": "Software",
+    "cover": {
+      "src": "img/flipsmith.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "The flipsmith drawing canvas with its page strip and palette"
+    },
+    "summary": "Draw a flipbook in the browser and download a real animated GIF. LZW compression and the GIF89a container written from scratch, with no GIF library at runtime.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "flipsmith is a browser flipbook editor whose output is a GIF encoded entirely by code in the repository. Every byte of the file comes out of this project."
+      },
+      {
+        "h": "The encoder"
+      },
+      {
+        "ul": [
+          "Variable-width LZW codes with dictionary resets at 4096 entries.",
+          "LSB-first bit packing and sub-block framing.",
+          "The NETSCAPE2.0 loop extension, and a per-frame graphic control block carrying the delay."
+        ]
+      },
+      {
+        "h": "Why it stays sharp"
+      },
+      {
+        "p": "The app draws in indexed-colour space from the start: each page is an array of indices into a fixed 16-colour palette, so there is no quantisation step and no antialiasing artifacts. The GIF encodes exactly the pixels you drew, and the live preview is the encoded file itself, handed to the browser’s own decoder."
+      }
+    ],
+    "links": [
+      {
+        "label": "Live app",
+        "url": "https://guptaronav.github.io/flipsmith/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/flipsmith"
+      }
+    ]
+  },
+  {
+    "slug": "schoolpool",
+    "title": "SchoolPool",
+    "tag": "iOS",
+    "cover": {
+      "src": "img/schoolpool.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "SchoolPool running on an iPhone: pool together, lift each other"
+    },
+    "summary": "Native iOS carpooling app for school communities: school-scoped rides, seat requests, live ride status, per-ride chat and student ID verification.",
+    "body": [
+      {
+        "h": "Overview"
+      },
+      {
+        "p": "SchoolPool lets students and parents post and join rides to school. Rides are scoped to a single school, and students verify with a student ID that an administrator reviews before they can take part."
+      },
+      {
+        "h": "The trust boundary"
+      },
+      {
+        "p": "Scoping rides to a single school and gating entry on an administrator-reviewed student ID is the whole safety model. Carpooling between strangers is a different, much harder product; carpooling inside one school community is tractable because the school already knows who belongs. Every other feature — seat requests the driver approves, per-ride chat, ratings — assumes that boundary holds."
+      },
+      {
+        "h": "Features"
+      },
+      {
+        "ul": [
+          "Ride creation, discovery and search within a school.",
+          "Seat requests the driver accepts or declines.",
+          "Ride status from open to in progress to completed or cancelled, with local notifications on each change.",
+          "Per-ride chat, post-ride ratings and trip history.",
+          "Built in SwiftUI against a Firebase backend, with a browser demo running on the real backend."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Browser demo",
+        "url": "https://guptaronav.github.io/SchoolPool/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/guptaronav/SchoolPool"
+      }
+    ]
+  },
+  {
+    "slug": "batman",
+    "title": "Batman",
+    "tag": "FTC Robot",
+    "cover": {
+      "src": "img/batman.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Batman, TEAM X's second-generation CENTERSTAGE robot, seen from the front with the TEAM X bumper"
+    },
+    "summary": "Batboy rebuilt on what the first robot taught us. Won the Innovate Award sponsored by RTX, Inspire 3rd and Think 2nd, and reached the NorCal Regional Championship.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "Batman is the second-generation CENTERSTAGE robot, built on Batboy's architecture rather than replacing it. The arm, wrist and claw layout stayed; what changed was everything that had proved fragile or imprecise in competition."
+      },
+      {
+        "h": "What changed, and why"
+      },
+      {
+        "ul": [
+          "Claw: reprofiled to be more precise and more forgiving at once — tighter on the pixel's registered position, looser about the approach angle, so a drive-team error no longer meant a dropped pixel.",
+          "Skin and casing: printed panels over the frame. These stiffen the structure against the flex Batboy showed, protect the wiring from contact during matches, and give the robot a finished presentation in the pit, which matters for judged awards.",
+          "Structure: parts that flexed under load on Batboy were redrawn with more material where the loads actually were, which we knew by then from watching the first robot fail."
+        ]
+      },
+      {
+        "p": "The decision worth defending is that this was an iteration, not a clean sheet. A rookie team has one season of learning banked in its first robot; throwing the geometry away would have thrown that away too. Keeping the kinematics and rebuilding the execution let us spend the whole budget on the parts that were actually wrong."
+      },
+      {
+        "img": {
+          "src": "img/team-x-batman.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Batman: the same arm and claw layout as Batboy, rebuilt with printed skin panels over the frame"
+        },
+        "caption": "Batman. The printed skin stiffens the frame and protects the wiring. Photo: IGNITE Pathways."
+      },
+      {
+        "h": "Results"
+      },
+      {
+        "p": "At the CA-NorCal Google Qualifier, Batman took the Innovate Award sponsored by RTX, Inspire Award 3rd Place and Think Award 2nd Place. At Santa Clara #3 the team was a finalist alliance captain and took Innovate 2nd Place. TEAM X advanced to the NorCal Regional Championship in its rookie year."
+      },
+      {
+        "p": "The Innovate and Think awards are judged on the design process and the engineering notebook rather than on match results, so they are the ones that reflect the iteration above most directly."
+      }
+    ],
+    "links": [
+      {
+        "label": "TEAM X on FTC Events (FIRST)",
+        "url": "https://ftc-events.firstinspires.org/team/23512"
+      },
+      {
+        "label": "2023–24 season and awards",
+        "url": "https://ftc-events.firstinspires.org/2023/team/23512"
+      },
+      {
+        "label": "Batman on the IGNITE site",
+        "url": "https://www.ignitepathways.org/batman"
+      },
+      {
+        "label": "Dublin Patch coverage",
+        "url": "https://patch.com/california/dublin/dublin-middle-school-robotics-team-makes-award-winning-robot"
+      }
+    ]
+  },
+  {
+    "slug": "batboy",
+    "title": "Batboy",
+    "tag": "FTC Robot",
+    "cover": {
+      "src": "img/batboy.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Batboy, TEAM X's rookie FTC robot, on the practice field"
+    },
+    "summary": "TEAM X's rookie robot for CENTERSTAGE (2023–24): a printed chassis with an arm, wrist and two-finger claw, designed for repeatability over reach.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "TEAM X (#23512) formed in July 2023 as a rookie team of four with no prior FTC experience. Batboy was the first robot we built. I was Team Captain and Design Lead: I owned the CAD in Onshape and the printed parts, and ran the build schedule."
+      },
+      {
+        "p": "CENTERSTAGE scores by placing hexagonal pixels on a vertical backdrop and in floor-level spike marks. The scoring surface is close to the floor and the pixels are light, so the task rewards a manipulator that can be placed accurately and repeatedly rather than one that can reach far or lift heavy."
+      },
+      {
+        "h": "Architecture"
+      },
+      {
+        "p": "The layout borrows from the human arm, which was a deliberate choice: it gave us a vocabulary for discussing the design before we had any FTC instinct to fall back on."
+      },
+      {
+        "ul": [
+          "Shoulder: a single motorised joint lifting the arm from stowed to scoring height.",
+          "Wrist: an independent servo joint so the claw angle stays correct through the arm's whole sweep, instead of the pixel tipping as the shoulder rotates.",
+          "Claw: two opposed printed fingers, driven by one servo, sized around the pixel rather than around a generic gripper.",
+          "Chassis: a printed frame carrying the Control Hub, battery and drivetrain, with the arm mounted high so the claw clears the backdrop lip."
+        ]
+      },
+      {
+        "h": "Design decisions"
+      },
+      {
+        "p": "Nearly every judgement call went towards predictability. A faster arm would have won cycles but cost placement accuracy, and a rookie drive team cannot recover from a dropped pixel quickly enough for the speed to pay. We traded reach and speed for a manipulator that behaved the same way every time."
+      },
+      {
+        "p": "Printing the structure rather than cutting it let us iterate overnight: a fingertip profile that did not hold a pixel squarely was redrawn in Onshape, printed, and tested the next day. The cost was stiffness, which is what pushed the rebuild that became Batman."
+      },
+      {
+        "img": {
+          "src": "img/team-x-batboy.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Batboy on the practice field: a printed chassis with a lifting arm, wrist and two-finger claw"
+        },
+        "caption": "Batboy on the practice field. Photo: IGNITE Pathways."
+      },
+      {
+        "h": "Outcome"
+      },
+      {
+        "p": "Batboy was the robot the team learned on. Its limits — flex in the printed structure, a claw that was forgiving in one axis but not the other — defined the brief for its replacement."
+      }
+    ],
+    "links": [
+      {
+        "label": "TEAM X on FTC Events (FIRST)",
+        "url": "https://ftc-events.firstinspires.org/team/23512"
+      },
+      {
+        "label": "2023–24 season and awards",
+        "url": "https://ftc-events.firstinspires.org/2023/team/23512"
+      },
+      {
+        "label": "Batboy on the IGNITE site",
+        "url": "https://www.ignitepathways.org/bayboy"
+      }
+    ]
+  },
+  {
+    "slug": "itd-ascent",
+    "title": "INTO THE DEEP, second robot",
+    "tag": "FTC Robot",
+    "cover": {
+      "src": "img/itd-ascent.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "TEAM X's second INTO THE DEEP robot: tall linear slides on a chassis with laser-cut web-pattern side panels"
+    },
+    "summary": "Rebuilt from scratch in five weeks, around a tape-measure climber for the Level 3 Ascent. Took the Design Award at the Saratoga Qualifier.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "Five weeks between The Play Space #2 and the Saratoga Qualifier, and one thing the previous robot had not solved: the Level 3 Ascent. This robot was designed around the climber first and the scoring mechanism second, which is the opposite of how we had worked until then."
+      },
+      {
+        "h": "The ascent problem"
+      },
+      {
+        "p": "For the Level 3 Ascent the robot climbs from the first rung of the submersible to the second. The path between the rungs is not vertical. A rigid linear actuator bolted to the chassis therefore collides with the first rung partway up unless its mount can pivot — and a powered pivot means another motor, another joint, and another thing to fail under the robot's full weight at the end of a match."
+      },
+      {
+        "h": "Tape measure as a structural member"
+      },
+      {
+        "p": "I proposed driving a steel tape measure instead. A tape measure is a compliant mechanism that most teams already own: coiled, it is compact; extended and vertical, its curved cross-section makes it stiff in the direction that carries load; and it bends freely where it needs to. That last property is the one that matters here — the attachment point follows the robot's changing angle through the climb without any pivot joint at all."
+      },
+      {
+        "ul": [
+          "A metal hook on the free end latches the rung.",
+          "The spool end drives from goBILDA Sonic Hubs, so one motor extends and retracts the tape.",
+          "A guide constrains the tape as it extends, stopping it bowing or twisting out of its load-bearing orientation — without the guide, the curved section flattens and the tape buckles.",
+          "We loaded the assembly progressively to 25 lb, the robot's estimated weight, and it held with the guide keeping it aligned."
+        ]
+      },
+      {
+        "p": "The trade is that a tape measure is only stiff while its cross-section stays curved, which makes the guide a load-bearing part rather than a convenience. That is the whole design: the clever bit is cheap, and the cost shows up somewhere less obvious."
+      },
+      {
+        "img": {
+          "src": "img/team-x-deep.webp",
+          "width": 614,
+          "height": 820,
+          "alt": "The second INTO THE DEEP robot: vertical linear slides carrying an arm and claw, on a chassis with laser-cut web-pattern side panels"
+        },
+        "caption": "The second INTO THE DEEP robot. The linear slides reach the high chamber for specimens; the X side panels are cut to save weight."
+      },
+      {
+        "h": "Results"
+      },
+      {
+        "p": "The robot took the Design Award at the NorCal-FTC Saratoga Qualifying Tournament on January 12, 2025 — the award judged specifically on the design process, which is the one this robot was built to earn. I wrote the climber up for other FTC teams on the IGNITE Pathways blog."
+      }
+    ],
+    "links": [
+      {
+        "label": "TEAM X on FTC Events (FIRST)",
+        "url": "https://ftc-events.firstinspires.org/team/23512"
+      },
+      {
+        "label": "2024–25 season and awards",
+        "url": "https://ftc-events.firstinspires.org/2024/team/23512"
+      },
+      {
+        "label": "Article: Tape Measure Inspired Our Level 3 Ascent",
+        "url": "https://www.ignitepathways.org/post/tape-measure-inspired-level-3-ascent"
+      },
+      {
+        "label": "Saratoga Qualifier (FIRST event page)",
+        "url": "https://ftc-events.firstinspires.org/2024/USCANOSAQ"
+      }
+    ]
+  },
+  {
+    "slug": "itd-sprint",
+    "title": "INTO THE DEEP, first robot",
+    "tag": "FTC Robot",
+    "cover": {
+      "src": "img/itd-sprint.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "TEAM X's first INTO THE DEEP robot in the pits, showing its sheet-metal chassis and REV Expansion Hub"
+    },
+    "summary": "The 2024–25 season opener: a sheet-metal chassis with linear slides and a claw. Took the Motivate Award at The Play Space #2, then was replaced outright in five weeks.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "INTO THE DEEP scores by moving samples and specimens into baskets and onto chambers at two heights, and ends with an ascent of the submersible structure. It is a game with three separate hard problems — acquisition, scoring height, and climbing — and limited time to solve all three."
+      },
+      {
+        "p": "This was the first robot of that season and the team's third overall. It is also the first one built around sheet metal and extrusion rather than printed structure, after Batboy and Batman showed where printed parts give out."
+      },
+      {
+        "h": "Architecture"
+      },
+      {
+        "ul": [
+          "Drive: a sheet-metal chassis, low and flat, with the battery and REV Control and Expansion Hubs mounted inboard where they are protected.",
+          "Lift: linear slides carrying the manipulator, so scoring height is set by extension rather than by a rotating arm's reach.",
+          "Manipulator: a claw on the end of the slides, acquiring from the floor and placing on the chamber."
+        ]
+      },
+      {
+        "img": {
+          "src": "img/team-x-deep1.webp",
+          "width": 860,
+          "height": 820,
+          "alt": "The first INTO THE DEEP robot in the pits: sheet-metal chassis, linear slide and a REV Expansion Hub, behind the blue 23512 bumper"
+        },
+        "caption": "The first INTO THE DEEP robot at The Play Space #2, December 7, 2024, where it took the Motivate Award."
+      },
+      {
+        "h": "Why it was replaced"
+      },
+      {
+        "p": "It took the Motivate Award at The Play Space #2 on December 7, 2024 — an award judged on outreach and team culture rather than on the robot. The robot itself had not solved the ascent, and the architecture did not leave room to add a climber without compromising what already worked."
+      },
+      {
+        "p": "With the Saratoga Qualifier on January 12, 2025, that left five weeks. We chose to rebuild rather than retrofit. The replacement is a separate project, because by any useful definition it is a separate robot."
+      }
+    ],
+    "links": [
+      {
+        "label": "TEAM X on FTC Events (FIRST)",
+        "url": "https://ftc-events.firstinspires.org/team/23512"
+      },
+      {
+        "label": "2024–25 season and awards",
+        "url": "https://ftc-events.firstinspires.org/2024/team/23512"
+      },
+      {
+        "label": "The Play Space #2 (FIRST event page)",
+        "url": "https://ftc-events.firstinspires.org/2024/USCANOSJQ6"
+      }
+    ]
+  },
+  {
+    "slug": "decode-robot",
+    "title": "DECODE robot",
+    "tag": "FTC Robot",
+    "cover": {
+      "src": "img/decode.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "TEAM X's DECODE robot: a riveted sheet-metal chassis on mecanum wheels with a 23512 bumper"
+    },
+    "summary": "My last robot with TEAM X: riveted sheet metal on a mecanum drive, with a turret-mounted shooter. Design Award at Roseville and Sustain Award at The Play Space #8.",
+    "body": [
+      {
+        "h": "Brief"
+      },
+      {
+        "p": "My third and last season with the team. By this point the process was settled: CAD the whole robot in Onshape before cutting anything, print only the parts that benefit from being printed, and keep the mechanism count low enough that the drive team can rely on it."
+      },
+      {
+        "h": "Architecture"
+      },
+      {
+        "p": "A departure from the three robots before it. Where Batboy, Batman and the INTO THE DEEP robots were built around printed parts, this one is folded and riveted sheet metal, which moved the mass down and made the frame stiff without adding thickness."
+      },
+      {
+        "ul": [
+          "Drive: mecanum wheels, so the robot can translate sideways to line up without rotating.",
+          "Intake: acquires from the floor and feeds the transfer.",
+          "Transfer: indexes game elements up from the intake into the shooter, decoupling acquisition rate from firing rate.",
+          "Shooter: a flywheel and hood on a turret. Because the turret rotates independently, the robot aims without turning the drivetrain — the driver keeps a stable heading while the shooter tracks the goal."
+        ]
+      },
+      {
+        "p": "The turret is the decision that shaped the rest. It costs a rotating joint, its own motor and the wiring to survive continuous rotation, and it buys the ability to drive and aim at the same time. On a mecanum base, which can already strafe, that combination means the robot almost never has to stop moving to score."
+      },
+      {
+        "img": {
+          "src": "img/team-x-decode.webp",
+          "width": 955,
+          "height": 820,
+          "alt": "The DECODE robot on the competition field: riveted sheet-metal chassis on mecanum wheels with a 23512 bumper, carrying a turret-mounted shooter"
+        },
+        "caption": "The DECODE robot in the pits. Sheet-metal chassis, mecanum drive, turret-mounted shooter."
+      },
+      {
+        "img": {
+          "src": "img/team-x-decode-side.webp",
+          "width": 808,
+          "height": 760,
+          "alt": "Side view of the same robot with the shooter raised: a flywheel and hood on a turret above the chassis, fed by the transfer"
+        },
+        "caption": "The shooter from the side. The flywheel and hood sit on the turret, fed from the transfer below."
+      },
+      {
+        "h": "Results"
+      },
+      {
+        "p": "Design Award at the Roseville Qualifier and Sustain Award at The Play Space #8, where the team ranked 4th of 16 in qualification and entered the playoffs as an alliance captain. I also contributed to the team's Android Studio robot code for the season."
+      }
+    ],
+    "links": [
+      {
+        "label": "TEAM X on FTC Events (FIRST)",
+        "url": "https://ftc-events.firstinspires.org/team/23512"
+      },
+      {
+        "label": "2025–26 season and awards",
+        "url": "https://ftc-events.firstinspires.org/2025/team/23512"
+      },
+      {
+        "label": "Robot code on GitHub",
+        "url": "https://github.com/IGNITE-Pathways/DECODE-FTC"
+      }
+    ]
+  }
+]

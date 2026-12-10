@@ -906,14 +906,14 @@
     ]
   },
   {
-    "slug": "itd-ascent",
-    "title": "INTO THE DEEP, second robot",
+    "slug": "carnage",
+    "title": "Carnage",
     "tag": "FTC Robot",
     "cover": {
-      "src": "img/itd-ascent.webp",
+      "src": "img/carnage.webp",
       "width": 1600,
       "height": 900,
-      "alt": "TEAM X's second INTO THE DEEP robot: tall linear slides on a chassis with laser-cut web-pattern side panels"
+      "alt": "Carnage, TEAM X's second INTO THE DEEP robot: tall linear slides on a chassis with laser-cut web-pattern side panels"
     },
     "summary": "Rebuilt from scratch in five weeks, around a tape-measure climber for the Level 3 Ascent. Took the Design Award at the Saratoga Qualifier.",
     "body": [
@@ -921,7 +921,7 @@
         "h": "Brief"
       },
       {
-        "p": "Five weeks between The Play Space #2 and the Saratoga Qualifier, and one thing the previous robot had not solved: the Level 3 Ascent. This robot was designed around the climber first and the scoring mechanism second, which is the opposite of how we had worked until then."
+        "p": "Five weeks between The Play Space #2 and the Saratoga Qualifier, and one thing the previous robot had not solved: the Level 3 Ascent. Carnage was designed around the climber first and the scoring mechanism second, which is the opposite of how we had worked until then."
       },
       {
         "h": "The ascent problem"
@@ -951,15 +951,15 @@
           "src": "img/team-x-deep.webp",
           "width": 614,
           "height": 820,
-          "alt": "The second INTO THE DEEP robot: vertical linear slides carrying an arm and claw, on a chassis with laser-cut web-pattern side panels"
+          "alt": "Carnage: vertical linear slides carrying an arm and claw, on a chassis with laser-cut web-pattern side panels"
         },
-        "caption": "The second INTO THE DEEP robot. The linear slides reach the high chamber for specimens; the X side panels are cut to save weight."
+        "caption": "Carnage. The linear slides reach the high chamber for specimens; the X side panels are cut to save weight."
       },
       {
         "h": "Results"
       },
       {
-        "p": "The robot took the Design Award at the NorCal-FTC Saratoga Qualifying Tournament on January 12, 2025 — the award judged specifically on the design process, which is the one this robot was built to earn. I wrote the climber up for other FTC teams on the IGNITE Pathways blog."
+        "p": "Carnage took the Design Award at the NorCal-FTC Saratoga Qualifying Tournament on January 12, 2025 — the award judged specifically on the design process, which is the one this robot was built to earn. I wrote the climber up for other FTC teams on the IGNITE Pathways blog."
       }
     ],
     "links": [
@@ -1028,7 +1028,7 @@
         "p": "It took the Motivate Award at The Play Space #2 on December 7, 2024 — an award judged on outreach and team culture rather than on the robot. The robot itself had not solved the ascent, and the architecture did not leave room to add a climber without compromising what already worked."
       },
       {
-        "p": "With the Saratoga Qualifier on January 12, 2025, that left five weeks. We chose to rebuild rather than retrofit. The replacement is a separate project, because by any useful definition it is a separate robot."
+        "p": "With the Saratoga Qualifier on January 12, 2025, that left five weeks. We chose to rebuild rather than retrofit. The replacement, Carnage, is a separate project, because by any useful definition it is a separate robot."
       }
     ],
     "links": [
@@ -1068,7 +1068,7 @@
         "h": "Architecture"
       },
       {
-        "p": "A departure from the three robots before it. Where Batboy, Batman and the INTO THE DEEP robots were built around printed parts, this one is folded and riveted sheet metal, which moved the mass down and made the frame stiff without adding thickness."
+        "p": "A departure from the three robots before it. Where Batboy, Batman and Carnage were built around printed parts, this one is folded and riveted sheet metal, which moved the mass down and made the frame stiff without adding thickness."
       },
       {
         "ul": [

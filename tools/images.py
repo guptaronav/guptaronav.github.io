@@ -27,7 +27,7 @@ COVERS = [
     ("raw/robots/batman4.jpg",       "batman",            0.5),
     ("raw/robots/batboy2.jpg",       "batboy",            0.5),
     ("raw/robots/upload/deep1.jpg",  "itd-sprint",        0.62),
-    ("raw/robots/upload/deep2.webp", "itd-ascent",        0.62, 0.42),
+    ("raw/robots/upload/deep2.webp", "carnage",           0.62, 0.42),
     ("raw/robots/upload/decode1.webp","decode",           0.45),
 ]
 

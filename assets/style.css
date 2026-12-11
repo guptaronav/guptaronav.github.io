@@ -213,3 +213,6 @@ main { display: block; padding-bottom: clamp(72px, 4rem + 4vw, 128px); }
 .citation .pills { justify-content: flex-start; margin: 16px 0 0; }
 .year-h { margin: 28px 0 4px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
   text-transform: uppercase; color: var(--muted); }
+
+/* Ink on paper: a scanned drawing needs inverting against a dark page. */
+.dark .ink { filter: invert(1); }

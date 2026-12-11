@@ -90,6 +90,7 @@
 <h2>Overview</h2>
 <p>Batman is the second CENTERSTAGE robot. We kept the arm, the wrist and the claw layout from Batboy. We rebuilt every part that was fragile or imprecise in matches.</p>
 <p>The robot is 14 inches square and 12 inches tall. A small robot is easier to drive, and the odometry tracks its position on the field at all times.</p>
+<figure><img src="/assets/img/batman-cad.webp" alt="CAD render of X-Bot: the arm folded over the chassis, the claw at its end and the team number across the side panel" width="703" height="620" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>The claw</h2>
 <p>The claw holds two pixels at the same time. Four servos drive it. Two of them control the two claws independently, thus the robot can release one pixel and keep the other.</p>
 <p>The claw also turns a pixel into the correct orientation as it takes it in. The driver does not align the pixel, so a hurried approach no longer means a dropped pixel.</p>
@@ -105,6 +106,7 @@
 <h2>The drone launcher</h2>
 <p>The endgame scores up to 30 points for a paper drone that lands in the far zone. The launcher holds a rubber band under tension, and a servo releases it. Different tension settings give different distances.</p>
 <p>The launcher went through five versions. The early ones used goBILDA channels. The last one is fully 3D printed. It also stores the drone inside the body, because on the earlier versions the exposed wings caught on the field and the drone fell off during the match.</p>
+<figure><img src="/assets/img/batman-prop.webp" alt="The 3D printed team prop, a red X-shaped block carrying the team number on each face" width="412" height="420" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Software</h2>
 <ul>
 <li>Vision: we replaced the white pixel with a custom team prop, so the standard FTC model could not detect it. We trained our own TensorFlow object detection model, which identifies the prop with more than 98 percent accuracy.</li>

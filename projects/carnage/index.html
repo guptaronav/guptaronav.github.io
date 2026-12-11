@@ -98,16 +98,16 @@
 <figure><img src="/assets/img/carnage-slides.webp" alt="CAD render of the stacked linear slides with the claw assembly at their foot" width="553" height="760" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Intake and transfer</h2>
 <ul>
-<li>The intake claw is servo driven. Herringbone gears turn both fingers together, thus the fingers always close at the same rate.</li>
+<li>The intake claw is servo driven. Herringbone gears turn both fingers together, so they always close at the same rate.</li>
 <li>The claw sits on the horizontal slides, so it can reach into the submersible from any side.</li>
 <li>A REV Color Sensor V3 in the claw reads the sample. The robot can then refuse an opponent&#39;s sample, and a state machine sends a yellow sample to the high basket without a decision from the driver.</li>
 <li>The robot has two claws. A differential mechanism turns the intake claw to the angle where the outtake claw can take the sample from it.</li>
 </ul>
 <h2>Deposit</h2>
-<p>The deposit is a pivoting outtake arm on two servos, in a pocketed aluminium frame. Last season we drove the claw servos directly and broke several of them. This arm uses a gear train instead, thus the servos no longer take the shock load.</p>
+<p>The deposit is a pivoting outtake arm on two servos, in a pocketed aluminium frame. Last season we drove the claw servos directly and broke several of them. This arm uses a gear train instead, which keeps the shock load off the servos.</p>
 <figure><img src="/assets/img/carnage-cad.webp" alt="CAD render of Carnage, its web-patterned side plates and the team number 23512 on the front" width="689" height="700" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Software</h2>
-<p>We moved from RoadRunner to Pedro Pathing after the first qualifier. Pedro Pathing keeps power in the motors through the path, thus the robot is faster than it was under RoadRunner.</p>
+<p>We moved from RoadRunner to Pedro Pathing after the first qualifier. Pedro Pathing keeps power in the motors through the path, so the robot is faster than it was under RoadRunner.</p>
 <p>We tune the feedforward values kV, kA and kStatic with a ramp test, which records velocity against voltage. We then tune the heading and translational PID gains for accuracy without overshoot or oscillation. A finite state machine holds the match logic, which keeps the behaviour predictable.</p>
 <p>A Limelight 3A does the vision. In autonomous it aligns the robot for an intake with no driver. In TeleOp it assists the driver and shortens the cycle.</p>
 <h2>The ascent problem</h2>
@@ -117,11 +117,11 @@
 <ul>
 <li>We took standard tape measures apart to find the right length and stiffness.</li>
 <li>A metal hook on the free end latches the rung.</li>
-<li>The spool end screws into goBILDA Sonic Hubs, thus a motor extends and retracts the tape.</li>
+<li>The spool end screws into goBILDA Sonic Hubs, so a motor extends and retracts the tape.</li>
 <li>A guide holds the tape as it extends. Without the guide the curved section flattens and the tape buckles, so the guide carries load and does not only align the tape.</li>
 <li>We loaded the assembly to 25 lb, our estimate of the robot weight, and it held.</li>
 </ul>
-<figure><img src="/assets/img/carnage-tape.webp" alt="The climber prototype: a hook on the end of a steel tape measure, beside the spool that drives it" width="933" height="377" class="figure-img" loading="lazy" decoding="async"><figcaption>The climber as the portfolio drew it, still marked work in progress. It never reached the robot.</figcaption></figure>
+<figure><img src="/assets/img/carnage-tape.webp" alt="The climber prototype: a hook on the end of a steel tape measure, beside the spool that drives it" width="933" height="377" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>What went to competition</h2>
 <p>The climber stopped at the prototype. We bench-tested it and wrote it up for other teams, but we never fitted it to Carnage. Carnage competed with no working ascent.</p>
 <h2>Results</h2>

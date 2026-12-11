@@ -91,22 +91,23 @@
     <p class="lede">An Estes Big Bertha flown with interchangeable printed nosecones. Measured apogee goes against OpenRocket, OpenFOAM and JSBSim.</p>
 <h2>Overview</h2>
 <p>Nosecone shape is the standard example of subsonic drag that is not intuitive. The sharpest cone does not give the lowest drag. The order also changes with the Mach number.</p>
-<p>Model rocketry stays deep in the subsonic range. The differences there are real but small. Thus it is a good test of whether these tools resolve what they claim to resolve.</p>
-<p>The airframe is an Estes Big Bertha. It is large, stable and well documented, and it flies the same way each time. The motor, the fins and the airframe stay the same, and only the nosecone changes. Thus one variable moves at a time.</p>
+<p>Model rocketry stays deep in the subsonic range. The differences there are real but small, which makes it a good test of whether these tools resolve what they claim to resolve.</p>
+<p>The airframe is an Estes Big Bertha. It is large, stable and well documented, and it flies the same way each time. The motor, the fins and the airframe stay the same, and only the nosecone changes, so one variable moves at a time.</p>
 <h2>Method</h2>
 <ul>
-<li>I print the nosecones in different profiles, which include a Von Karman. All of them use one shoulder diameter, thus each cone fits the same body tube.</li>
+<li>I print the nosecones in different profiles, which include a Von Karman. All of them use one shoulder diameter, so each cone fits the same body tube.</li>
 <li>Each flight uses the same motor type and the same field. An onboard altimeter records each flight.</li>
 <li>Apogee is the measured quantity. It is the one number that holds the full drag history of the ascent.</li>
 </ul>
+<p>Print quality is part of the experiment. Layer lines leave the surface rougher than the simulations assume, so every cone is printed on the same machine at the same settings.</p>
 <h2>Three predictions, one measurement</h2>
 <p>I want the disagreement between the tools, not one number from one tool.</p>
 <ul>
 <li>OpenRocket uses the usual semi-empirical drag build-up. It is quick, and it is the baseline that a hobbyist uses.</li>
-<li>OpenFOAM resolves the flow around each cone directly. Thus it can find differences that the correlations only approximate. The cost is a mesh for each geometry and a defence of the turbulence model.</li>
-<li>JSBSim flies each configuration as a six-degree-of-freedom trajectory. It does not estimate drag alone, thus it shows what a static coefficient hides. I run it from my fork of jsbsim-wasm, which compiles JSBSim to WebAssembly. The build and the SDK are upstream work by 0x62.</li>
+<li>OpenFOAM resolves the flow around each cone directly, so it can find differences that the correlations only approximate. The cost is a mesh for each geometry and a defence of the turbulence model.</li>
+<li>JSBSim flies each configuration as a six-degree-of-freedom trajectory. It does not estimate drag alone, so it shows what a static coefficient hides. I run it from my fork of jsbsim-wasm, which compiles JSBSim to WebAssembly. The build and the SDK are upstream work by 0x62.</li>
 </ul>
-<figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"><figcaption>A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away.</figcaption></figure>
+<figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"></figure>
 <p>Each tool predicts the apogee of each nosecone. The altimeter then shows which prediction was closest.</p>
 <p>A miss by a constant offset is a calibration problem. A wrong order of the cones is worse, because it shows that the model does not resolve the physics.</p>
 <p>The flights and the analysis continue, and I have not published results. The comparison means something only after each configuration flies enough times to separate the differences from the scatter.</p>

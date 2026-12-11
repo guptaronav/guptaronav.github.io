@@ -95,15 +95,15 @@
 <ul>
 <li>Drive: a Strafer chassis on mecanum wheels, so the robot strafes into line instead of rotating.</li>
 <li>Electronics: a REV Control Hub and Expansion Hub, with GoBILDA Pinpoint odometry pods.</li>
-<li>Alliance plates: magnetic snap fit, thus a plate changes in seconds between matches.</li>
+<li>Alliance plates: magnetic snap fit. A plate changes in seconds between matches.</li>
 <li>Intake: a roller intake that collects artifacts from several angles.</li>
-<li>Transfer: a servo-driven ramp indexes the artifact up to the shooter, so the intake rate and the firing rate stay independent.</li>
+<li>Transfer: a servo-driven ramp indexes the artifact up to the shooter, which keeps the intake rate and the firing rate independent.</li>
 <li>Shooter: a flywheel and an adjustable hood on a rotating turret.</li>
 </ul>
 <figure><img src="/assets/img/team-x-decode.webp" alt="The DECODE robot on the competition field: metal chassis on mecanum wheels with a 23512 bumper, carrying a turret-mounted shooter" width="955" height="820" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>The intake, and what it cost us</h2>
 <p>Our first intake did not grip well and it jammed. We tested many wheel types before we understood the problem.</p>
-<p>The intake we built instead pivots. Grippier wheels improved the hold, and the balance improved the alignment. The pivot shaft is passive, thus the intake lifts by itself as an artifact enters and the jams stopped. Vectoring wheels push the artifact to the centre, and two rollers keep the grip firm.</p>
+<p>The intake we built instead pivots. Grippier wheels improved the hold, and the balance improved the alignment. The pivot shaft is passive, so the intake lifts by itself as an artifact enters and the jams stopped. Vectoring wheels push the artifact to the centre, and two rollers keep the grip firm.</p>
 <p>That change removed more than five seconds from our cycle time.</p>
 <h2>The turret</h2>
 <p>The turret rotates on a high-torque servo. The robot can therefore aim without a move of the chassis, and the driver holds a heading while the shooter tracks the goal.</p>
@@ -111,7 +111,7 @@
 <figure><img src="/assets/img/team-x-decode-side.webp" alt="Side view of the same robot with the shooter raised: a flywheel and hood on a turret above the chassis, fed by the transfer" width="832" height="760" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>The shot prediction model</h2>
 <p>A shot depends on distance and on where the robot stands. We did not want the driver to tune two values under pressure.</p>
-<p>So we trained a model in Python. It takes the Limelight distance and the odometry x and y as inputs. It returns the hood angle and the flywheel speed. We export it to ONNX and run it in Java on the robot, thus every shot adjusts in real time from measured data.</p>
+<p>So we trained a model in Python. It takes the Limelight distance and the odometry x and y as inputs. It returns the hood angle and the flywheel speed. We export it to ONNX and run it in Java on the robot, so every shot adjusts in real time from measured data.</p>
 <h2>Software</h2>
 <ul>
 <li>Each subsystem is a module, and state machines manage the transitions between them. That keeps the behaviour predictable and the debugging possible.</li>

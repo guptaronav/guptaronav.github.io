@@ -94,7 +94,7 @@
 <p>The robot is 14 inches square and 12 inches tall. A small robot is easier to drive, and the odometry tracks its position on the field at all times.</p>
 <figure><img src="/assets/img/batman-cad.webp" alt="CAD render of X-Bot: the arm folded over the chassis, the claw at its end and the team number across the side panel" width="703" height="620" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>The claw</h2>
-<p>The claw holds two pixels at the same time. Four servos drive it. Two of them control the two claws independently, thus the robot can release one pixel and keep the other.</p>
+<p>The claw holds two pixels at the same time. Four servos drive it. Two of them control the two claws independently, so the robot can release one pixel and keep the other.</p>
 <p>The claw also turns a pixel into the correct orientation as it takes it in. The driver does not align the pixel, so a hurried approach no longer means a dropped pixel.</p>
 <figure><img src="/assets/img/batman-regional.webp" alt="Batman in the pit at the regional championship, its arm raised, the team number 23512 across the printed front panel" width="425" height="820" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>What changed from Batboy</h2>
@@ -113,7 +113,7 @@
 <ul>
 <li>Vision: we replaced the white pixel with a custom team prop, so the standard FTC model could not detect it. We trained our own TensorFlow object detection model, which identifies the prop with more than 98 percent accuracy.</li>
 <li>The model returns a box on the image, not a spike mark. A second step maps that box to the left, centre or right spike mark.</li>
-<li>Wrist: the wrist angle follows the arm angle through a linear regression that we fitted to measured positions. The driver moves the arm and the wrist follows, thus one control does the work of two.</li>
+<li>Wrist: the wrist angle follows the arm angle through a linear regression that we fitted to measured positions. The driver moves the arm and the wrist follows, so one control does the work of two.</li>
 <li>Odometry: three dead wheels with encoders. Two parallel wheels give the heading, which is more accurate than the IMU in the Control Hub.</li>
 <li>Pathing: RoadRunner for motion planning, with MeepMeep to build and test each trajectory before it went on the robot.</li>
 <li>Structure: a state machine with named game modes holds the match logic, which keeps the behaviour readable and predictable.</li>

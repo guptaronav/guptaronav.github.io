@@ -96,7 +96,7 @@
 <h2>How the build works</h2>
 <ul>
 <li>JSBSim itself is a git submodule, so the build tracks a known upstream version instead of a copy.</li>
-<li>The bindings are generated from the FGFDMExec header, thus the API follows the C++ class and does not drift from it by hand.</li>
+<li>The bindings are generated from the FGFDMExec header, so the API follows the C++ class and does not drift from it by hand.</li>
 <li>A patch keeps JSBSim compatible with Emscripten, for portable strerror_r handling and for the POSIX socket headers.</li>
 <li>No data is preloaded into the build. The runtime data lives in the Emscripten in-memory filesystem, which keeps it fast.</li>
 <li>The browser can persist that data through an IndexedDB-backed filesystem sync.</li>

@@ -94,7 +94,7 @@
 <p>The denominator is that sum raised to the power three halves, not to the first power. The cube in the force vector comes from the division of the magnitude by r to normalise the direction, so the softened form must keep the same power. Epsilon defaults to 0.15 world units and is adjustable while the simulation runs.</p>
 <h2>Velocity Verlet</h2>
 <p>The simulation advances each frame with Velocity Verlet. It updates the positions, recomputes the forces at the new positions, then updates the velocities with the average of the old and the new acceleration.</p>
-<p>Plain Euler integration reads the acceleration only at the start of the step. For an orbit it adds a little energy every frame, thus the planets spiral outward over time. The average of the two accelerations removes most of that drift, and the method is symplectic, so a closed orbit stays closed.</p>
+<p>Plain Euler integration reads the acceleration only at the start of the step. For an orbit it adds a little energy every frame, so the planets spiral outward over time. The average of the two accelerations removes most of that drift, and the method is symplectic, so a closed orbit stays closed.</p>
 <h2>The spacetime grid</h2>
 <p>The gravitational potential at a point is the negative sum of G times each mass divided by its distance. The grid shows that potential directly. Each vertex moves down in proportion to the local potential, with a clamp on the depth, and the line colour brightens with the depth of the well.</p>
 <p>This is the rubber sheet analogy, and it is an analogy. The grid shows the Newtonian potential, not the curvature of spacetime. Only the black hole shader approximates an effect from general relativity.</p>

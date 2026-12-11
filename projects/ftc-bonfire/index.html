@@ -92,15 +92,15 @@
 <h2>The problem</h2>
 <p>Most FTC teams scout with paper notes and spreadsheets. The numbers become usable only after alliance selection. Bonfire puts the match data in front of a team while the data can still change a decision.</p>
 <h2>Two constraints</h2>
-<p>Tournament venues have unreliable Wi-Fi. Thus the mobile app is offline-first, not offline-tolerant. All the data stays in SQLite on the device. You can scout matches, read team data and write notes with no connection, and the app syncs later. The app checks the network before an API call, thus it shows cached data instead of an error.</p>
-<p>The second constraint is that we do not own the data. Event, team and match records come from the FIRST Events API. Live scores come from the FIRST Live API. Both can be slow or unreliable. The client retries with exponential backoff and limits its own request rate. We also cache the live data and relay it, thus the platform works when the upstream site does not.</p>
+<p>Tournament venues have unreliable Wi-Fi, so the mobile app is offline-first, not offline-tolerant. All the data stays in SQLite on the device. You can scout matches, read team data and write notes with no connection, and the app syncs later. The app checks the network before an API call and shows cached data instead of an error.</p>
+<p>The second constraint is that we do not own the data. Event, team and match records come from the FIRST Events API. Live scores come from the FIRST Live API. Both can be slow or unreliable. The client retries with exponential backoff and limits its own request rate. We also cache the live data and relay it, so the platform works when the upstream site does not.</p>
 <h2>The difficult parts</h2>
 <ul>
-<li>Conflict resolution. Several people scout one match at the same time, thus the same match arrives more than once with different numbers. The server merges the entries from timestamps and confidence values. It does not simply keep the last write.</li>
+<li>Conflict resolution. Several people scout one match at the same time, so the same match arrives more than once with different numbers. The server merges the entries from timestamps and confidence values. It does not simply keep the last write.</li>
 <li>Ratings. The server solves Offensive Power Rating, Defensive Power Rating and Calculated Contribution to Winning Margin from the match results with Apache Commons Math. It calculates them again as each match ends, with separate values for autonomous, teleop and endgame.</li>
 <li>Alliance compatibility. The score does not average two ratings. It asks three questions. Do the offensive and defensive numbers of the two teams complement each other? Do the two teams cover all the game phases together? Have they won together before?</li>
 <li>Advancement points. FIRST calculates these from rank, alliance selection, playoff results and judged awards. The platform tracks them automatically during a tournament.</li>
-<li>Scoreboard photographs. A vision model reads the scores, thus nobody types them during an event.</li>
+<li>Scoreboard photographs. A vision model reads the scores, so nobody types them during an event.</li>
 </ul>
 <h2>Architecture</h2>
 <ul>
@@ -112,8 +112,8 @@
 <li>Infrastructure: Docker containers on AWS ECS behind an application load balancer, with managed PostgreSQL, Redis and OpenSearch, S3 for images and SES for mail.</li>
 </ul>
 <h2>Where it is weak</h2>
-<p>Three dependencies carry real risk. The scoreboard reader uses an external vision model. Thus each photograph has a cost, and the reader fails in ways that a parser does not.</p>
-<p>Conflict resolution is a heuristic. Timestamps and confidence values usually select the correct entry, but nothing guarantees that the merged row agrees with the field. The FIRST API is the record of truth, thus an outage there degrades the platform even when our own infrastructure is healthy.</p>
+<p>Three dependencies carry real risk. The scoreboard reader uses an external vision model, so each photograph has a cost, and the reader fails in ways that a parser does not.</p>
+<p>Conflict resolution is a heuristic. Timestamps and confidence values usually select the correct entry, but nothing guarantees that the merged row agrees with the field. The FIRST API is the record of truth, so an outage there degrades the platform even when our own infrastructure is healthy.</p>
 <h2>Reach</h2>
 <ul>
 <li>More than 1,500 users across more than 600 FTC teams.</li>

@@ -89,34 +89,34 @@
 <h2>Overview</h2>
 <p>HydraCoaster measures how much you drink. It weighs the glass. The coaster runs on an ESP32-C6 Feather and works without a phone. A SwiftUI app adds history, goals and Apple Health records over Bluetooth LE.</p>
 <h2>Why it weighs the glass</h2>
-<p>A sensor in the glass needs a special glass. A sensor under the glass accepts any glass. The cost moves into the software: the load cell feels everything, thus the firmware must tell a sip from other events. The other events are a glass that you put down, lift or push.</p>
+<p>A sensor in the glass needs a special glass. A sensor under the glass accepts any glass. The cost moves into the software: the load cell feels everything, so the firmware has to tell a sip from other events. The other events are a glass that you put down, lift or push.</p>
 <p>The firmware waits for the weight to become stable before it accepts a drop. An auto-zero function removes the slow drift of the load cell.</p>
-<p>The sip logic, the auto-zero function and the reminder schedule are in a plain C++ library. The library has no hardware calls. Thus the tests run on a desktop, and a threshold change does not need a flash cycle.</p>
+<p>The sip logic, the auto-zero function and the reminder schedule are in a plain C++ library. The library has no hardware calls, so the tests run on a desktop, and a threshold change does not need a flash cycle.</p>
 <h2>Hardware</h2>
 <ul>
 <li>An ESP32-C6 Feather with an NAU7802 24-bit converter reads the load cell.</li>
-<li>A passive piezo buzzer on GPIO 7 makes three reminder tones. Each tone solves a different problem. 700 Hz suits users who cannot hear high frequencies. 3400 Hz is the resonance of the piezo, thus it is the loudest. 4200 Hz passes through headphones that cancel noise.</li>
-<li>An on-board NeoPixel flashes with the reminder. Thus the reminder is visible when the sound is off.</li>
+<li>A passive piezo buzzer on GPIO 7 makes three reminder tones. Each tone solves a different problem. 700 Hz suits users who cannot hear high frequencies. 3400 Hz is the resonance of the piezo, so it is the loudest. 4200 Hz passes through headphones that cancel noise.</li>
+<li>An on-board NeoPixel flashes with the reminder, which covers the case where the sound is off.</li>
 </ul>
-<figure><img src="/assets/img/hydracoaster-internals.webp" alt="The open coaster showing the ESP32-C6 Feather, the NAU7802 board, the load cell and the battery" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Inside the coaster. The load cell is the metal bar across the middle, with the NAU7802 converter at the top right and the ESP32-C6 Feather at the bottom left.</figcaption></figure>
+<figure><img src="/assets/img/hydracoaster-internals.webp" alt="The open coaster showing the ESP32-C6 Feather, the NAU7802 board, the load cell and the battery" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>The load cell is the metal bar across the middle. The NAU7802 converter is top right, the ESP32-C6 Feather bottom left.</figcaption></figure>
 <h2>Firmware</h2>
 <ul>
 <li>The coaster finds sips from stable weight drops, corrects drift, writes the log to flash and gives reminders with no phone present.</li>
 <li>The decision logic is a separate library with native unit tests. The quiet-hours arithmetic is a second library and has its own tests.</li>
-<li>There are two build targets. The product build uses Bluetooth LE only. The development build adds Wi-Fi and over-the-air flashing, thus bench work does not need a cable.</li>
+<li>There are two build targets. The product build uses Bluetooth LE only. The development build adds Wi-Fi and over-the-air flashing, so bench work does not need a cable.</li>
 <li>One document holds the Bluetooth contract. The firmware and the app both follow that document.</li>
 </ul>
 <h2>iOS app</h2>
 <ul>
 <li>The app reads the stored sip log over Bluetooth LE and writes each sip to Apple Health.</li>
-<li>You set a fixed daily goal, or the app calculates one from body metrics. Weather data increases the goal on hot or dry days. The app sends the new reminder interval to the coaster, thus the coaster stays correct when the phone is away.</li>
+<li>You set a fixed daily goal, or the app calculates one from body metrics. Weather data increases the goal on hot or dry days. The app sends the new reminder interval to the coaster, so it stays correct when the phone is away.</li>
 <li>You can add a drink by hand, or select it from a catalogue of 61 drinks. Each drink has its own hydration factor.</li>
 <li>The app shows week and month charts, a 12-week heatmap, streaks and badges. It exports CSV files, takes quiet hours from the Health sleep schedule and has a home-screen widget.</li>
 </ul>
 <figure><img src="/assets/img/hydracoaster-app.webp" alt="The iOS app showing the daily intake ring and the list of recorded sips" width="411" height="900" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Tests and what they miss</h2>
 <p>About 200 Swift Testing cases cover the app. Native tests cover the decision logic of the firmware. Two gaps are known and deliberate.</p>
-<p>The app tests run on the simulator only, because Bluetooth LE needs real hardware. The app exercises the data store at run time, not inside the test process. Thus the radio link and the on-device store are the parts with the highest risk and the least automatic cover.</p>
+<p>The app tests run on the simulator only, because Bluetooth LE needs real hardware. The app exercises the data store at run time, not inside the test process. The radio link and the on-device store are therefore the parts with the highest risk and the least automatic cover.</p>
 <p>A manual sequence covers them instead. Flash the firmware and read the raw and gram values on the serial monitor. Pair the coaster in the app. Take a real sip and confirm that it reaches the app and Apple Health. Then lock the phone past the reminder interval and confirm that the coaster buzzes alone.</p>
   </div>
 </article>

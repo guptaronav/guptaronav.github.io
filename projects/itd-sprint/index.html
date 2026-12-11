@@ -92,14 +92,14 @@
 <p>INTO THE DEEP scores samples and specimens into baskets and onto chambers at two heights. A match ends with an ascent of the submersible. That is three separate problems in one robot.</p>
 <p>This was the first robot of the 2024-25 season and the team&#39;s third robot. It was also the first one we built around metal instead of printed structure.</p>
 <h2>What we changed from last season</h2>
-<p>In CENTERSTAGE we used a GoBILDA Strafer chassis. It drove well, but the robot tipped often. The motors sat away from the centre, thus the centre of gravity was high and the balance was poor.</p>
+<p>In CENTERSTAGE we used a GoBILDA Strafer chassis. It drove well, but the robot tipped often. The motors sat away from the centre, which left the centre of gravity high and the balance poor.</p>
 <p>So we designed a belted drivetrain. The belts let us put the motors in the middle of the robot. The design requirements were a low centre of gravity, 435 rpm motors for speed, a footprint smaller than the old chassis, and a structure in eighth-inch 6061 aluminium. We pocketed the plates to remove weight.</p>
 <p>We cut the aluminium and the polycarbonate on our own CNC machine. That work taught us CAM.</p>
 <figure><img src="/assets/img/itd-belted.webp" alt="CAD render of the belted drivetrain from the side, with the motors grouped at the centre of the chassis" width="912" height="560" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Architecture</h2>
 <ul>
 <li>Drive: the belted chassis, low and flat. The battery and the REV Control Hub and Expansion Hub sit inboard, where a collision cannot reach them.</li>
-<li>Lift: linear slides carry the intake, thus the scoring height comes from extension and not from the reach of an arm.</li>
+<li>Lift: linear slides carry the intake, so the scoring height comes from extension and not from the reach of an arm.</li>
 <li>Intake: a roller intake on the end of the slides lifts samples off the floor.</li>
 <li>Localisation: GoBILDA Pinpoint odometry with two parallel wheels and an external IMU.</li>
 <li>Pathing: RoadRunner 1.0 for spline following, with MeepMeep to visualise and test the autonomous paths offline.</li>

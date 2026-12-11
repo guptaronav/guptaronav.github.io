@@ -88,18 +88,36 @@
   <div class="prose">
     <p class="lede">Batboy rebuilt on what we learned from it. Won the Innovate Award sponsored by RTX, Inspire 3rd and Think 2nd, and reached the NorCal Regional Championship.</p>
 <h2>Overview</h2>
-<p>Batman is the second CENTERSTAGE robot. We kept Batboy’s arm, wrist and claw layout and rebuilt everything that had turned out fragile or imprecise in matches.</p>
-<h2>What changed, and why</h2>
+<p>Batman is the second CENTERSTAGE robot. We kept the arm, the wrist and the claw layout from Batboy. We rebuilt every part that was fragile or imprecise in matches.</p>
+<p>The robot is 14 inches square and 12 inches tall. A small robot is easier to drive, and the odometry tracks its position on the field at all times.</p>
+<h2>The claw</h2>
+<p>The claw holds two pixels at the same time. Four servos drive it. Two of them control the two claws independently, thus the robot can release one pixel and keep the other.</p>
+<p>The claw also turns a pixel into the correct orientation as it takes it in. The driver does not align the pixel, so a hurried approach no longer means a dropped pixel.</p>
+<h2>What changed from Batboy</h2>
 <ul>
-<li>Claw: reprofiled to be tighter on where the pixel actually sits and looser about the approach angle, so a drive-team error stopped meaning a dropped pixel.</li>
-<li>Skin: printed panels over the frame. They stiffen it against the flex we saw on Batboy, keep the wiring out of contact during matches, and make the robot look finished in the pit, which counts for judged awards.</li>
-<li>Structure: parts that flexed under load got more material where the load actually was. By then we knew where that was, from watching the first robot fail.</li>
+<li>Claw: reprofiled to be tighter on the position of the pixel and looser on the approach angle. An error by the drive team stopped causing a dropped pixel.</li>
+<li>Skin: printed panels over the frame. They stiffen the frame against the flex we saw on Batboy, they keep the wiring clear of contact in matches, and they show the team number.</li>
+<li>Structure: the parts that flexed under load got more material at the point of load. We knew where that point was, because we watched the first robot fail there.</li>
 </ul>
-<p>Keeping the geometry is the call I would defend. A rookie team’s first robot is a season of learning, and a clean sheet throws that away. We kept the kinematics and spent the budget on the parts that were wrong.</p>
-<figure><img src="/assets/img/team-x-batman.webp" alt="Batman: the same arm and claw layout as Batboy, rebuilt with printed skin panels over the frame" width="1200" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Batman. The printed skin stiffens the frame and protects the wiring. Photo: IGNITE Pathways.</figcaption></figure>
+<p>I would defend the decision to keep the geometry. The first robot of a rookie team is a season of learning, and a clean sheet throws that learning away. We kept the kinematics and spent the time on the parts that failed.</p>
+<h2>The drone launcher</h2>
+<p>The endgame scores up to 30 points for a paper drone that lands in the far zone. The launcher holds a rubber band under tension, and a servo releases it. Different tension settings give different distances.</p>
+<p>The launcher went through five versions. The early ones used goBILDA channels. The last one is fully 3D printed. It also stores the drone inside the body, because on the earlier versions the exposed wings caught on the field and the drone fell off during the match.</p>
+<h2>Software</h2>
+<ul>
+<li>Vision: we replaced the white pixel with a custom team prop, so the standard FTC model could not detect it. We trained our own TensorFlow object detection model, which identifies the prop with more than 98 percent accuracy.</li>
+<li>The model returns a box on the image, not a spike mark. A second step maps that box to the left, centre or right spike mark.</li>
+<li>Wrist: the wrist angle follows the arm angle through a linear regression that we fitted to measured positions. The driver moves the arm and the wrist follows, thus one control does the work of two.</li>
+<li>Odometry: three dead wheels with encoders. Two parallel wheels give the heading, which is more accurate than the IMU in the Control Hub.</li>
+<li>Pathing: RoadRunner for motion planning, with MeepMeep to build and test each trajectory before it went on the robot.</li>
+<li>Structure: a state machine with named game modes holds the match logic, which keeps the behaviour readable and predictable.</li>
+</ul>
+<p>In TeleOp the robot also locks its heading while the driver drives straight or strafes. That removes the drift that a human cannot correct quickly.</p>
 <h2>Results</h2>
-<p>At the CA-NorCal Google Qualifier, Batman took the Innovate Award sponsored by RTX, Inspire Award 3rd Place and Think Award 2nd Place. At Santa Clara #3 we were a finalist alliance captain and took Innovate 2nd Place. TEAM X advanced to the NorCal Regional Championship in its rookie year.</p>
-<p>Innovate and Think are judged on design process and the engineering notebook rather than on match results, so they’re the ones that reflect the rebuild.</p>
+<p>At the CA-NorCal Google Qualifier, Batman took the Innovate Award sponsored by RTX, the Inspire Award 3rd Place and the Think Award 2nd Place. At Santa Clara #3 we were a finalist alliance partner, and we went on to the NorCal Regional Championship.</p>
+<p>Innovate and Think are judged on the design process and the engineering notebook, not on match results. Those two reflect the rebuild.</p>
+<figure><img src="/assets/img/team-x-batman.webp" alt="Batman: the same arm and claw layout as Batboy, rebuilt with printed skin panels over the frame" width="1200" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Batman. The printed skin stiffens the frame and protects the wiring. Photo: IGNITE Pathways.</figcaption></figure>
+<figure><img src="/assets/img/batman-regional.webp" alt="Batman in the pit at the regional championship, its arm raised, the team number 23512 across the printed front panel" width="453" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Batman at the NorCal Regional Championship, February 2024. The printed panels carry the team number and close in the wiring.</figcaption></figure>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

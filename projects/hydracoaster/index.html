@@ -104,6 +104,7 @@
 <li>There are two build targets. The product build uses Bluetooth LE only. The development build adds Wi-Fi and over-the-air flashing, thus bench work does not need a cable.</li>
 <li>One document holds the Bluetooth contract. The firmware and the app both follow that document.</li>
 </ul>
+<figure><img src="/assets/img/hydracoaster-hw.webp" alt="HydraCoaster hardware during first-flash bring-up" width="776" height="900" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>iOS app</h2>
 <ul>
 <li>The app reads the stored sip log over Bluetooth LE and writes each sip to Apple Health.</li>
@@ -111,12 +112,11 @@
 <li>You can add a drink by hand, or select it from a catalogue of 61 drinks. Each drink has its own hydration factor.</li>
 <li>The app shows week and month charts, a 12-week heatmap, streaks and badges. It exports CSV files, takes quiet hours from the Health sleep schedule and has a home-screen widget.</li>
 </ul>
-<figure><img src="/assets/img/hydracoaster-app.webp" alt="The iOS app showing the daily intake ring and the list of recorded sips" width="411" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>The companion app. The ring shows intake against the daily goal.</figcaption></figure>
+<figure><img src="/assets/img/hydracoaster-app.webp" alt="The iOS app showing the daily intake ring and the list of recorded sips" width="411" height="900" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Tests and what they miss</h2>
 <p>About 200 Swift Testing cases cover the app. Native tests cover the decision logic of the firmware. Two gaps are known and deliberate.</p>
 <p>The app tests run on the simulator only, because Bluetooth LE needs real hardware. The app exercises the data store at run time, not inside the test process. Thus the radio link and the on-device store are the parts with the highest risk and the least automatic cover.</p>
 <p>A manual sequence covers them instead. Flash the firmware and read the raw and gram values on the serial monitor. Pair the coaster in the app. Take a real sip and confirm that it reaches the app and Apple Health. Then lock the phone past the reminder interval and confirm that the coaster buzzes alone.</p>
-<figure><img src="/assets/img/hydracoaster-hw.webp" alt="HydraCoaster hardware during first-flash bring-up" width="776" height="900" class="figure-img" loading="lazy" decoding="async"><figcaption>Hardware bring-up.</figcaption></figure>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

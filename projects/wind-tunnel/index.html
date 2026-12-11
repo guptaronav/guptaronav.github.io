@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Desktop Wind Tunnel | Ronav Gupta</title>
-<meta name="description" content="Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all…">
+<meta name="description" content="Version 1 of an open-circuit wind tunnel: mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and…">
 <meta name="author" content="Ronav Gupta">
 <link rel="canonical" href="https://guptaronav.github.io/projects/wind-tunnel/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ronav Gupta">
 <meta property="og:title" content="Desktop Wind Tunnel | Ronav Gupta">
-<meta property="og:description" content="Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.">
+<meta property="og:description" content="Version 1 of an open-circuit wind tunnel: mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.">
 <meta property="og:url" content="https://guptaronav.github.io/projects/wind-tunnel/">
 <meta property="og:image" content="https://guptaronav.github.io/assets/img/wind-tunnel.webp">
 <meta property="og:image:alt" content="The assembled desktop wind tunnel with its clear test section">
@@ -30,7 +30,7 @@
   "@id": "https://guptaronav.github.io/projects/wind-tunnel/",
   "url": "https://guptaronav.github.io/projects/wind-tunnel/",
   "name": "Desktop Wind Tunnel | Ronav Gupta",
-  "description": "Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.",
+  "description": "Version 1 of an open-circuit wind tunnel: mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.",
   "author": {
     "@id": "https://guptaronav.github.io/#person",
     "@type": "Person",
@@ -40,7 +40,7 @@
   "about": {
     "@type": "CreativeWork",
     "name": "Desktop Wind Tunnel",
-    "description": "Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.",
+    "description": "Version 1 of an open-circuit wind tunnel: mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.",
     "image": "https://guptaronav.github.io/assets/img/wind-tunnel.webp",
     "sameAs": [
       "https://github.com/guptaronav/wind-tunnel-controller",
@@ -85,9 +85,9 @@
     <img src="/assets/img/wind-tunnel.webp" srcset="/assets/img/wind-tunnel-800.webp 800w, /assets/img/wind-tunnel.webp 1600w" sizes="(min-width: 1248px) 1184px, 94vw" alt="The assembled desktop wind tunnel with its clear test section" width="1600" height="900" class="project-cover" fetchpriority="high" decoding="async">
   </header>
   <div class="prose">
-    <p class="lede">Open-circuit wind tunnel with mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.</p>
+    <p class="lede">Version 1 of an open-circuit wind tunnel: mist flow visualization, 3D-printed sections and an ESP32-C3 knob controller. Printable parts, wiring and firmware all published.</p>
 <h2>Overview</h2>
-<p>This desktop wind tunnel shows the airflow over small models. The fan is at the exit end. It pulls air through the stack, thus no propeller disturbs the air before the test chamber.</p>
+<p>This is version 1 of a desktop wind tunnel. It shows the airflow over small models. The fan is at the exit end. It pulls air through the stack, thus no propeller disturbs the air before the test chamber.</p>
 <p>An ultrasonic mist maker adds fog at the inlet. The clear test section makes the flow visible. All the parts to build one are public: the STL files, the wiring tables and the firmware.</p>
 <figure><img src="/assets/img/wind-tunnel-assembled.webp" srcset="/assets/img/wind-tunnel-assembled-800.webp 800w, /assets/img/wind-tunnel-assembled.webp 1600w" alt="The assembled wind tunnel on a table, inlet at the left and fan at the right" width="1600" height="590" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Airflow path</h2>
@@ -108,9 +108,15 @@
 <h2>Controller</h2>
 <p>A VIEWE UEDX24240013-MD50E board holds an ESP32-C3, a round display and a rotary encoder. The board runs ESPHome. The knob sets the fan speed with a 25 kHz PWM signal on GPIO 21. The display shows 0 to 250 mph.</p>
 <p>The fan is a Noctua NF-R8 redux-1800 PWM. It is 80 mm and four-pin, and it uses a 12 V supply at less than 0.1 A. The 12 V supply negative and the ESP32 ground must be common. If they are not common, the fan ignores the PWM signal.</p>
-<h2>What it does not do</h2>
+<h2>What version 1 does not do yet</h2>
 <p>The display value comes from the knob position. It is not a measurement. The tachometer wire of the fan is not connected, thus the controller commands a speed but does not read one back.</p>
-<p>The tunnel has no pitot tube and no anemometer. It shows flow behaviour. It cannot record airspeed, drag or lift.</p>
+<p>Version 1 has no pitot tube and no anemometer. It shows flow behaviour. It cannot yet record airspeed, drag or lift.</p>
+<p>Three instruments are planned for the next version, and none of them is built yet:</p>
+<ul>
+<li>A flow sensor, so the display reads a measured airspeed instead of a knob position.</li>
+<li>A laser sheet, so the mist shows one clean plane of the flow instead of the whole volume.</li>
+<li>Load sensors under the model mount, so the tunnel can measure drag and lift.</li>
+</ul>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

@@ -93,6 +93,7 @@
 <p>The horizontal extension must stay inside the 20 inch by 42 inch limit. It must also stay rigid at full extension, and it must reach the 43 inch high basket.</p>
 <p>We stacked MiSUMi SAR230 slide rails and joined them with our own 3D printed parts. Two continuous strings on a double spool drive the slides. One string extends them and one retracts them. Springs keep the retraction string in tension at all times, and custom V-groove pulleys guide the string around the robot.</p>
 <figure><img src="/assets/img/team-x-deep.webp" alt="Carnage: vertical linear slides carrying an arm and claw, on a chassis with pocketed side plates" width="614" height="820" class="figure-img" loading="lazy" decoding="async"></figure>
+<figure><img src="/assets/img/carnage-slides.webp" alt="CAD render of the stacked linear slides with the claw assembly at their foot" width="553" height="760" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Intake and transfer</h2>
 <ul>
 <li>The intake claw is servo driven. Herringbone gears turn both fingers together, thus the fingers always close at the same rate.</li>
@@ -102,6 +103,7 @@
 </ul>
 <h2>Deposit</h2>
 <p>The deposit is a pivoting outtake arm on two servos, in a pocketed aluminium frame. Last season we drove the claw servos directly and broke several of them. This arm uses a gear train instead, thus the servos no longer take the shock load.</p>
+<figure><img src="/assets/img/carnage-cad.webp" alt="CAD render of Carnage, its web-patterned side plates and the team number 23512 on the front" width="689" height="700" class="figure-img" loading="lazy" decoding="async"></figure>
 <h2>Software</h2>
 <p>We moved from RoadRunner to Pedro Pathing after the first qualifier. Pedro Pathing keeps power in the motors through the path, thus the robot is faster than it was under RoadRunner.</p>
 <p>We tune the feedforward values kV, kA and kStatic with a ramp test, which records velocity against voltage. We then tune the heading and translational PID gains for accuracy without overshoot or oscillation. A finite state machine holds the match logic, which keeps the behaviour predictable.</p>

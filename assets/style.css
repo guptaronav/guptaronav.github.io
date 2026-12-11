@@ -117,7 +117,7 @@ section + section { margin-top: 96px; }
 /* Standalone link rows: WCAG 2.5.8 wants a 24px target, and these are lists of
    links rather than links inside a sentence, so the inline exception does not apply. */
 .plain a, .rows .where a, .nav-links a,
-.links a, .byline a { display: inline-block; padding-block: 4px; }
+.links a { display: inline-block; padding-block: 4px; }
 
 /* Prose (project pages and About) */
 .prose { font-size: 16px; line-height: 1.75; }
@@ -131,7 +131,6 @@ section + section { margin-top: 96px; }
 .prose a:hover { color: var(--accent); }
 .prose .plain { padding: 0; }
 .lede { font-size: 1.15em; color: var(--muted); }
-.byline { color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); padding-top: 24px; }
 figure img { border-radius: var(--radius-img); max-height: 640px; width: auto; margin: 0 auto; }
 figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-top: 8px; }
 

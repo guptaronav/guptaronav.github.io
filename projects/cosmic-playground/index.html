@@ -85,16 +85,20 @@
   <div class="prose">
     <p class="lede">Interactive N-body gravity sandbox in C++17 and OpenGL 4.1: planets, stars, neutron stars and black holes with orbit trails and a curved spacetime grid.</p>
 <h2>Overview</h2>
-<p>A real-time gravity sandbox. Bodies pull on each other under Newtonian gravity, leave orbit trails, and warp a grid standing in for spacetime curvature. Presets include a solar system, binary stars and a planet near a black hole.</p>
-<h2>Why these numerics</h2>
-<p>Both numerical choices fix the same failure. Pairwise Newtonian gravity blows up as separation goes to zero, so a close pass sends the force, and the simulation, to infinity. Softening bounds the force without changing behavior at ordinary separations, and Velocity Verlet is symplectic, so orbits keep their shape over long runs instead of spiralling off from accumulated error. Naive Euler stepping falls apart visibly within a few orbits.</p>
-<h2>The physics</h2>
-<ul>
-<li>Pairwise Newtonian gravity in vector form, so each body knows which way it’s being pushed.</li>
-<li>Gravitational softening replaces r² with r² + ε², keeping the integrator stable when two bodies pass very close. ε is adjustable at runtime.</li>
-<li>Velocity Verlet integration, which holds energy far better than naive Euler over long orbits.</li>
-</ul>
-<p>The repository derives every equation in the simulation from first principles. The project came out of kavan010&#39;s videos on gravity.</p>
+<p>A real-time gravity sandbox in C++17 and OpenGL 4.1. Bodies pull on each other under Newtonian gravity, they leave orbit trails, and they bend a grid that stands for curved spacetime. The presets include a solar system, binary stars and a planet near a black hole.</p>
+<h2>Softened gravity</h2>
+<p>Pairwise Newtonian gravity fails at close range. As the separation goes to zero the force goes to infinity, and the integrator breaks.</p>
+<p>So the simulation replaces r squared with r squared plus epsilon squared. Epsilon sets a shortest effective distance, below which the force stops growing. At normal separations the change is too small to see.</p>
+<p>The denominator is that sum raised to the power three halves, not to the first power. The cube in the force vector comes from the division of the magnitude by r to normalise the direction, so the softened form must keep the same power. Epsilon defaults to 0.15 world units and is adjustable while the simulation runs.</p>
+<h2>Velocity Verlet</h2>
+<p>The simulation advances each frame with Velocity Verlet. It updates the positions, recomputes the forces at the new positions, then updates the velocities with the average of the old and the new acceleration.</p>
+<p>Plain Euler integration reads the acceleration only at the start of the step. For an orbit it adds a little energy every frame, thus the planets spiral outward over time. The average of the two accelerations removes most of that drift, and the method is symplectic, so a closed orbit stays closed.</p>
+<h2>The spacetime grid</h2>
+<p>The gravitational potential at a point is the negative sum of G times each mass divided by its distance. The grid shows that potential directly. Each vertex moves down in proportion to the local potential, with a clamp on the depth, and the line colour brightens with the depth of the well.</p>
+<p>This is the rubber sheet analogy, and it is an analogy. The grid shows the Newtonian potential, not the curvature of spacetime. Only the black hole shader approximates an effect from general relativity.</p>
+<figure><img src="/assets/img/cosmic-blackhole.webp" alt="A black hole in the simulation, with the grid drawn down into a deep funnel beneath it and two bodies in orbit above" width="1176" height="760" class="figure-img" loading="lazy" decoding="async"></figure>
+<h2>Where it is weak</h2>
+<p>The force calculation is pairwise, so the cost grows with the square of the body count. The constants are simulation units and not SI units, which makes the scenes readable but not physical.</p>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

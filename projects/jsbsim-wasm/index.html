@@ -87,18 +87,19 @@
   <div class="prose">
     <p class="lede">A browser mission-control console over JSBSim compiled to WebAssembly: live telemetry tiles, charts, an event stream and a trajectory view.</p>
 <h2>Overview</h2>
-<p>JSBSim is an open-source flight dynamics model. This builds on a fork of 0x62/jsbsim-wasm, which compiles JSBSim to WebAssembly and wraps it in a TypeScript SDK, and adds a mission-control interface so a simulated flight can be flown and watched in the browser.</p>
-<h2>Why in the browser</h2>
-<p>Running the flight dynamics model in the browser gets rid of the install step that keeps simulation tools away from anyone not already committed to them. What it costs: WebAssembly gives no filesystem and no threads by default, so the SDK boundary has to carry the aircraft definition and the telemetry stream itself rather than leaning on the host.</p>
-<h2>The console</h2>
+<p>JSBSim is a flight dynamics model used in research and in simulators. This project runs it in the browser through WebAssembly, and puts a mission control console over it: live telemetry tiles, charts, an event stream and a trajectory view.</p>
+<h2>What is mine and what is not</h2>
+<p>The WebAssembly build and the TypeScript SDK are upstream work by 0x62. I work in a fork. The console is my part.</p>
+<h2>How the build works</h2>
 <ul>
-<li>Configurable telemetry tiles for velocity, acceleration, altitude, mission time and link RSSI.</li>
-<li>A multi-series telemetry chart with series added or removed live.</li>
-<li>A searchable, pausable event stream of sensor channels (IMU accelerometer and gyroscope, GPS fix, barometer, kinematics) with sequence numbers.</li>
-<li>A GPS trajectory view and a rocket view showing altitude, speed, heading, pitch and roll.</li>
-<li>Simulation control over tick interval, duration and initial altitude, plus a separate model designer.</li>
+<li>JSBSim itself is a git submodule, so the build tracks a known upstream version instead of a copy.</li>
+<li>The bindings are generated from the FGFDMExec header, thus the API follows the C++ class and does not drift from it by hand.</li>
+<li>A patch keeps JSBSim compatible with Emscripten, for portable strerror_r handling and for the POSIX socket headers.</li>
+<li>No data is preloaded into the build. The runtime data lives in the Emscripten in-memory filesystem, which keeps it fast.</li>
+<li>The browser can persist that data through an IndexedDB-backed filesystem sync.</li>
 </ul>
-<p>The upstream tooling and SDK are by 0x62. The mission-control and model-designer interface is my work on the fork.</p>
+<h2>Where it is weak</h2>
+<p>Upstream describes the toolkit as early work that may contain bugs. The package version is tied to the JSBSim version, so an upgrade of one is an upgrade of the other.</p>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

@@ -104,10 +104,10 @@
 <li>OpenFOAM resolves the flow around each cone directly. Thus it can find differences that the correlations only approximate. The cost is a mesh for each geometry and a defence of the turbulence model.</li>
 <li>JSBSim flies each configuration as a six-degree-of-freedom trajectory. It does not estimate drag alone, thus it shows what a static coefficient hides. I run it from my fork of jsbsim-wasm, which compiles JSBSim to WebAssembly. The build and the SDK are upstream work by 0x62.</li>
 </ul>
+<figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"><figcaption>A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away.</figcaption></figure>
 <p>Each tool predicts the apogee of each nosecone. The altimeter then shows which prediction was closest.</p>
 <p>A miss by a constant offset is a calibration problem. A wrong order of the cones is worse, because it shows that the model does not resolve the physics.</p>
 <p>The flights and the analysis continue, and I have not published results. The comparison means something only after each configuration flies enough times to separate the differences from the scatter.</p>
-<figure><img src="/assets/img/big-bertha-detail.webp" alt="Close-up of the printed Von Karman nosecone seated on the body tube, showing the print layer lines along the airframe" width="337" height="639" class="figure-img" loading="lazy" decoding="async"><figcaption>A printed Von Karman nosecone on the Big Bertha airframe. Surface finish is itself a variable: print layer lines add roughness the simulations assume away.</figcaption></figure>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

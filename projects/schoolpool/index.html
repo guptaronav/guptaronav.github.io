@@ -86,17 +86,22 @@
   <div class="prose">
     <p class="lede">Native iOS carpooling app for school communities: school-scoped rides, seat requests, live ride status, per-ride chat and student ID verification.</p>
 <h2>Overview</h2>
-<p>SchoolPool lets students and parents post and join rides to school. Rides are scoped to one school, and students verify with a student ID an administrator reviews before they can take part.</p>
+<p>A native iOS app for carpooling inside one school community. Students and parents post rides, join rides, talk about them and rate each other afterwards.</p>
 <h2>The trust boundary</h2>
-<p>Everything sits inside that boundary: seat requests the driver approves, per-ride chat, and ratings.</p>
-<h2>Features</h2>
+<p>A carpool app for students is a safety problem before it is a scheduling problem. A stranger must not be able to reach a child through it.</p>
+<p>So every ride is scoped to one school. A student verifies with a student ID, and an administrator reviews that ID before the account can take part. Everything else happens inside that boundary.</p>
+<h2>What it does</h2>
 <ul>
-<li>Ride creation, discovery and search within a school.</li>
-<li>Seat requests the driver accepts or declines.</li>
-<li>Ride status from open to in progress to completed or canceled, with local notifications on each change.</li>
-<li>Per-ride chat, post-ride ratings and trip history.</li>
-<li>Built in SwiftUI against a Firebase backend, with a browser demo running on the real backend.</li>
+<li>Ride creation, discovery and search, within the school.</li>
+<li>Seat requests, which the driver accepts or declines.</li>
+<li>Ride status from open, to in progress, to completed or cancelled.</li>
+<li>Local notifications on a status change and on a new message.</li>
+<li>Chat for each ride, ratings after the ride, and a trip history.</li>
 </ul>
+<h2>Build</h2>
+<p>SwiftUI against a Firebase backend. The browser demo runs against the same backend, so it shows the real behaviour and not a mock.</p>
+<h2>Where it is weak</h2>
+<p>The verification is only as good as the administrator who reviews it. The app checks that an ID was submitted and approved. It does not verify the identity itself.</p>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>

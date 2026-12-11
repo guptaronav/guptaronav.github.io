@@ -86,15 +86,21 @@
   <div class="prose">
     <p class="lede">Draw a flipbook in the browser and download a real animated GIF. LZW compression and the GIF89a container written from scratch, with no GIF library at runtime.</p>
 <h2>Overview</h2>
-<p>A browser flipbook editor whose output is a GIF encoded entirely by code in the repository. Every byte of the file comes out of this project.</p>
+<p>A flipbook editor in the browser. You draw the pages and you download an animated GIF. No GIF library runs in the browser. Every byte of the file comes out of code in this repository.</p>
 <h2>The encoder</h2>
+<p>The encoder writes the GIF89a container and the LZW stream by hand.</p>
 <ul>
-<li>Variable-width LZW codes with dictionary resets at 4096 entries.</li>
-<li>LSB-first bit packing and sub-block framing.</li>
-<li>The NETSCAPE2.0 loop extension, and a per-frame graphic control block carrying the delay.</li>
+<li>Variable-width LZW codes, with a dictionary reset at 4096 entries.</li>
+<li>Bit packing with the least significant bit first, then sub-block framing.</li>
+<li>The header, the logical screen descriptor and the global colour table.</li>
+<li>The NETSCAPE2.0 extension, which makes the animation loop.</li>
+<li>A graphic control block for each page, which carries that page&#39;s delay.</li>
 </ul>
-<h2>Why it stays sharp</h2>
-<p>The app draws in indexed-color space from the start. Each page is an array of indices into a fixed 16-color palette, so there’s no quantization step and no antialiasing artifacts. The GIF encodes exactly the pixels you drew, and the live preview is the encoded file itself, handed to the browser’s own decoder.</p>
+<h2>Why the image stays sharp</h2>
+<p>The app draws in indexed colour from the first stroke. Each page is an array of indices into a fixed palette of 16 colours. There is therefore no quantisation step at export, and no antialiasing to smear the edges. The GIF holds exactly the pixels you drew.</p>
+<p>The preview is not a simulation of the result. The app hands the encoded bytes to the browser&#39;s own decoder, so what you watch is the file you download.</p>
+<h2>Credit</h2>
+<p>I wrote the encoder. Claude Code wrote some of the CSS and some of the TypeScript around it, and handled the commits and the Pages deployment.</p>
     <p class="byline">By <a href="/">Ronav Gupta</a>. <a href="/projects/">All projects</a></p>
   </div>
 </article>
